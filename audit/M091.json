@@ -1,0 +1,32 @@
+{
+  "module": 91,
+  "original_filename": "M01_Z_Prime_3AP_Roth_CompleteCore.lean",
+  "namespace": "Erdos142.M01ZPrime3APRothComplete",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 21,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M01ZPrime3APRothComplete.encMask_lt",
+    "Erdos142.M01ZPrime3APRothComplete.bitSet_encMask",
+    "Erdos142.M01ZPrime3APRothComplete.hasCyclic3AP_false_of_free",
+    "Erdos142.M01ZPrime3APRothComplete.hasCyclic3AP_false_iff_free",
+    "Erdos142.M01ZPrime3APRothComplete.cyclic_ub_from_decide",
+    "Erdos142.M01ZPrime3APRothComplete.isCyclic3APFree_affine",
+    "Erdos142.M01ZPrime3APRothComplete.cardInt_affine_eq",
+    "Erdos142.M01ZPrime3APRothComplete.m01_exact_cyclic_r3_5_7_11",
+    "Erdos142.M01ZPrime3APRothComplete.m01_cyclic_to_interval_embedding",
+    "Erdos142.M01ZPrime3APRothComplete.m01_cyclic_to_interval_sharp_4_and_5",
+    "Erdos142.M01ZPrime3APRothComplete.m01_exact_interval_r3_5",
+    "Erdos142.M01ZPrime3APRothComplete.m01_sifting_vs_behrend_impossibility_barrier",
+    "Erdos142.M01ZPrime3APRothComplete.nonvacuity_m01_sifting_barrier"
+  ],
+  "honest_scope": "Unconditionally verifies all 8 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 13 supplementary finite-sum bijection, affine-invariance, completeness, sharpness, interval benchmark, and non-vacuity theorems; 21 public theorems total, 0 warnings, axioms strictly [Quot.sound, propext]), establishing bitmask encoding, exact cyclic extrema r_3(Z/5Z) = 2, r_3(Z/7Z) = 3, and r_3(Z/11Z) = 4 via affine normalization and conflict-clique partitioning, the all-(p, M) cyclic-to-interval 3-AP embedding with sharp threshold 2*M <= p + 1, exact interval r_3(5) = 4, and the conditional algebraic sifting-vs-Behrend calibration inequality with nontrivial joint satisfiability. Despite the draft module name, it does not prove Roth's theorem (r_3(N) = o(N)), Kelley-Meka or Bloom-Sisask upper bounds, Behrend's lower-bound construction, general-prime values of r_3(Z/pZ), or any resolution of Erdos Problem #142, which remains open.",
+  "lines": 603
+}

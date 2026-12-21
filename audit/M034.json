@@ -1,0 +1,36 @@
+{
+  "module": 34,
+  "original_filename": "Universal_Fp_EllenbergGijswijt_3AP.lean",
+  "namespace": "Erdos142.UniversalEllenbergGijswijt",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 42,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.UniversalEllenbergGijswijt.fp_homog_exists_nonzero",
+    "Erdos142.UniversalEllenbergGijswijt.fp_kernel_large_support",
+    "Erdos142.UniversalEllenbergGijswijt.diagonal_tensor_slice_rank_lb_p",
+    "Erdos142.UniversalEllenbergGijswijt.nonvacuity_diagonal_tensor_slice_rank_lb_p",
+    "Erdos142.UniversalEllenbergGijswijt.trinomCoeff_eval",
+    "Erdos142.UniversalEllenbergGijswijt.C1_p_sum_eq_delta",
+    "Erdos142.UniversalEllenbergGijswijt.prod_indicator_eq_monom_sum_p",
+    "Erdos142.UniversalEllenbergGijswijt.universal_ellenberg_gijswijt_multinomial",
+    "Erdos142.UniversalEllenbergGijswijt.nat_27_pred_pow_ge_8_pow",
+    "Erdos142.UniversalEllenbergGijswijt.nat_5_p_pow_le_14_pred_pow",
+    "Erdos142.UniversalEllenbergGijswijt.chernoff_gen_sum_p",
+    "Erdos142.UniversalEllenbergGijswijt.universal_ellenberg_gijswijt_exponential",
+    "Erdos142.UniversalEllenbergGijswijt.universal_ellenberg_gijswijt_base_lt_one",
+    "Erdos142.UniversalEllenbergGijswijt.cor_F11_exponential_3ap",
+    "Erdos142.UniversalEllenbergGijswijt.cor_F13_exponential_3ap",
+    "Erdos142.UniversalEllenbergGijswijt.nonvacuity_3ap_free_binary_cube_p"
+  ],
+  "honest_scope": "Proves all 39 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 (plus three nonvacuity and strict base-savings checks), establishing Tao's slice-rank lower bound and the Ellenberg-Gijswijt multinomial and uniform exponential 3-AP upper bounds |A| <= 3 * lowDegCardP p n and 98415^n * |A|^3 <= 27 * (96026 * p^3)^n (96026 < 98415) for every odd prime field PrimeFieldSpec p (with kernel-decided instances for p = 3, 5, 7, 11, 13), every dimension n, and every 3-AP-free A in F_p^n. This formalizes a known finite-field theorem (Ellenberg-Gijswijt 2017; Tao 2016) with a uniform pure-Nat Chernoff estimate and does not prove an integer r_k(N) bound or resolve Erdős Problem #142, which remains open.",
+  "lines": 2037
+}

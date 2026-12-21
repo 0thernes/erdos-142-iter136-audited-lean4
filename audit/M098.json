@@ -1,0 +1,36 @@
+{
+  "module": 98,
+  "original_filename": "M03_F5n_QuadVariety_SpreadnessCore.lean",
+  "namespace": "Erdos142.M03F5nQuadVarietySpreadness",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 28,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03F5nQuadVarietySpreadness.quadForm5_polarize",
+    "Erdos142.M03F5nQuadVarietySpreadness.bilinForm5_add_right",
+    "Erdos142.M03F5nQuadVarietySpreadness.f5n_quad_variety_auto_4ap_closure",
+    "Erdos142.M03F5nQuadVarietySpreadness.f5n_quad_variety_tangent_cone_equiv",
+    "Erdos142.M03F5nQuadVarietySpreadness.f5n_quad_variety_full_line_closure",
+    "Erdos142.M03F5nQuadVarietySpreadness.nonvacuity_f5n_quad_variety_4ap",
+    "Erdos142.M03F5nQuadVarietySpreadness.f5n_variety_bilinear_dual_variance_lb",
+    "Erdos142.M03F5nQuadVarietySpreadness.f5n_variety_bilinear_dual_variance_sharp",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_succ",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_step2",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_even_zero",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_even_nonzero",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_odd_zero",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_odd_qr",
+    "Erdos142.M03F5nQuadVarietySpreadness.quadCount5_odd_nqr",
+    "Erdos142.M03F5nQuadVarietySpreadness.f5n_4_exact_quad_variety_card_145"
+  ],
+  "honest_scope": "Unconditionally proves all 16 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 12 supplementary full-line closure, non-vacuity, variance-bound equality-attainment, base-5 sum decomposition, and all-dimension exact quadric cardinality theorems; 28 public theorems, 0 warnings, standard axioms only), establishing mod-5 quadratic polarization and bilinear additivity for Q(x) = sum x_j^2 on F_5^n, automatic 4-AP and full 5-point affine-line closure on every level set Q^{-1}(c), the exact isotropic tangent-cone characterization of 4-APs in Q^{-1}(c), the exact cleared-denominator finite-population Cauchy-Schwarz variance inequality for any subset A subseteq W and dual function D, and exact cardinalities of Q^{-1}(r) subseteq F_5^n for all n and r < 5 (specializing to |Q^{-1}(0) subseteq F_5^4| = 145 without hitting maxRecDepth). Does not prove a quantitative spreadness bound or density increment for 4-AP-free subsets of quadratic varieties in F_5^n, does not treat non-diagonal quadratic forms, and does not prove any asymptotic bound on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 703
+}

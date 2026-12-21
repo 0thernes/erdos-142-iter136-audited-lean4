@@ -1,0 +1,38 @@
+{
+  "module": 30,
+  "original_filename": "F5_Gowers_U3_ShiftCoupling.lean",
+  "namespace": "Erdos142.F5GowersU3Coupling",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 80,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F5GowersU3Coupling.Cyc5.galoisNorm_nonneg",
+    "Erdos142.F5GowersU3Coupling.Cyc5.galoisNorm_mul_self_le",
+    "Erdos142.F5GowersU3Coupling.c5_trace_cauchy_schwarz2",
+    "Erdos142.F5GowersU3Coupling.f5_orthogonality",
+    "Erdos142.F5GowersU3Coupling.f5_inversion",
+    "Erdos142.F5GowersU3Coupling.f5_parseval_galoisNorm",
+    "Erdos142.F5GowersU3Coupling.f5_corr_hat",
+    "Erdos142.F5GowersU3Coupling.f5_autocorr_fourier",
+    "Erdos142.F5GowersU3Coupling.f5_u2_eq_galois_l4",
+    "Erdos142.F5GowersU3Coupling.f5_u3_spectrum_expansion",
+    "Erdos142.F5GowersU3Coupling.f5_psi_l4_eq_graphEnergy2D",
+    "Erdos142.F5GowersU3Coupling.sum_deriv_galoisNorm_eq",
+    "Erdos142.F5GowersU3Coupling.sum_deriv_galoisNorm_l4_eq",
+    "Erdos142.F5GowersU3Coupling.f5_gowers_u3_shift_coupling_energy",
+    "Erdos142.F5GowersU3Coupling.bestFreqBelow5_spec",
+    "Erdos142.F5GowersU3Coupling.f5_gowers_u3_implies_large_graph_energy",
+    "Erdos142.F5GowersU3Coupling.f5_gowers_u3_shift_coupling_sharp_const_one",
+    "Erdos142.F5GowersU3Coupling.nonvacuity_f5_gowers_u3_large_graph_energy"
+  ],
+  "honest_scope": "Unconditionally proves all 78 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus general-dimension sharpness witness f5_gowers_u3_shift_coupling_sharp_const_one attaining equality 16*(5^n)^12 = 16*(5^n)^12 at f ≡ 1, H ≡ true, phi ≡ 0 and non-vacuity check nonvacuity_f5_gowers_u3_large_graph_energy for all n : Nat), establishing the 2D Z[ζ_5] trace Cauchy-Schwarz inequality, F_5^n Fourier inversion/Parseval/autocorrelation/U^2=l^4 identities, the exact 4-corner Fourier expansion, the 4th-moment 2D derivative-graph energy identity, the sharp shift-coupling inequality S^4 <= 16 * 5^n * L2^4 * U3 * graphEnergy2D_f5, and the end-to-end argmax bound U3^3 <= 16 * (5^n)^5 * B^8 * L2^4 * graphEnergy2D_f5. This formalizes the classical Gowers U^3 shift-coupling-to-additive-energy step on F_5^n over Z[ζ_5]; subsequent Balog-Szemerédi-Gowers, Freiman/Bogolyubov, symmetry, and quadratic-phase integration steps as well as asymptotic r_k(N) bounds are outside this module, and Erdős Problem #142 remains open.",
+  "lines": 1877
+}

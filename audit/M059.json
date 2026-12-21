@@ -1,0 +1,30 @@
+{
+  "module": 59,
+  "original_filename": "Z_M03_Gowers98_SingleRound_Bridge.lean",
+  "namespace": "Erdos142.ZM03Gowers98Bridge",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 29,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.ZM03Gowers98Bridge.intFinSum_mod_add_eq",
+    "Erdos142.ZM03Gowers98Bridge.intFinSum_mod_scale_eq",
+    "Erdos142.ZM03Gowers98Bridge.intFinSum_mod_neg_eq",
+    "Erdos142.ZM03Gowers98Bridge.int_cs_1d",
+    "Erdos142.ZM03Gowers98Bridge.int_cs_2d",
+    "Erdos142.ZM03Gowers98Bridge.z_4ap_balanced_2term_identity",
+    "Erdos142.ZM03Gowers98Bridge.z_4ap_u3_gvn_bounded",
+    "Erdos142.ZM03Gowers98Bridge.z_4ap_to_u3_exact_lb",
+    "Erdos142.ZM03Gowers98Bridge.z_4ap_free_implies_u3_lb",
+    "Erdos142.ZM03Gowers98Bridge.z_u3_exists_dense_u2_derivative"
+  ],
+  "honest_scope": "Unconditionally proves all 29 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core, establishing finite signed-sum algebra, 1D/2D integer Cauchy-Schwarz, exact translation/negation/coprime-scaling bijections on Z/NZ, the exact 2-term balanced 4-AP telescoping identity, the sharp constant-1 bounded 4-AP U^3 Generalized von Neumann inequality T4^8 <= N^12 * U3_Z(f0) for gcd(N, 6) = 1, the exact 4-AP -> U^3 lower bound (N^2 * T4(A) - |A|^4)^8 <= 256 * N^20 * U3_Z(f) and its 4-AP-free corollary, and the U^3 -> U^2 derivative averaging pigeonhole U3_Z(f) <= N * U2_Z(Delta_{h0} f) (allowing h0 = 0). These formalize known elementary components of Gowers' 1998 4-AP framework and do not formalize the U^3 inverse theorem (nonzero-shift popularity, BSG, Freiman-Ruzsa, quadratic phase correlation, or Bohr/progression density increment) or resolve Erdős Problem #142, which remains open.",
+  "lines": 1137
+}

@@ -1,0 +1,30 @@
+{
+  "module": 78,
+  "original_filename": "M13_M14_M39_M40_CenteredRankin_AllK.lean",
+  "namespace": "Erdos142.M13M14M39M40CenteredRankin",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 22,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M13M14M39M40CenteredRankin.box_card_eq",
+    "Erdos142.M13M14M39M40CenteredRankin.noCarry_3ap_digits",
+    "Erdos142.M13M14M39M40CenteredRankin.centeredParabola_le",
+    "Erdos142.M13M14M39M40CenteredRankin.noCarry_kAP_digit_linear",
+    "Erdos142.M13M14M39M40CenteredRankin.centered_parabola_at_most_2_hits",
+    "Erdos142.M13M14M39M40CenteredRankin.list_pigeonhole_3hits_of_gt2m",
+    "Erdos142.M13M14M39M40CenteredRankin.top_m_sublist_pigeonhole",
+    "Erdos142.M13M14M39M40CenteredRankin.top_m_sublist_pigeonhole_clean",
+    "Erdos142.M13M14M39M40CenteredRankin.centered_rankin_mshell_4x_sharper_allk",
+    "Erdos142.M13M14M39M40CenteredRankin.centered_rankin_even_k_corollary"
+  ],
+  "honest_scope": "Unconditionally proves all 22 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core, establishing base-b box cardinality (M + 1)^d, zero-carry coordinatewise 3-AP and k-AP digit linearity for 2*M < b, the centered-parabola shell bound G(x) <= d*(M*M/4) and 2-hit strict-concavity theorem along nontrivial k-APs, list 3-hit and top-m sublist pigeonhole, and the exact multi-shell integer lower bounds m*(M + 1)^d <= (d*(M*M/4) + 1)*|A| for (2*m + 1)-AP-free and (2*m + 2)-AP-free subsets A of {0 .. (2*M + 1)^d - 1} for all 1 <= m <= d*(M*M/4) + 1. Does not formalize real-analytic parameter optimization yielding N*exp(-c*sqrt(log N)) or Rankin's iterated higher-k exponent (taking m shells improves the multiplicative factor rather than the exponent), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 969
+}

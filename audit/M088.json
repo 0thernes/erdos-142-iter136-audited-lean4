@@ -1,0 +1,37 @@
+{
+  "module": 88,
+  "original_filename": "M29_Erdos160_ParabolaPalindrome_Z27.lean",
+  "namespace": "Erdos142.M29Erdos160ParabolaZ27",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 28,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M29Erdos160ParabolaZ27.inBox_iff",
+    "Erdos142.M29Erdos160ParabolaZ27.noCarry_3ap_digits",
+    "Erdos142.M29Erdos160ParabolaZ27.digits_eq_implies_eq",
+    "Erdos142.M29Erdos160ParabolaZ27.exists_digit_ne_of_ne",
+    "Erdos142.M29Erdos160ParabolaZ27.parabola_second_diff_int",
+    "Erdos142.M29Erdos160ParabolaZ27.strict_concave_4ap_2col_palindrome",
+    "Erdos142.M29Erdos160ParabolaZ27.erdos160_parabola_palindrome_only_reduction",
+    "Erdos142.M29Erdos160ParabolaZ27.nonvacuity_erdos160_parabola_palindrome_only_reduction",
+    "Erdos142.M29Erdos160ParabolaZ27.cyclic_lift_valid",
+    "Erdos142.M29Erdos160ParabolaZ27.hasThreeDistinct4_iff",
+    "Erdos142.M29Erdos160ParabolaZ27.checkCyclicValidBool_sound",
+    "Erdos142.M29Erdos160ParabolaZ27.cycCol27_cyclic_valid",
+    "Erdos142.M29Erdos160ParabolaZ27.nonvacuity_cyclic_lift_valid",
+    "Erdos142.M29Erdos160ParabolaZ27.erdos160_z27_c8_log2_over_log3_power_law",
+    "Erdos142.M29Erdos160ParabolaZ27.erdos160_upper_le_pow27",
+    "Erdos142.M29Erdos160ParabolaZ27.erdos160_z27_c8_exponent_bounds",
+    "Erdos142.M29Erdos160ParabolaZ27.erdos160_even_modulus_impossibility"
+  ],
+  "honest_scope": "Unconditionally verifies all 15 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 13 structural, reflection, non-vacuity, arbitrary-N, and rational-bracket theorems; 28 public theorems total, 0 warnings, standard axioms only), establishing (1) that any 2-colored nontrivial 4-AP in a carry-free box {0..M}^d (2*M < b) under the centered-parabola shell function G must satisfy the unique palindromic pattern G(x_0) = G(x_3) < G(x_1) = G(x_2) with G(x_1) - G(x_0) = 2 * stepEnergy (realized concretely at b = 7, M = 3, d = 1, x = 0, step = 1), (2) the universal cyclic base-M product-lift h(M^r) <= C^r together with the pure-kernel Z/27Z 8-color witness cycCol27 giving h(27^r) <= 8^r (exponent log 2 / log 3 in (41/65, 53/84), ~0.63093), and (3) the universal impossibility of strict all-step cyclic Erdős #160 colorings modulo any even M = 2*k (k >= 1). Formalizes elementary discrete-concavity and cyclic product-lift upper bounds only; it does not claim an asymptotic record for h(N), does not prove new bounds on r_k(N), and does not resolve Erdős Problem #142 or Erdős Problem #160, both of which remain open.",
+  "lines": 742
+}

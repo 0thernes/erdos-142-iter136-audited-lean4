@@ -1,0 +1,40 @@
+{
+  "module": 76,
+  "original_filename": "M29_M31_Rainbow160_Shannon_Core.lean",
+  "namespace": "Erdos142.M29M31RainbowShannon",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 35,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Unproved optimality upper bounds in raw Part 2 (`M31`): the raw docstrings declared `shannonC4j1Set j` (`|S_j| = j * (4*j + 1)`) optimal in `C_{4j+1} ⊠ C_{4j+1}` and `c7SqWitness10` (`|S| = 10`) optimal in `C_7 ⊠ C_7`, while proving only the lower-bound independent-set witnesses without matching upper bounds (and `shannon_C4j1_square_card` holds for `j = 0`, where `0 < 1 = alpha(C_1 ⊠ C_1)`). Closed unconditionally in the audited module via the universal Rosenfeld/Hales consecutive-row upper bounds `cycle_indep_card_ub` (`2 * |I| <= n` for `n >= 2`) and `cycle_square_indep_card_ub` (`2 * |S| <= n * (n / 2)` for `n >= 2`), yielding exact two-sided theorems `shannon_C4j1_square_exact_alpha` (`alpha(C_{4j+1} ⊠ C_{4j+1}) = j * (4*j + 1)` for all `j >= 1`), `shannon_C7_square_exact_alpha` (`alpha(C_7 ⊠ C_7) = 10`), and boundary sharpness `c1_square_alpha_exceeds_j0`.",
+    "Prose scope clarifications in raw Parts 2–3 (`M31` & `M29`) and raw Lean 4.36.0 compilation failures: all 15 original theorem statements are mathematically true verbatim, but (a) raw Part 2's header referred to `alpha(C_{4j+1} ⊠ C_{4j+1})` as 'Universal Optimal Odd-Cycle Shannon Capacity' whereas exact 2-fold independence numbers yield only lower bounds `Theta(C_n) >= sqrt(alpha(C_n ⊠ C_n))` and `Theta(C_{2m+1})` remains open for all odd `2m + 1 >= 7`; (b) raw Part 3 labeled modular rainbow-`k`-AP blocking (`x % (k - 1)`) and abstract pigeonhole counting (`N <= C * R3`) under Erdős #160 without formalizing Erdős #160's 4-AP `>= 3`-color predicate, and its parenthetical asserting every Erdős #160 color class on `{0..N-1}` is 3-AP-free overlooks boundary non-extendable 3-APs (witnessed on `{0..4}` in `erdos160_N5_color_class_contains_3ap`); and (c) raw `M076.lean` failed Lean 4.36.0 compilation due to `natFinSum_swap` inner-lambda simplification, `natFinSum_base_split` looping `simp` and single-line `;` chaining, unrewritten `em`/`ed` before `omega` in `strongProd_indep_product_is_indep`, single-line `;` chaining in `cycleAdj_diff_cases` and `erdos160_color_class_pigeonhole_lb`, unintroduced `let n := 4 * j + 1` binders in `shannon_C4j1_square_optimal_indep` and `shannon_C4j1_square_card`, an invalid `rcases_or` tactic typo on line 142, and an unused `hk` warning in `erdos160_rainbow_k_residue_blocker`."
+  ],
+  "headline_theorems": [
+    "Erdos142.M29M31RainbowShannon.strongProd_indep_product_is_indep",
+    "Erdos142.M29M31RainbowShannon.nonvacuity_strongProd_indep_product",
+    "Erdos142.M29M31RainbowShannon.shannon_C4j1_square_optimal_indep",
+    "Erdos142.M29M31RainbowShannon.shannon_C4j1_square_card",
+    "Erdos142.M29M31RainbowShannon.cycle_indep_card_ub",
+    "Erdos142.M29M31RainbowShannon.cycle_square_indep_card_ub",
+    "Erdos142.M29M31RainbowShannon.shannon_C4j1_square_ub",
+    "Erdos142.M29M31RainbowShannon.shannon_C4j1_square_exact_alpha",
+    "Erdos142.M29M31RainbowShannon.c1_square_alpha_exceeds_j0",
+    "Erdos142.M29M31RainbowShannon.shannon_C5_strict_supermultiplicativity",
+    "Erdos142.M29M31RainbowShannon.shannon_C7_square_10_indep",
+    "Erdos142.M29M31RainbowShannon.shannon_C7_square_ub",
+    "Erdos142.M29M31RainbowShannon.shannon_C7_square_exact_alpha",
+    "Erdos142.M29M31RainbowShannon.erdos160_rainbow_k_residue_blocker",
+    "Erdos142.M29M31RainbowShannon.erdos160_rainbow_k_residue_no_rainbow_kAP",
+    "Erdos142.M29M31RainbowShannon.erdos160_color_class_pigeonhole_lb",
+    "Erdos142.M29M31RainbowShannon.nonvacuity_erdos160_color_class_pigeonhole_lb",
+    "Erdos142.M29M31RainbowShannon.erdos160_N5_color_class_contains_3ap"
+  ],
+  "honest_scope": "Unconditionally proves all 15 original theorems verbatim without weakening (plus 20 matching upper-bound, exact-optimality, non-vacuity, strict-supermultiplicativity, and boundary-clarification theorems; 35 public theorems total, 0 warnings, constructive axioms [Quot.sound, propext] only) in standalone zero-Mathlib Lean 4.36.0 Core, establishing strong graph product independent-set supermultiplicativity, the exact two-sided 2-fold independence numbers alpha(C_{4j+1} ⊠ C_{4j+1}) = j*(4j+1) for all j >= 1 and alpha(C_7 ⊠ C_7) = 10 via the Rosenfeld/Hales consecutive-row bound, strict supermultiplicativity on C_5 ⊠ C_5 (5 > 2*2), residue-class rainbow-k-AP blocking, and the sharp abstract color-class pigeonhole bound N <= C * R3. Does not compute higher-power Shannon capacities Theta(C_{2m+1}) for odd 2m+1 >= 7, does not formalize Erdős #160 colorings in general or prove asymptotic bounds on h(N) or r_k(N), and Erdős Problem #142 (as well as Erdős #160) remains open.",
+  "lines": 884
+}

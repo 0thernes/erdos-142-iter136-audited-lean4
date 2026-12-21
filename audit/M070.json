@@ -1,0 +1,37 @@
+{
+  "module": 70,
+  "original_filename": "S3S4_PolySzem_UkInverse_Unify.lean",
+  "namespace": "Erdos142.S3S4PolySzemUkUnify",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 41,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.S3S4PolySzemUkUnify.s3_poly_pet_vdc_step",
+    "Erdos142.S3S4PolySzemUkUnify.s3_poly_pet_shift_elim",
+    "Erdos142.S3S4PolySzemUkUnify.s3_mod_basepoint_cancel",
+    "Erdos142.S3S4PolySzemUkUnify.s3_poly_pet_vdc_step_sharp_const_one",
+    "Erdos142.S3S4PolySzemUkUnify.s3_finDiff_deg_drop_identities",
+    "Erdos142.S3S4PolySzemUkUnify.s4_uk_monotonicity_tower",
+    "Erdos142.S3S4PolySzemUkUnify.s4_u1_le_uk_tower",
+    "Erdos142.S3S4PolySzemUkUnify.s4_uk_degree_r_sign_phase_invariance",
+    "Erdos142.S3S4PolySzemUkUnify.s4_poly_correlation_converse",
+    "Erdos142.S3S4PolySzemUkUnify.s4_uk1_const_one",
+    "Erdos142.S3S4PolySzemUkUnify.s4_uk_monotonicity_tower_sharp_one",
+    "Erdos142.S3S4PolySzemUkUnify.s4_u1_le_uk_tower_sharp_one",
+    "Erdos142.S3S4PolySzemUkUnify.nonvacuity_signPolyDeg_deg1_even",
+    "Erdos142.S3S4PolySzemUkUnify.nonvacuity_signPolyDeg_deg2_mul4",
+    "Erdos142.S3S4PolySzemUkUnify.nonvacuity_signPolyDeg_deg3_mul4",
+    "Erdos142.S3S4PolySzemUkUnify.s4_poly_correlation_converse_sharp",
+    "Erdos142.S3S4PolySzemUkUnify.hasSignPolyDeg_odd_const"
+  ],
+  "honest_scope": "Unconditionally proves all 26 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 15 supplementary basepoint-cancellation, sharpness, non-vacuity, closure, and structural-boundary theorems, totaling 41 public theorems, 0 warnings, standard axioms only), establishing a single-step Van der Corput / Cauchy-Schwarz PET decoupling inequality and modular basepoint shift invariance for arbitrary function families on Z/NZ, degree-0..3 finite-difference identities over Int, universal all-r Gowers U^{r+1} monotonicity and U^1 -> U^{r+1} towers (exact at f = 1), all-r invariance of Uk1 under real {-1, +1}-valued Gowers degree-r sign phases HasSignPolyDeg, the sharp degree-r sign-polynomial correlation converse, genuine degree-1 (all even N = 2k) and degree-2/degree-3 (all N = 4k) witnesses, and the odd-modulus collapse of real {-1, +1} sign phases to constants. Does not formalize iterated PET induction for polynomial Szemerédi theorems, complex root-of-unity phases or nilsequences, Gowers U^{r+1} inverse theorems (only the correlation converse is proved), or any asymptotic bound on r_k(N), and Erdős Problem #142 remains open.",
+  "lines": 1029
+}

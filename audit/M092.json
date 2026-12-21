@@ -1,0 +1,30 @@
+{
+  "module": 92,
+  "original_filename": "M03_M04_HigherK_PolyBarrier_Exact.lean",
+  "namespace": "Erdos142.M03M04HigherKPolyBarrier",
+  "original_raw_compile": "TIMEOUT",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 23,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03M04HigherKPolyBarrier.binomial_expand_int",
+    "Erdos142.M03M04HigherKPolyBarrier.universal_iterated_diff_vanishes_on_low_deg",
+    "Erdos142.M03M04HigherKPolyBarrier.iterDiff_monomial_top_degree",
+    "Erdos142.M03M04HigherKPolyBarrier.iterDiff_eq_alternating_binomial_sum",
+    "Erdos142.M03M04HigherKPolyBarrier.iterDiff_poly_vanishes_of_deg_lt",
+    "Erdos142.M03M04HigherKPolyBarrier.alternating_binomial_poly_vanishes",
+    "Erdos142.M03M04HigherKPolyBarrier.iterDiff_poly_exact_top_degree",
+    "Erdos142.M03M04HigherKPolyBarrier.bitSet_encMask",
+    "Erdos142.M03M04HigherKPolyBarrier.hasCyclicKAP_false_iff_free",
+    "Erdos142.M03M04HigherKPolyBarrier.cyclic_kap_ub_from_decide",
+    "Erdos142.M03M04HigherKPolyBarrier.m03_m04_exact_cyclic_r4_r5_benchmarks"
+  ],
+  "honest_scope": "Unconditionally proves all 19 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus 4 supplementary polynomial-annihilation, top-degree extraction, and bidirectional hasCyclicKAP correctness theorems; 23 public theorems, 0 warnings, axioms strictly [Quot.sound, propext], compiling in ~3.4s vs. the raw >45s timeout), establishing universal all-k integer binomial expansion, degree-<k iterated finite-difference vanishing, the exact top-degree factorial law Delta_d^k(u^k) = k!*d^k, the alternating binomial representation along (k+1)-APs, bitmask encoding, and exact finite cyclic extrema r_4(Z/5Z) = 3, r_4(Z/7Z) = 4, and r_5(Z/7Z) = 4. Does not formalize higher-order Gowers inverse theorems, slice-rank or Croot-Lev-Pach bounds for k >= 4, cyclic extrema for general primes, or any asymptotic density bound resolving Erdos Problem #142, which remains open.",
+  "lines": 483
+}

@@ -1,0 +1,28 @@
+{
+  "module": 11,
+  "original_filename": "PlunneckeRuzsaCore.lean",
+  "namespace": "Erdos142.PlunneckeRuzsa",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 38,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.PlunneckeRuzsa.countBelow_le_of_inj",
+    "Erdos142.PlunneckeRuzsa.petridis_minimizer_exists",
+    "Erdos142.PlunneckeRuzsa.petridis_add_one",
+    "Erdos142.PlunneckeRuzsa.petridis_core_inequality",
+    "Erdos142.PlunneckeRuzsa.plunnecke_iterated_sumset",
+    "Erdos142.PlunneckeRuzsa.ruzsa_sumset_triangle",
+    "Erdos142.PlunneckeRuzsa.plunnecke_ruzsa_mB_minus_nB",
+    "Erdos142.PlunneckeRuzsa.nonvacuity_plunnecke_ruzsa"
+  ],
+  "honest_scope": "Unconditionally proves all 37 original theorems verbatim (plus a concrete Z/5Z non-vacuity check nonvacuity_plunnecke_ruzsa) in standalone zero-Mathlib Lean 4.36.0 Core, establishing finite bitmask Petridis minimizer existence, Petridis's core inequality |X0+B+C|*|X0| <= |X0+B|*|X0+C|, iterated Plünnecke growth |X0+kB| <= K^k*|X0|, sumset-form Ruzsa triangle inequality |X|*|U-V| <= |X+U|*|X+V|, and the full Plünnecke-Ruzsa inequality |mB - nB| <= K^(m+n)*|A| on Z/NZ for all N > 0, 0 < |A|, and integer K : Nat. Formalizes the classical finite cyclic-group theorem only (not general abelian groups or rational doubling constants), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1194
+}

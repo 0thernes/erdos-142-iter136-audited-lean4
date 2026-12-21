@@ -1,0 +1,31 @@
+{
+  "module": 114,
+  "original_filename": "M03_UniversalSkewSymmetry_AnnihilationCore.lean",
+  "namespace": "Erdos142.M03UniversalSkewSymmetryAnnihilation",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 65,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.int_cs_2d",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.intFinSum_f5_translate",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.cyc5_trace_sq_le_4_gnorm",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.gnorm_mul_zeta",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.zero_abs_zeta_trace_amgm",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.f5_char_orthog_trace",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.m03_universal_skew_symmetry_annihilation_cyc5",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.m03_automatic_low_rank_symmetry_floor",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.m03_kernel_restriction_exact_symmetry_and_quad_potential",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.nonvacuity_m03_skew_sym_f5_2",
+    "Erdos142.M03UniversalSkewSymmetryAnnihilation.nonvacuity_m03_sym_floor_and_quad_potential"
+  ],
+  "honest_scope": "Unconditionally proves all 60 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary algebraic-refactor and concrete non-vacuity theorems; 65 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext], compiling in ~4.4s after eliminating slow local-context grind saturation), establishing F_5^n arithmetic, Z[zeta_5] trace-norm bounds and character orthogonality, the universal skew-symmetry annihilation bound Phi^2 <= 16 * 5^n * kerSkewCount n M MT * (L2_f5 n f)^4, its low-rank symmetry floor corollary, exact symmetry on V = ker(M - MT) with mod-5 quadratic potential integration for Q(u) = (3 * <M u, u>) % 5, and concrete non-vacuity witnesses including a strictly skew-symmetric F_5^2 operator with kerSkewCount = 1. Formalizes only the symmetry-annihilation and quadratic-integration step of the Gowers U^3(F_5^n) inverse framework; does not prove linearity extraction (Bogolyubov-Ruzsa/Freiman), full U^3(F_5^n) inverse bounds, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 1360
+}

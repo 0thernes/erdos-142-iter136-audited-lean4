@@ -1,0 +1,36 @@
+{
+  "module": 32,
+  "original_filename": "F7_EllenbergGijswijt_3AP.lean",
+  "namespace": "Erdos142.EllenbergGijswijtF7",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "EXPANDED_FROM_GENERATOR_AND_VERIFIED",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 41,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Unexpanded Python f-string template placeholder `{arms_c1_7_str}` in `C1_7` (and Python f-string escaped double-brace implicit binders `{{f g : Nat -> Nat}}` in `finSum_congr`, `finSum_mono`, and `finSum_mod7_congr`) prevented raw Lean 4.36.0 compilation; expanded using the independently verified exact 29-term coefficient table of `1 - (u + 5*v + w)^6 mod 7` and kernel-checked over all 343 triples in `(Fin 7)^3`."
+  ],
+  "headline_theorems": [
+    "Erdos142.EllenbergGijswijtF7.f7_homog_exists_nonzero",
+    "Erdos142.EllenbergGijswijtF7.f7_kernel_large_support",
+    "Erdos142.EllenbergGijswijtF7.diagonal_tensor_slice_rank_lb_7",
+    "Erdos142.EllenbergGijswijtF7.C1_7_sum_eq_delta_fin",
+    "Erdos142.EllenbergGijswijtF7.C1_7_eval_eq_one_sub_pow6",
+    "Erdos142.EllenbergGijswijtF7.prod_indicator_eq_monom_sum_7",
+    "Erdos142.EllenbergGijswijtF7.ellenberg_gijswijt_f7_heptanomial_bound",
+    "Erdos142.EllenbergGijswijtF7.chernoff_gen_sum_7",
+    "Erdos142.EllenbergGijswijtF7.ellenberg_gijswijt_f7_exp_general",
+    "Erdos142.EllenbergGijswijtF7.ellenberg_gijswijt_f7_exp_3_4",
+    "Erdos142.EllenbergGijswijtF7.ellenberg_gijswijt_f7_exp_10_13",
+    "Erdos142.EllenbergGijswijtF7.ellenberg_gijswijt_f7_bases_lt_seven",
+    "Erdos142.EllenbergGijswijtF7.nonvacuity_is3APFree7_cube",
+    "Erdos142.EllenbergGijswijtF7.nonvacuity_diagonal_tensor_slice_rank_lb_7"
+  ],
+  "honest_scope": "Expands the raw draft's unexpanded `{arms_c1_7_str}` Python template placeholder with the independently verified exact 29-term coefficient table of `1 - (u + 5*v + w)^6 mod 7` and proves all 36 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary support-count, polynomial-identity, sub-7 base, and all-dimension nonvacuity/tightness checks), yielding the complete machine-checked Ellenberg-Gijswijt 3-AP upper bound on F_7^n: |A| <= 3 * heptanomialLowCard n, 2304^n * |A| <= 3 * 14197^n (base < 6.16190 < 7), and 2856100^n * |A| <= 3 * 17582839^n (base < 6.15625 < 7) for every n and every 3-AP-free subset A of F_7^n. This is a formalized known finite-field 3-AP theorem (Ellenberg-Gijswijt 2017; Tao 2016), does not bound 4-AP or 5-AP sets in F_7^n or integer r_k(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1412
+}

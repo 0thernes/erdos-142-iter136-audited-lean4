@@ -1,0 +1,32 @@
+{
+  "module": 12,
+  "original_filename": "Gowers_Uk_InductiveCore.lean",
+  "namespace": "Erdos142.GowersUk",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 25,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.GowersUk.intFinSum_mod_shift_eq",
+    "Erdos142.GowersUk.intFinSum_sq_le_mul_sum_sq",
+    "Erdos142.GowersUk.gowersU_nonneg",
+    "Erdos142.GowersUk.gowersU_shift_eq",
+    "Erdos142.GowersUk.gowersU_scale_eq",
+    "Erdos142.GowersUk.sum_corr_eq_gowersU1",
+    "Erdos142.GowersUk.gowersU_mono",
+    "Erdos142.GowersUk.cubeSum_eq_gowersU",
+    "Erdos142.GowersUk.gowersU_congr",
+    "Erdos142.GowersUk.gowersU_const",
+    "Erdos142.GowersUk.gowersU_mono_tight_const",
+    "Erdos142.GowersUk.gowersU_neg"
+  ],
+  "honest_scope": "Unconditionally proves all 18 original theorems verbatim without weakening (plus 7 supplementary helper, fidelity, and sharpness theorems) for all signed functions f : Nat -> Int on Z/NZ in standalone zero-Mathlib Lean 4.36.0, establishing arbitrary-order unnormalized Gowers U^s non-negativity, modular shift invariance, exact 2^s-power scaling homogeneity, equivalence with the explicit s-fold iterated discrete-derivative cube sum, general all-order monotonicity (gowersU N s f)^2 <= N^s * gowersU N (s + 1) f for all s >= 1 and N > 0, and exact sharpness on constant functions. These are classical foundational properties of Gowers uniformity norms and do not formalize Gowers inverse theorems, generalized von Neumann bounds, or any resolution of Erdős Problem #142, which remains open.",
+  "lines": 471
+}

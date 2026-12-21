@@ -1,0 +1,34 @@
+{
+  "module": 113,
+  "original_filename": "M03_SymplecticSubspace_PoissonDualityCore.lean",
+  "namespace": "Erdos142.M03SymplecticSubspacePoisson",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 62,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03SymplecticSubspacePoisson.intFinSum_f5_translate",
+    "Erdos142.M03SymplecticSubspacePoisson.f5_char_orthog_trace",
+    "Erdos142.M03SymplecticSubspacePoisson.W_spec_eq_parallelogram_sum",
+    "Erdos142.M03SymplecticSubspacePoisson.f5_symplectic_self_duality",
+    "Erdos142.M03SymplecticSubspacePoisson.f5_2d_subspace_symplectic_poisson_exact",
+    "Erdos142.M03SymplecticSubspacePoisson.f5_total_bilinear_spectrum_mass_exact",
+    "Erdos142.M03SymplecticSubspacePoisson.m03_codim_r_2d_subspace_density_to_dual_jump",
+    "Erdos142.M03SymplecticSubspacePoisson.cTrace_mul_conj_eq_diff_sq_sum",
+    "Erdos142.M03SymplecticSubspacePoisson.W_spec_nonneg",
+    "Erdos142.M03SymplecticSubspacePoisson.W_spec_origin_exact",
+    "Erdos142.M03SymplecticSubspacePoisson.f5_2d_subspace_avg_lower_bound",
+    "Erdos142.M03SymplecticSubspacePoisson.m03_codim_r_2d_subspace_nonzero_dual_excess",
+    "Erdos142.M03SymplecticSubspacePoisson.nonvacuity_f5_2d_subspace_symplectic_poisson",
+    "Erdos142.M03SymplecticSubspacePoisson.nonvacuity_m03_codim_r_2d_subspace_density_to_dual_jump"
+  ],
+  "honest_scope": "Unconditionally verifies all 54 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 8 supplementary theorems proving the 10-square factorization and non-negativity of W_spec, exact origin value 4 * (L2_f5 n f)^2, automatic subspace-average lower bound, off-origin dual energy excess over the 5^r - 1 nonzero dual vectors, and explicit coupled-subspace non-vacuity witnesses on F_5^1 with p = 1, q = 2; 62 public theorems total, 0 warnings, standard axioms only), establishing exact Z[zeta_5]-trace character orthogonality, parallelogram expansion, symplectic self-duality, codimension-r 2D-subspace symplectic Poisson summation, total bilinear spectral mass 4 * 5^n * (L2_f5 n f)^2, and the algebraic implication from a 2D-subspace density jump to a 5^r-term dual energy jump. Does not construct density-jumping 2D subspaces for 4-AP-free sets, does not formalize Gowers U^3 inverse theory or bilinear Bogolyubov machinery, and does not prove asymptotic bounds on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 1077
+}

@@ -1,0 +1,30 @@
+{
+  "module": 62,
+  "original_filename": "Z_Gowers98_U3_InverseStep.lean",
+  "namespace": "Erdos142.ZGowers98U3Inverse",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 26,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.ZGowers98U3Inverse.int_cs_2d",
+    "Erdos142.ZGowers98U3Inverse.intFinSum_mod_add_eq",
+    "Erdos142.ZGowers98U3Inverse.z_csg_u3_axis1_step",
+    "Erdos142.ZGowers98U3Inverse.cube8_Z_swap23",
+    "Erdos142.ZGowers98U3Inverse.cube8_Z_swap12",
+    "Erdos142.ZGowers98U3Inverse.z_csg_u3_8func",
+    "Erdos142.ZGowers98U3Inverse.z_u2_sq_le_n2_u3",
+    "Erdos142.ZGowers98U3Inverse.z_u3_popular_shift_set",
+    "Erdos142.ZGowers98U3Inverse.z_u2_u3_const_sharp",
+    "Erdos142.ZGowers98U3Inverse.nonvacuity_pop_shift"
+  ],
+  "honest_scope": "Unconditionally proves all 22 original theorems verbatim without weakening (plus 4 supplementary constant-1 evaluation, sharpness, and non-vacuity checks) for integer functions f : Nat -> Int on Z/NZ (0 < N) in standalone zero-Mathlib Lean 4.36.0 Core, establishing the exact 8-function cyclic U^3 Gowers-Cauchy-Schwarz inequality (constant 1), unbounded cyclic monotonicity U2_Z(f)^2 <= N^2 * U3_Z(f), and the Gowers (1998) popular-shift extraction U3_Z(f) <= 2 * N^3 * |H_pop| for functions with f(x)^2 <= 1 (i.e. values in {-1, 0, 1}). Does not formalize the full Gowers (1998) or Green-Tao U^3(Z/NZ) inverse theorem (no Fourier frequency extraction, Balog-Szemerédi-Gowers, Freiman/Bohr linear-phase extraction, or quadratic-phase correlation) or unscaled rational balanced indicators 1_A - alpha, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 661
+}

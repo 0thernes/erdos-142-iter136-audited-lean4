@@ -1,0 +1,33 @@
+{
+  "module": 27,
+  "original_filename": "F5_Zeta5_U2_InverseCore.lean",
+  "namespace": "Erdos142.F5Zeta5U2Inverse",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 62,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F5Zeta5U2Inverse.Cyc5.galoisNorm_nonneg",
+    "Erdos142.F5Zeta5U2Inverse.Cyc5.galoisNorm_mul_conj_eq_sq",
+    "Erdos142.F5Zeta5U2Inverse.Cyc5.galoisNorm_sq_sub_sq_eq",
+    "Erdos142.F5Zeta5U2Inverse.Cyc5.galoisNorm_mul_self_le",
+    "Erdos142.F5Zeta5U2Inverse.f5_orthogonality",
+    "Erdos142.F5Zeta5U2Inverse.f5_inversion",
+    "Erdos142.F5Zeta5U2Inverse.f5_plancherel",
+    "Erdos142.F5Zeta5U2Inverse.f5_parseval_galoisNorm",
+    "Erdos142.F5Zeta5U2Inverse.f5_corr_hat",
+    "Erdos142.F5Zeta5U2Inverse.f5_u2_eq_galois_l4",
+    "Erdos142.F5Zeta5U2Inverse.f5_u2_inverse_exists",
+    "Erdos142.F5Zeta5U2Inverse.nonvacuity_f5_u2_inverse",
+    "Erdos142.F5Zeta5U2Inverse.f5_large_spectrum_bound"
+  ],
+  "honest_scope": "Unconditionally proves all 61 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus general nonvacuity nonvacuity_f5_u2_inverse for all n : Nat), establishing exact Z[ζ_5] Galois-2 norm identities (galoisNorm(u)^2 - galoisNorm(u^2) = galoisNorm(u * σ_2(u)) >= 0), F_5^n character orthogonality, Fourier inversion, Plancherel, Galois-norm Parseval, the autocorrelation transform, the exact U^2-to-Fourier l^4 identity, the exact constant-1 U^2 inverse theorem, and the Bogolyubov-Chang Parseval large-spectrum bound specCard5(A, eta) * eta <= 2 * 5^n * |A|. These are classical finite harmonic-analysis theorems formulated algebraically over Z[ζ_5]; higher-order Gowers U^k (k >= 3) inverse theory and asymptotic bounds for r_k(N) are not proved, and Erdős Problem #142 remains open.",
+  "lines": 991
+}

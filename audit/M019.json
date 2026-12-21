@@ -1,0 +1,34 @@
+{
+  "module": 19,
+  "original_filename": "F3_Exact_Meshulam_Roth.lean",
+  "namespace": "Erdos142.MeshulamF3",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 70,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.MeshulamF3.Eis.norm_mul",
+    "Erdos142.MeshulamF3.Eis.twoRe_cube_sq_le",
+    "Erdos142.MeshulamF3.Eis.hyperplane_norm_le",
+    "Erdos142.MeshulamF3.sq_sum_le_of_sq_le",
+    "Erdos142.MeshulamF3.chi3_sum_single",
+    "Erdos142.MeshulamF3.f3_parseval",
+    "Erdos142.MeshulamF3.f3_capset_cube_sum",
+    "Erdos142.MeshulamF3.hyperplane_slice_is_capset",
+    "Erdos142.MeshulamF3.hyperplane_slice_card",
+    "Erdos142.MeshulamF3.hat3_eq_fibers",
+    "Erdos142.MeshulamF3.bestNonzeroFreq_spec",
+    "Erdos142.MeshulamF3.meshulam_growth_bounds",
+    "Erdos142.MeshulamF3.meshulam_capset_bound",
+    "Erdos142.MeshulamF3.nonvacuity_capset_f3_2"
+  ],
+  "honest_scope": "Unconditionally proves all 69 original theorems verbatim without weakening (plus a concrete 4-point F_3^2 cap-set non-vacuity check nonvacuity_capset_f3_2) in standalone zero-Mathlib Lean 4.36.0 Core, establishing the exact Eisenstein ring Z[ω] arithmetic, Parseval's identity, the cubic cap-set Fourier identity, affine hyperplane slicing, and Meshulam's quantitative cap-set bound (n + 1) * |A| <= 2 * 3^n on F_3^n for all n : Nat. Formalizes Meshulam's classical 1995 F_3^n theorem only; it does not formalize the Ellenberg-Gijswijt exponential cap-set bound, integer r_3(N) bounds, or resolve Erdős Problem #142, which remains open.",
+  "lines": 1656
+}

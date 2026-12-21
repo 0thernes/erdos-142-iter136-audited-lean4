@@ -1,0 +1,37 @@
+{
+  "module": 36,
+  "original_filename": "F7_Cyclotomic_Zeta7_Core.lean",
+  "namespace": "Erdos142.F7CyclotomicZeta7",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 67,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7CyclotomicZeta7.Cyc7.tr_mul_conj_eq_2gnorm",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_nonneg",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_eq_zero_iff",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_ofInt",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_zetaPow",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_mul_conj_eq_sq",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_sq_sub_mul_self",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.galoisNorm_mul_self_le",
+    "Erdos142.F7CyclotomicZeta7.Cyc7.tr_mul_conj_zeta_lb",
+    "Erdos142.F7CyclotomicZeta7.f7_orthogonality",
+    "Erdos142.F7CyclotomicZeta7.f7_inversion",
+    "Erdos142.F7CyclotomicZeta7.f7_parseval_galoisNorm",
+    "Erdos142.F7CyclotomicZeta7.f7_corr_hat",
+    "Erdos142.F7CyclotomicZeta7.f7_u2_eq_galois_l4",
+    "Erdos142.F7CyclotomicZeta7.f7_u2_inverse_exact",
+    "Erdos142.F7CyclotomicZeta7.nonvacuity_f7_u2_inverse",
+    "Erdos142.F7CyclotomicZeta7.f7_large_spectrum_bound"
+  ],
+  "honest_scope": "Unconditionally proves all 63 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus three normalization/positive-definiteness checks galoisNorm_eq_zero_iff, galoisNorm_ofInt, galoisNorm_zetaPow and the general nonvacuity witness nonvacuity_f7_u2_inverse for all n : Nat), establishing exact Z[ζ_7] ring/conjugation/Galois-2 3-cycle identities (galoisNorm(u)^2 - galoisNorm(u^2) = 2 * galoisNorm(u * σ_2(u)) >= 0), the root-of-unity trace lower bound -2 * galoisNorm(u) <= tr(u * conj(u) * ζ_7^r), F_7^n character orthogonality, Fourier inversion, Galois-norm Parseval (exact factor 3), the autocorrelation Fourier transform, the U^2 = l^4 identity, the exact U^2 inverse theorem U2_f7(f) <= galoisNorm(hat f(γ)) * L2_f7(f), and the large-spectrum bound specCard7(f, eta) * eta <= 3 * 7^n * L2_f7(f). These are classical finite harmonic-analysis results formulated algebraically over Z[ζ_7]; higher-order Gowers U^k (k >= 3) inverse theory, 5-AP counting bounds, and asymptotic bounds for r_k(N) are not proved, and Erdős Problem #142 remains open.",
+  "lines": 1105
+}

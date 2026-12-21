@@ -1,0 +1,35 @@
+{
+  "module": 105,
+  "original_filename": "M03_MixedFactor_QuadSpreadness_120xCore.lean",
+  "namespace": "Erdos142.M03MixedFactorSpreadness120x",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 27,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03MixedFactorSpreadness120x.intFinSum_bijection",
+    "Erdos142.M03MixedFactorSpreadness120x.intFinSum_bijection2",
+    "Erdos142.M03MixedFactorSpreadness120x.int_cs_1d",
+    "Erdos142.M03MixedFactorSpreadness120x.int_cs_2d",
+    "Erdos142.M03MixedFactorSpreadness120x.fiberFluct_sum_zero",
+    "Erdos142.M03MixedFactorSpreadness120x.intFinSum_mod_add",
+    "Erdos142.M03MixedFactorSpreadness120x.intFinSum_mod_affine",
+    "Erdos142.M03MixedFactorSpreadness120x.m03_mixed_factor_exact_16term_orthogonal_decomp",
+    "Erdos142.M03MixedFactorSpreadness120x.m03_mixed_factor_quadratic_interference_bound",
+    "Erdos142.M03MixedFactorSpreadness120x.quad_incl_excl_box",
+    "Erdos142.M03MixedFactorSpreadness120x.m03_mixed_factor_spreadness_implies_4ap_mixing",
+    "Erdos142.M03MixedFactorSpreadness120x.m03_mixed_factor_120x_multiplicative_atom_increment",
+    "Erdos142.M03MixedFactorSpreadness120x.m03_mixed_factor_const_fiber_eval",
+    "Erdos142.M03MixedFactorSpreadness120x.nonvacuity_m03_spreadness_mixing",
+    "Erdos142.M03MixedFactorSpreadness120x.nonvacuity_m03_120x_atom_increment"
+  ],
+  "honest_scope": "Unconditionally verifies all 23 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 4 supplementary theorems establishing all-G > 0 modular translation invariance intFinSum_mod_add covering G = 1 and H = 1, constant-fiber evaluation T4_mix = G^3 * T4_lin, a boundary-tight non-constant spreadness witness on H = 1, G = 2, and a concrete 4-AP-free non-vacuity witness on H = 11, G = 2; 27 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), proving on the abstract finite product model Z/HZ x Z/GZ with linear 4-APs on H and third-difference quadratic constraint t3 = t0 - 3*t1 + 3*t2 (mod G): exact 14-of-16 cross-term annihilation G^4 * T4_mix(f) = G^3 * T4_lin(rowSum f) + T4_mix(fiberFluct f) when gcd(G, 3) = 1, the physical-space Cauchy-Schwarz bound (T4_mix(g))^2 <= (G * varSum^2)^2 for all H, G > 0, spreadness-to-mixing 407 * S_tot^4 <= 625 * H^2 * G * T4_mix(f) under 5 * H * G * M_cap <= 6 * S_tot, and the contrapositive >1.20x atom increment under 4-AP deficiency. Does not formalize Gowers-Wolf or Green-Tao polynomial-factor equidistribution, inverse U^3 theory, or any transfer from subsets of F_p^n or {1, ..., N} to this product model, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1288
+}

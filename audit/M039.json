@@ -1,0 +1,38 @@
+{
+  "module": 39,
+  "original_filename": "F7_Bogolyubov_SubspaceCore.lean",
+  "namespace": "Erdos142.F7Bogolyubov",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 79,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7Bogolyubov.Cyc7.tr_mul_conj_eq_2gnorm",
+    "Erdos142.F7Bogolyubov.Cyc7.galoisNorm_nonneg",
+    "Erdos142.F7Bogolyubov.Cyc7.galoisNorm_mul_conj_eq_sq",
+    "Erdos142.F7Bogolyubov.Cyc7.galoisNorm_mul_self_le",
+    "Erdos142.F7Bogolyubov.Cyc7.tr_mul_conj_zeta_lb",
+    "Erdos142.F7Bogolyubov.chi7_sum_single",
+    "Erdos142.F7Bogolyubov.f7_parseval_set",
+    "Erdos142.F7Bogolyubov.f7_r4SumDiff_fourier",
+    "Erdos142.F7Bogolyubov.inAnnihilator7_zero",
+    "Erdos142.F7Bogolyubov.inAnnihilator7_add",
+    "Erdos142.F7Bogolyubov.inAnnihilator7_neg",
+    "Erdos142.F7Bogolyubov.f7_large_spectrum_bound",
+    "Erdos142.F7Bogolyubov.f7_bogolyubov_r4_lower_bound_sharp",
+    "Erdos142.F7Bogolyubov.f7_bogolyubov_r4_lower_bound",
+    "Erdos142.F7Bogolyubov.f7_bogolyubov_r4_nonpos_eta",
+    "Erdos142.F7Bogolyubov.exists_rep_of_r4SumDiff7_pos",
+    "Erdos142.F7Bogolyubov.f7_bogolyubov_subspace_inclusion",
+    "Erdos142.F7Bogolyubov.nonvacuity_f7_bogolyubov"
+  ],
+  "honest_scope": "Unconditionally proves all 72 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 7 supplementary theorems for Cyc7.galoisNorm_ofInt, the sharper (7^n - |A|) Bogolyubov lower bound, the non-positive-eta regime bound, and a concrete non-subspace F_7^2 non-vacuity witness with |A| = 41, eta = 10, and nonzero x = 7 in Ann(Spec_10(A))), establishing exact Z[ζ_7] ring/Galois-norm/trace bounds, F_7^n character orthogonality and Parseval (factor 3), the 4-fold sum-difference Fourier identity, annihilator subspace closure, the large-spectrum bound |Spec_eta(A)| * eta <= 3 * 7^n * |A|, the constant-1 Bogolyubov lower bound, and explicit 4-tuple containment Ann(Spec_eta(A)) subseteq 2A - 2A whenever 0 <= eta, 0 < |A|, and eta * 7^n < |A|^3. This formalizes the classical Fourier-analytic Bogolyubov (1939) annihilator-subspace lemma over F_7^n without proving a codimension-to-cardinality lower bound for Ann(Spec_eta(A)) or Sanders' quasi-polynomial Bogolyubov-Ruzsa theorem, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1168
+}

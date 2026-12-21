@@ -1,0 +1,32 @@
+{
+  "module": 51,
+  "original_filename": "F7_Symm3Tensor_AnalyticRank.lean",
+  "namespace": "Erdos142.F7Symm3TensorAnalyticRank",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 58,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7Symm3TensorAnalyticRank.chi7_sum_single",
+    "Erdos142.F7Symm3TensorAnalyticRank.trilin7_eq_f7Dot_sliceVecZ",
+    "Erdos142.F7Symm3TensorAnalyticRank.bias3_eq_zero_slices",
+    "Erdos142.F7Symm3TensorAnalyticRank.zeroSlices3_axis_symmetry",
+    "Erdos142.F7Symm3TensorAnalyticRank.f7_linear_map_kernel_lb",
+    "Erdos142.F7Symm3TensorAnalyticRank.nonvacuity_f7_linear_map_kernel_lb",
+    "Erdos142.F7Symm3TensorAnalyticRank.f7_subspace_card_lb",
+    "Erdos142.F7Symm3TensorAnalyticRank.lovett_arank_le_prank_f7",
+    "Erdos142.F7Symm3TensorAnalyticRank.nonvacuity_lovett_arank_le_prank_f7",
+    "Erdos142.F7Symm3TensorAnalyticRank.diagCubic3_zeroSlices_eq_13_pow",
+    "Erdos142.F7Symm3TensorAnalyticRank.diagCubic3_bias3_eq",
+    "Erdos142.F7Symm3TensorAnalyticRank.diagCubic3_prank_lb"
+  ],
+  "honest_scope": "Unconditionally proves all 52 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus six supplementary helper, nonvacuity, and corollary theorems: encodeBase7_congr, f7Dot_pow7_left, nonvacuity_f7_linear_map_kernel_lb, nonvacuity_lovett_arank_le_prank_f7 on diagTensor3 for all n <= r + s + t, diagCubic3_bias3_eq, and diagCubic3_prank_lb), establishing the exact Z[ζ_7] trilinear bias = zero-slice identity ∑_{x,y,z ∈ F_7^n} ζ_7^{T(x,y,z)} = 7^n * zeroSlices3 n T and its 3-axis permutation symmetry, the pure-Nat subgroup kernel pigeonhole bound and Lovett's exact order-3 inequality 7^(2*n) <= 7^(r+s+t) * zeroSlices3 n T (arank <= prank), and the exact zero-slice count zeroSlices3 n diagTensor3 = 13^n (bias (13/49)^n and partition-rank lower bound 2 * n < 3 * (r + s + t) for n >= 1) for the diagonal 3-tensor D_n. Does not formalize converse partition-rank-by-analytic-rank bounds (Janzer/Milićević/Cohen–Moshkovitz), higher-order d >= 4 tensors, or Gowers U^4 inverse / 5-AP density-increment bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1462
+}

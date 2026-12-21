@@ -1,0 +1,25 @@
+{
+  "module": 9,
+  "original_filename": "RuzsaCoveringCore.lean",
+  "namespace": "Erdos142.RuzsaCovering",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 22,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.RuzsaCovering.countBelow_mod_shift_eq",
+    "Erdos142.RuzsaCovering.setCard_subMod_eq",
+    "Erdos142.RuzsaCovering.greedyPack_inv",
+    "Erdos142.RuzsaCovering.ruzsa_covering_lemma",
+    "Erdos142.RuzsaCovering.ruzsa_covering_of_doubling",
+    "Erdos142.RuzsaCovering.nonvacuity_ruzsa_covering_of_doubling"
+  ],
+  "honest_scope": "Unconditionally proves all 21 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 without Classical.choice (plus an explicit nonvacuity witness nonvacuity_ruzsa_covering_of_doubling), establishing Ruzsa's covering lemma on Z/NZ via an explicit greedy maximal disjoint-translate packing T ⊆ A with |T| * |B| <= |A + B| and A ⊆ T + (B - B), together with its doubling corollary |A + B| <= K * |B| -> |T| <= K for all N > 0 and nonempty B. Does not establish bounds on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 527
+}

@@ -1,0 +1,35 @@
+{
+  "module": 24,
+  "original_filename": "F5_Gowers_U3_4AP_Bridge.lean",
+  "namespace": "Erdos142.F5Gowers4AP",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 32,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F5Gowers4AP.f5Add_assoc",
+    "Erdos142.F5Gowers4AP.f5Scale2_add",
+    "Erdos142.F5Gowers4AP.f5Scale3_add",
+    "Erdos142.F5Gowers4AP.f5Scale3_scale2",
+    "Erdos142.F5Gowers4AP.f5Scale2_scale3",
+    "Erdos142.F5Gowers4AP.intFinSum_f5Add_eq",
+    "Erdos142.F5Gowers4AP.intFinSum_f5Scale2_eq",
+    "Erdos142.F5Gowers4AP.intFinSum_f5Scale3_eq",
+    "Erdos142.F5Gowers4AP.intFinSum_cauchy_schwarz",
+    "Erdos142.F5Gowers4AP.intFinSum2_cauchy_schwarz",
+    "Erdos142.F5Gowers4AP.expand_pair_3ap_f5",
+    "Erdos142.F5Gowers4AP.expand_triple_4ap_f5",
+    "Erdos142.F5Gowers4AP.sum_deriv_sq_f5",
+    "Erdos142.F5Gowers4AP.f5_gen_von_neumann_3ap",
+    "Erdos142.F5Gowers4AP.f5_gen_von_neumann_4ap"
+  ],
+  "honest_scope": "Unconditionally proves all 32 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core, establishing base-5 vector-space arithmetic and scalar dilations (2, 3) on F_5^n, exact F_5^n translation and dilation invariance for finite signed sums, 1D/2D integer Cauchy-Schwarz, 3-AP and 4-AP squared derivative expansions, the sharp 3-AP Generalized von Neumann inequality T3^4 <= (L2 f0)^2 * U2 f1 * U2 f2, and the sharp 4-AP Generalized von Neumann inequality T4^8 <= (L2 f0)^4 * (L2 f1)^4 * U3 f2 * U3 f3 for all n : Nat and all f_i : Nat -> Int. These are exact integer formalizations of known Gowers-norm control inequalities over F_5^n and do not establish any new asymptotic bound on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 733
+}

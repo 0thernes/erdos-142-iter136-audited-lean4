@@ -1,0 +1,28 @@
+{
+  "module": 4,
+  "original_filename": "GowersNormsCore.lean",
+  "namespace": "Erdos142.GowersCore",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 18,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.GowersCore.finSum_sq_le_mul_sum_sq",
+    "Erdos142.GowersCore.finSum2_sq_le",
+    "Erdos142.GowersCore.finSum_mod_shift_eq",
+    "Erdos142.GowersCore.sum_repDiff_eq_card_sq",
+    "Erdos142.GowersCore.gowers_u1_le_u2",
+    "Erdos142.GowersCore.sum_rectCount_eq_addEnergy",
+    "Erdos142.GowersCore.gowers_u2_le_u3",
+    "Erdos142.GowersCore.gowers_u1_le_u3",
+    "Erdos142.GowersCore.cube3Sum_eq_gowersU3Pow8"
+  ],
+  "honest_scope": "Unconditionally proves all 17 original theorems verbatim (plus the explicit 8-vertex 3D cube-sum identity cube3Sum_eq_gowersU3Pow8) for all N : Nat and Boolean indicators A : Nat -> Bool on Z/NZ in standalone zero-Mathlib Lean 4.36.0, establishing 1D/2D Cauchy-Schwarz over Nat, modular shift invariance, exact additive-energy/rectangle identities, and cleared-denominator Gowers U^1 <= U^2 <= U^3 norm monotonicity. These are classical finite additive-combinatorics inequalities and do not establish Gowers inverse theorems, asymptotic bounds on r_k(N), or any resolution of Erdős Problem #142, which remains open.",
+  "lines": 437
+}

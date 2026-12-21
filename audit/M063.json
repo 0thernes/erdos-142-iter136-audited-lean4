@@ -1,0 +1,32 @@
+{
+  "module": 63,
+  "original_filename": "Z_Gowers01_Inductive_kAP_Bridge.lean",
+  "namespace": "Erdos142.ZGowers01InductiveBridge",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 36,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.ZGowers01InductiveBridge.int_cs_1d",
+    "Erdos142.ZGowers01InductiveBridge.int_sum_pow2p_le",
+    "Erdos142.ZGowers01InductiveBridge.intFinSum_mod_add_eq",
+    "Erdos142.ZGowers01InductiveBridge.intFinSum_mod_scale_eq",
+    "Erdos142.ZGowers01InductiveBridge.intFinSum_mod_neg_eq",
+    "Erdos142.ZGowers01InductiveBridge.z_kAP_step_elim",
+    "Erdos142.ZGowers01InductiveBridge.z_kAP_uk_gvn_inductive",
+    "Erdos142.ZGowers01InductiveBridge.z_uk1_exists_dense_deriv",
+    "Erdos142.ZGowers01InductiveBridge.Uk1_bounded_le",
+    "Erdos142.ZGowers01InductiveBridge.z_uk1_popular_shifts",
+    "Erdos142.ZGowers01InductiveBridge.nonvacuity_coprime_factorial",
+    "Erdos142.ZGowers01InductiveBridge.z_kAP_uk_gvn_sharp_const_one"
+  ],
+  "honest_scope": "Unconditionally proves all 29 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 7 supplementary non-vacuity and constant-1 sharpness theorems), establishing the power-of-2 Jensen/Cauchy-Schwarz inequality, modular shift/dilation/negation bijections on Z/NZ, one-step last-factor elimination for (k + 2)-APs, the universal all-r sharp constant-1 Gowers (2001) Generalized von Neumann inequality controlling (r + 2)-term arithmetic progressions by the unnormalized Gowers U^{r + 1} norm whenever N > 0 is coprime to (r + 1)!, and universal all-r derivative pigeonhole, boundedness, and reverse-Markov popular-shift extraction. These are exact integer formalizations of classical Gowers uniformity inequalities and do not formalize Gowers inverse theorems, density-increment iterations, or any resolution of Erdős Problem #142, which remains open.",
+  "lines": 942
+}

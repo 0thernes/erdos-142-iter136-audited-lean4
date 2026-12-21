@@ -1,0 +1,31 @@
+{
+  "module": 17,
+  "original_filename": "F2_Bogolyubov_SubspaceCore.lean",
+  "namespace": "Erdos142.F2Bogolyubov",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 45,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F2Bogolyubov.walsh_orthogonality",
+    "Erdos142.F2Bogolyubov.walsh_inversion",
+    "Erdos142.F2Bogolyubov.walsh_parseval",
+    "Erdos142.F2Bogolyubov.walsh_conv",
+    "Erdos142.F2Bogolyubov.f2_conv4_fourier",
+    "Erdos142.F2Bogolyubov.orthSubspace_cons_halving",
+    "Erdos142.F2Bogolyubov.orthSubspace_card_lb",
+    "Erdos142.F2Bogolyubov.largeSpecList_len_bound",
+    "Erdos142.F2Bogolyubov.r4A_pos_imp_4tuple",
+    "Erdos142.F2Bogolyubov.f2_bogolyubov_subspace_in_4A",
+    "Erdos142.F2Bogolyubov.nonvacuity_f2_bogolyubov_subspace_in_4A"
+  ],
+  "honest_scope": "Unconditionally proves all 44 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus a concrete non-subspace non-vacuity witness nonvacuity_f2_bogolyubov_subspace_in_4A on F_2^4 with |A| = 7 and eta = 6), establishing bitwise XOR group laws, Walsh-Hadamard orthogonality, inversion, Parseval, and convolution identities, the exact XOR-involution subspace halving lower bound 2^n <= 2^|L| * |V_L|, the large-spectrum bound |L| * eta^2 <= 2^n * |A|, and Bogolyubov's subspace theorem V subseteq 4A with explicit A^4 witnesses whenever eta^2 * (2^n - |A|) < |A|^3. This formalizes the classical quadratic-codimension Bogolyubov (1939) Fourier lemma on F_2^n, not Sanders' quasi-polynomial Bogolyubov-Ruzsa theorem, and does not resolve Erdős Problem #142, which remains open worldwide.",
+  "lines": 978
+}

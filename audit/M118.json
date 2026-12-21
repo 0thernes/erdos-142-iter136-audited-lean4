@@ -1,0 +1,31 @@
+{
+  "module": 118,
+  "original_filename": "M03_2D_Bogolyubov_SymplecticSubspaceCore.lean",
+  "namespace": "Erdos142.M03_2D_Bogolyubov",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 59,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2D_Bogolyubov.gnorm_nonneg",
+    "Erdos142.M03_2D_Bogolyubov.cyc5_gnorm_sq_lb",
+    "Erdos142.M03_2D_Bogolyubov.cyc5_selfconj_bogolyubov_1line_lb",
+    "Erdos142.M03_2D_Bogolyubov.f5_char_orthog_trace",
+    "Erdos142.M03_2D_Bogolyubov.f5_2d_parseval_and_large_spectrum",
+    "Erdos142.M03_2D_Bogolyubov.f5_2d_fourfold_sumdiff_fourier_identity",
+    "Erdos142.M03_2D_Bogolyubov.m03_2d_bogolyubov_subspace_inclusion",
+    "Erdos142.M03_2D_Bogolyubov.m03_2d_transpose_symmetric_annihilator",
+    "Erdos142.M03_2D_Bogolyubov.m03_2d_bogolyubov_r4_pos",
+    "Erdos142.M03_2D_Bogolyubov.m03_2d_transpose_annihilator_closed",
+    "Erdos142.M03_2D_Bogolyubov.nonvacuity_m03_2d_bogolyubov"
+  ],
+  "honest_scope": "Unconditionally proves all 56 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 supplementary theorems for strict 4-fold representation positivity, transpose-closure of the large-spectrum annihilator, and a concrete non-subspace transpose-symmetric witness on F_5^1 x F_5^1 with |A| = 15, eta = 100, |Spec_100(A)| = 5, and nonzero annihilator element (1, 4); 59 public theorems total, 0 warnings, standard axioms only), establishing F_5^n arithmetic, Z[zeta_5] trace-norm bounds and character orthogonality, 2D Parseval and large-spectrum cardinality bounds, the exact 4-fold sum-difference Fourier identity, the quadratic-codimension 2D Bogolyubov subspace lower bound 2 * |A|^4 - eta * 5^{2n} * |A| <= 2 * 5^{2n} * r4_2D n A x y on Ann(Spec_eta(A)), and transpose symmetry of dft2D and spec2D. This formalizes the classical Fourier-analytic Bogolyubov subspace lemma on F_5^n x F_5^n (not Sanders' quasi-polynomial Bogolyubov-Ruzsa theorem or bilinear Bogolyubov machinery) and does not prove asymptotic bounds on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 1133
+}

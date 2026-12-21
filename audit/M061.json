@@ -1,0 +1,31 @@
+{
+  "module": 61,
+  "original_filename": "F3_CapSet_4a_ProductLiftCore.lean",
+  "namespace": "Erdos142.F3CapSet4aProductLift",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 34,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F3CapSet4aProductLift.f3Add_eq_double_iff_sum_zero",
+    "Erdos142.F3CapSet4aProductLift.capSet_product_is_cap",
+    "Erdos142.F3CapSet4aProductLift.capSet_product_card",
+    "Erdos142.F3CapSet4aProductLift.capSet_pow_is_cap_and_card",
+    "Erdos142.F3CapSet4aProductLift.edel_admissible_expansion_is_cap",
+    "Erdos142.F3CapSet4aProductLift.edel_expansion_card",
+    "Erdos142.F3CapSet4aProductLift.edelI64_is_admissible",
+    "Erdos142.F3CapSet4aProductLift.op02_edel96_f3_6_cap",
+    "Erdos142.F3CapSet4aProductLift.op02_infinite_96_power_family",
+    "Erdos142.F3CapSet4aProductLift.op02_edel96_beats_pellegrino20",
+    "Erdos142.F3CapSet4aProductLift.op02_edel96_sixth_root_bracket"
+  ],
+  "honest_scope": "Unconditionally proves all 27 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 7 algebraic-fidelity and arithmetic-comparison theorems, 34 public theorems total, 0 warnings), establishing exact F_3^n addition and collinearity-to-3-AP equivalence, Cartesian product and recursive tensor-power cap-set preservation and cardinality (|A x B| = |A|*|B|, |A^r| = |A|^r), Edel's (2004) admissible-set cap expansion and cardinality sum_{u in I} |B1|^{wt(u)}, the explicit weight-4 I(6,4) admissible set yielding a 96-cap in F_3^6 (96^{1/6} in (2.13982, 2.13983) > 20^{1/4}), and the infinite 96^r cap-set family in F_3^{6r} for all r : Nat. Formalizes known finite-field cap-set product and admissible-set lift constructions only; it does not formalize larger caps in F_3^6 (such as 112-caps) or later asymptotic cap-set records, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 732
+}

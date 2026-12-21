@@ -1,0 +1,41 @@
+{
+  "module": 40,
+  "original_filename": "F7_LinearitySymmetry_Zeta7.lean",
+  "namespace": "Erdos142.F7LinearCubicSymmetry",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 100,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7LinearCubicSymmetry.Cyc7.galoisNorm_nonneg",
+    "Erdos142.F7LinearCubicSymmetry.Cyc7.galoisNorm_mul_conj_eq_sq",
+    "Erdos142.F7LinearCubicSymmetry.Cyc7.galoisNorm_mul_self_le",
+    "Erdos142.F7LinearCubicSymmetry.f7Dot_matVec7_adj",
+    "Erdos142.F7LinearCubicSymmetry.chi7_matSym7",
+    "Erdos142.F7LinearCubicSymmetry.quadChi7_deriv",
+    "Erdos142.F7LinearCubicSymmetry.chi7_matSym7_scale4_of_symm",
+    "Erdos142.F7LinearCubicSymmetry.quadChi7_deriv_of_symm",
+    "Erdos142.F7LinearCubicSymmetry.f7_orthogonality",
+    "Erdos142.F7LinearCubicSymmetry.f7_U3_mul_quadChi_eq",
+    "Erdos142.F7LinearCubicSymmetry.f7_inversion",
+    "Erdos142.F7LinearCubicSymmetry.f7_parseval_c7",
+    "Erdos142.F7LinearCubicSymmetry.f7_corrC7_hat",
+    "Erdos142.F7LinearCubicSymmetry.f7_u2_c7_eq_l4",
+    "Erdos142.F7LinearCubicSymmetry.f7_symm_spec_eq_u2_quad",
+    "Erdos142.F7LinearCubicSymmetry.f7_linear_symm_to_quadratic_correlation",
+    "Erdos142.F7LinearCubicSymmetry.nonvacuity_f7_linear_symm_to_quadratic_correlation",
+    "Erdos142.F7LinearCubicSymmetry.cubicChi7_deriv3_const",
+    "Erdos142.F7LinearCubicSymmetry.cubicChi7_deriv3_of_symm",
+    "Erdos142.F7LinearCubicSymmetry.nonvacuity_cubicChi7_deriv3_of_symm",
+    "Erdos142.F7LinearCubicSymmetry.f7_U4_mul_cubicChi_eq"
+  ],
+  "honest_scope": "Unconditionally verifies verbatim all 98 original theorems without weakening (plus all-dimension nonvacuity witnesses nonvacuity_f7_linear_symm_to_quadratic_correlation and nonvacuity_cubicChi7_deriv3_of_symm, totaling 100 public theorems, 0 warnings, standard axioms only) in standalone zero-Mathlib Lean 4.36.0 Core, establishing exact Z[ζ_7] cyclotomic arithmetic and Galois-norm bounds, F_7^n matrix adjointness, characteristic-7 quadratic symmetry surjectivity (2 * 4 ≡ 1 mod 7, zero diagonal obstruction), exact U^3 quadratic-phase invariance, Fourier inversion, Parseval, the exact negated-frequency autocorrelation transform f7_corrC7_hat, the U^2 = l^4 identity, the linear-symmetry-to-quadratic-correlation lift (constant 3), symmetric 3-tensor trilinear calculus, characteristic-7 cubic symmetry surjectivity (3! * 6 ≡ 1 mod 7, zero non-classical cubic diagonal obstruction), and exact U^4 cubic-phase invariance. Does not formalize the Balog-Szemerédi-Gowers / Freiman-Ruzsa additive-combinatorics steps producing symmetric derivative maps from large U^3 or U^4 norms, full Gowers inverse theorems, 5-AP counting bounds, or asymptotic bounds for r_k(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1679
+}

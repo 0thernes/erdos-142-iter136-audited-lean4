@@ -1,0 +1,32 @@
+{
+  "module": 43,
+  "original_filename": "Z_3AP_Bohr_Roth_Bridge.lean",
+  "namespace": "Erdos142.Z3APBohrRoth",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 37,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.Z3APBohrRoth.int_cs_1d",
+    "Erdos142.Z3APBohrRoth.intFinSum_mod_add_eq",
+    "Erdos142.Z3APBohrRoth.mul2_zHalf_of_odd",
+    "Erdos142.Z3APBohrRoth.mul2_inj_of_odd",
+    "Erdos142.Z3APBohrRoth.circDist_add_le",
+    "Erdos142.Z3APBohrRoth.bohrMem_add",
+    "Erdos142.Z3APBohrRoth.bohrMem_sub",
+    "Erdos142.Z3APBohrRoth.bohr_pair_count_lower_bound",
+    "Erdos142.Z3APBohrRoth.bohr_3ap_variance_amplification",
+    "Erdos142.Z3APBohrRoth.bohr_3ap_free_energy_excess",
+    "Erdos142.Z3APBohrRoth.nonvacuity_bohr_roth_bridge",
+    "Erdos142.Z3APBohrRoth.nonvacuity_3ap_free_positive_excess"
+  ],
+  "honest_scope": "Unconditionally proves all 35 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 (plus two concrete non-vacuity witnesses on Z/11Z with the 3-AP-free set {1, 2, 9, 10}), establishing exact rank-d Bohr-set closure properties on Z/NZ, the Bohr-localized pair-count lower bound |A|^2 * |B_h| <= |B_out| * P_{B'}(A), the two-cell variance amplification inequality (|A|*P_{B'}(A) - |B_out|*T_{3,B'}(A))^2 <= |A|*(|B_out| - |A|)*(|B_out|*E_{B'}(A) - P_{B'}(A)^2), and its 3-AP-free restricted-energy excess specialization |A|^2*(P_{B'}(A) - |B_out|)^2 <= |A|*(|B_out| - |A|)*(|B_out|*E_{B'}(A) - P_{B'}(A)^2). Does not formalize Bohr-set regularization, almost-periodicity / spectral density increment, or asymptotic r_3(N) bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 898
+}

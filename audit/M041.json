@@ -1,0 +1,36 @@
+{
+  "module": 41,
+  "original_filename": "F7_Gowers_U3_ShiftCoupling.lean",
+  "namespace": "Erdos142.F7ShiftCoupling",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 87,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7ShiftCoupling.Cyc7.tr_mul_conj_eq_2gnorm",
+    "Erdos142.F7ShiftCoupling.Cyc7.galoisNorm_nonneg",
+    "Erdos142.F7ShiftCoupling.Cyc7.galoisNorm_mul_self_le",
+    "Erdos142.F7ShiftCoupling.Cyc7.galoisNorm_lincomb",
+    "Erdos142.F7ShiftCoupling.Cyc7.tr_mul_conj_sq_le",
+    "Erdos142.F7ShiftCoupling.Cyc7.tr_mul_conj_sq_le_sharp",
+    "Erdos142.F7ShiftCoupling.c7_trace_cs_2d",
+    "Erdos142.F7ShiftCoupling.int_cs_2d",
+    "Erdos142.F7ShiftCoupling.chi7_sum_single",
+    "Erdos142.F7ShiftCoupling.f7_parseval_int",
+    "Erdos142.F7ShiftCoupling.f7_u2_eq_l4_int",
+    "Erdos142.F7ShiftCoupling.f7_shift_coupling_W_identity",
+    "Erdos142.F7ShiftCoupling.f7_shift_coupling_energy",
+    "Erdos142.F7ShiftCoupling.f7_u3_to_deriv_graph_energy",
+    "Erdos142.F7ShiftCoupling.f7_shift_coupling_energy_sharp",
+    "Erdos142.F7ShiftCoupling.nonvacuity_f7_u3_energy"
+  ],
+  "honest_scope": "Unconditionally proves all 84 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus three supplementary sharpness and non-vacuity theorems `Cyc7.tr_mul_conj_sq_le_sharp`, `f7_shift_coupling_energy_sharp`, and `nonvacuity_f7_u3_energy`), establishing exact `Z[ζ_7]` Galois-norm/trace Cauchy-Schwarz, `F_7^n` Parseval and `U^2 = l^4` identities, the exact shift-coupling energy identity, the sharp constant-81 shift-coupling inequality `(specSumPhi7 n f phi)^4 <= 81 * (7^n)^3 * L2(f)^6 * derivGraphEnergy7 n phi` (exact equality at `f ≡ 1`, `phi ≡ 0` for all `n`), and the greedy argmax Gowers `U^3` derivative-graph energy lower bound for all `n : Nat` and `-1 <= f x <= 1`. Formalizes the classical Gowers (1998/2001) / Green-Tao (2008) Cauchy-Schwarz shift-coupling step over `F_7^n` without proving Balog-Szemerédi-Gowers, Freiman-Ruzsa, quadratic-phase integration, full `U^3` inverse theory, or `r_k(N)` bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1735
+}

@@ -1,0 +1,35 @@
+{
+  "module": 28,
+  "original_filename": "F5_EllenbergGijswijt_3AP.lean",
+  "namespace": "Erdos142.EllenbergGijswijtF5",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 39,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.EllenbergGijswijtF5.f5_homog_exists_nonzero",
+    "Erdos142.EllenbergGijswijtF5.f5_kernel_large_support",
+    "Erdos142.EllenbergGijswijtF5.diagonal_tensor_slice_rank_lb_5",
+    "Erdos142.EllenbergGijswijtF5.C1_5_sum_eq_delta",
+    "Erdos142.EllenbergGijswijtF5.prod_indicator_eq_monom_sum_5",
+    "Erdos142.EllenbergGijswijtF5.ellenberg_gijswijt_f5_pentanomial_bound",
+    "Erdos142.EllenbergGijswijtF5.chernoff_gen_sum_5",
+    "Erdos142.EllenbergGijswijtF5.pentanomialLowCard_chernoff",
+    "Erdos142.EllenbergGijswijtF5.ellenberg_gijswijt_f5_exp_general",
+    "Erdos142.EllenbergGijswijtF5.ellenberg_gijswijt_f5_exp_2_3",
+    "Erdos142.EllenbergGijswijtF5.ellenberg_gijswijt_f5_exp_7_10",
+    "Erdos142.EllenbergGijswijtF5.ellenberg_gijswijt_f5_base_2_3_bound",
+    "Erdos142.EllenbergGijswijtF5.ellenberg_gijswijt_f5_base_7_10_bound",
+    "Erdos142.EllenbergGijswijtF5.nonvacuity_is3APFree5_binary_cube",
+    "Erdos142.EllenbergGijswijtF5.nonvacuity_diagonal_tensor_slice_rank_lb_5"
+  ],
+  "honest_scope": "Unconditionally proves all 35 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 4 base-bound, nonvacuity, and tightness sanity theorems), giving a complete machine-checked proof of the Ellenberg-Gijswijt 3-AP upper bound in F_5^n via Tao's slice-rank method: |A| <= 3 * pentanomialLowCard n, 104976^n * |A|^3 <= 27 * 9393931^n (base < 4.47287 < 5), and 240100000000^n * |A|^3 <= 27 * 21325370858891^n (base < 4.46172 < 5) for every n and every 3-AP-free set A in F_5^n. This is a formalized known finite-field theorem (Ellenberg-Gijswijt 2017; Tao 2016) and does not establish an integer r_k(N) bound or resolve Erdős Problem #142, which remains open.",
+  "lines": 1416
+}

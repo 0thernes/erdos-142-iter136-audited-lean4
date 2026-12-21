@@ -1,0 +1,32 @@
+{
+  "module": 83,
+  "original_filename": "M11_Behrend_Chebyshev_Elkin_Core.lean",
+  "namespace": "Erdos142.M11BehrendChebyshevElkin",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 31,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M11BehrendChebyshevElkin.box_centered_mean_zero",
+    "Erdos142.M11BehrendChebyshevElkin.box_centered_variance_exact",
+    "Erdos142.M11BehrendChebyshevElkin.box_chebyshev_half_mass_window",
+    "Erdos142.M11BehrendChebyshevElkin.encodeBox_inj",
+    "Erdos142.M11BehrendChebyshevElkin.centeredParabola_encodeBox_eq",
+    "Erdos142.M11BehrendChebyshevElkin.shell_is_3ap_free",
+    "Erdos142.M11BehrendChebyshevElkin.m11_elkin_chebyshev_centered_behrend_lb",
+    "Erdos142.M11BehrendChebyshevElkin.coordS1_paraG_exact",
+    "Erdos142.M11BehrendChebyshevElkin.coordV1_paraG_exact",
+    "Erdos142.M11BehrendChebyshevElkin.nonvacuity_m11_elkin_chebyshev",
+    "Erdos142.M11BehrendChebyshevElkin.m11_elkin_chebyshev_unconditional",
+    "Erdos142.M11BehrendChebyshevElkin.nonvacuity_m11_elkin_chebyshev_exists"
+  ],
+  "honest_scope": "Unconditionally proves all 26 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary closed-form moment and nonvacuity theorems), establishing the exact independent-coordinate product-box variance identity on {0..M}^d, the exact integer Chebyshev half-mass window bound, carry-free base-(2*M+1) 3-AP-freeness of every centered-parabola shell, the Chebyshev-concentrated Behrend lower bound (M+1)^d <= 2*(2*L+1)*|A| on {0 .. (2*M+1)^d - 1}, and the exact coordinate variance identity 180*coordV1 M (paraG M) = (M+1)^3*(M-1)*M*(M+2)*(M+3) confirming the L = Theta(sqrt(d)*M^2) shell-window regime for all d >= 1, M >= 1. Does not formalize real-analytic parameter optimization yielding N*exp(-c*sqrt(log N)) or Elkin's full geometric annulus construction with positive (log N)^(1/4) factor, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1260
+}

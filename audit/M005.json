@@ -1,0 +1,26 @@
+{
+  "module": 5,
+  "original_filename": "RuzsaTriangleCore.lean",
+  "namespace": "Erdos142.RuzsaCore",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 20,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.RuzsaCore.countBelow_le_of_inj",
+    "Erdos142.RuzsaCore.countBelow_prod_eq",
+    "Erdos142.RuzsaCore.diffSet_iff_subMod",
+    "Erdos142.RuzsaCore.ruzsa_triangle_inequality",
+    "Erdos142.RuzsaCore.card_diffSet_symm",
+    "Erdos142.RuzsaCore.ruzsa_self_diff_le"
+  ],
+  "honest_scope": "Proves Ruzsa's triangle inequality |A|*|B-C| <= |A-B|*|A-C|, difference-set symmetry |A-B| = |B-A|, the self-difference corollary |B|*|A-A| <= |B-A|^2, and finite injection/product counting lemmas on Z/NZ for all N > 0 in standalone zero-Mathlib Lean 4.36.0. These are classical finite additive combinatorics results and do not establish any asymptotic bound for r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 441
+}

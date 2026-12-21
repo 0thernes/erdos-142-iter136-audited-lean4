@@ -1,0 +1,31 @@
+{
+  "module": 21,
+  "original_filename": "F3_EllenbergGijswijt_CapSet.lean",
+  "namespace": "Erdos142.EllenbergGijswijt",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 32,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.EllenbergGijswijt.f3_homog_exists_nonzero",
+    "Erdos142.EllenbergGijswijt.f3_kernel_large_support",
+    "Erdos142.EllenbergGijswijt.diagonal_tensor_slice_rank_lb",
+    "Erdos142.EllenbergGijswijt.prod_indicator_eq_monom_sum",
+    "Erdos142.EllenbergGijswijt.ellenberg_gijswijt_trinomial_bound",
+    "Erdos142.EllenbergGijswijt.chernoff_gen_sum",
+    "Erdos142.EllenbergGijswijt.trinomialLowCard_chernoff",
+    "Erdos142.EllenbergGijswijt.ellenberg_gijswijt_exponential_bound",
+    "Erdos142.EllenbergGijswijt.ellenberg_gijswijt_base_lt_three",
+    "Erdos142.EllenbergGijswijt.nonvacuity_capSet_binary_cube",
+    "Erdos142.EllenbergGijswijt.nonvacuity_diagonal_tensor_slice_rank_lb"
+  ],
+  "honest_scope": "Proves all 29 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 (plus three nonvacuity, tightness, and strict sub-3 base sanity checks), giving a complete machine-checked proof of the Ellenberg-Gijswijt cap-set upper bound in F_3^n via Tao's slice-rank method: |A| <= 3 * trinomialLowCard n and 5625^n * |A|^3 <= 27 * 117649^n (base (117649/5625)^(1/3) < 2.75522 < 3) for every n and every cap set A in F_3^n. This is a formalized known finite-field theorem (Ellenberg-Gijswijt 2017; Tao 2016) and does not establish an integer r_k(N) bound or resolve Erdős Problem #142, which remains open.",
+  "lines": 1493
+}

@@ -1,0 +1,35 @@
+{
+  "module": 126,
+  "original_filename": "Iter131_M03_QuasipolyRoute_62K_MasterVault.lean",
+  "namespace": "Erdos142.Iter131MasterVault",
+  "original_raw_compile": "PASS",
+  "audited_status": "PASS",
+  "audit_verdict": "CONDITIONAL_IMPLICATION_VERIFIED",
+  "epistemic_class": "F_ConditionalOrInfrastructure",
+  "public_theorems": 19,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Tautological pass-through and prose overclaim in raw Theorem 2 (`m03_10stage_quasipoly_architecture_master_vault`): while all 3 original theorem statements are mathematically true verbatim and compiled cleanly on raw Lean 4.36.0, raw Theorem 2 is formally the 3-conjunct propositional tautology `P -> Q -> R -> P ∧ Q ∧ R` (`⟨h124_chang, h120_rank, h125_sym⟩`), copying its three hypotheses unchanged without algebraic deduction or cross-stage coupling. Despite raw commentary claiming a complete 10-stage M03 quasipolynomial architecture master certification chaining external modules `#105/#108/#111/#112/#117/#119/#120/#122/#123/#124/#125`, this standalone file imports none of those modules and omits Stages 1-3 and Stage 10 from Theorem 2's statement. Preserved verbatim and supplemented with genuine algebraic coupling (`m03_10stage_coupled_rank_elimination`, deriving `1 <= cardVsym`, `5^n <= 5^c1 * D^2 * cardVsym`, and the 3-stage product bound with zero extra hypotheses) and a coupled multi-round bridge (`m03_10stage_to_multiround_halting_bridge`).",
+    "Suite-seal prose overclaim and docstring typo in raw Theorem 3 (`iter131_126kernel_61k_seal`): formally verifies only four closed `Nat` arithmetic identities (`121 + 5 = 126`, `6^4 > 2 * 5^4`, `5 * 5 = 25`, `16 * 1 = 4 * 4`) via kernel `decide` and does not mechanically certify compilation, line counts, or soundness of 126 external Lean modules; additionally, the raw docstring wrote `6^4 = 1296 > 625 = 5^4`, omitting the factor `2` in the stronger proved inequality `6^4 > 2 * 5^4` (`1296 > 1250`)."
+  ],
+  "headline_theorems": [
+    "Erdos142.Iter131MasterVault.m03_quasipoly_multiround_halting_exact",
+    "Erdos142.Iter131MasterVault.m03_quasipoly_multiround_forced_invariants",
+    "Erdos142.Iter131MasterVault.m03_quasipoly_halting_ceiling",
+    "Erdos142.Iter131MasterVault.m03_quasipoly_halting_K1_forces_T0",
+    "Erdos142.Iter131MasterVault.m03_quasipoly_halting_K2_forces_T_le_3",
+    "Erdos142.Iter131MasterVault.nonvacuity_m03_multiround_all_T_cr",
+    "Erdos142.Iter131MasterVault.nonvacuity_m03_quasipoly_halting_K2_sharp_T3",
+    "Erdos142.Iter131MasterVault.m03_10stage_quasipoly_architecture_master_vault",
+    "Erdos142.Iter131MasterVault.m03_10stage_coupled_rank_elimination",
+    "Erdos142.Iter131MasterVault.nonvacuity_m03_10stage_master_vault",
+    "Erdos142.Iter131MasterVault.m03_10stage_to_multiround_halting_bridge",
+    "Erdos142.Iter131MasterVault.nonvacuity_m03_10stage_bridge",
+    "Erdos142.Iter131MasterVault.iter131_126kernel_61k_seal"
+  ],
+  "honest_scope": "Verifies all 3 original raw-passing theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 16 supplementary helper, forced-invariant, strict mod-5 gap, halting-ceiling, K=1/K=2 sharp round-bound, genuine rk-elimination coupling, end-to-end multi-round bridge, and parametric/concrete exact-equality non-vacuity theorems; 19 public theorems total, all 19 axiom-audited, 0 warnings, constructive axioms [Quot.sound, propext] only with zero Classical.choice), establishing exact finite-trajectory 6/5 density-increment halting (6^T <= 5^T * K and 5^n <= 5^(T * c_r) * V T), forced positivity and rk-eliminated subspace volume bounds from the abstract 3-stage hypotheses, and four closed Nat arithmetic checks. Does not import or certify external modules #105-#125, does not construct F_5^n 4-AP-free sets, Chang/Croot-Sisask/Bogolyubov subspaces, or single-round density increments, does not prove a quasipolynomial upper bound on r_4(F_5^n) or r_k(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 763
+}

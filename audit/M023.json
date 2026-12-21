@@ -1,0 +1,42 @@
+{
+  "module": 23,
+  "original_filename": "F7_SOS_UniversalCollapse.lean",
+  "namespace": "Erdos142.F7SOSCollapse",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "B_NewTheorem",
+  "public_theorems": 21,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Mathematically FALSE conjunct (3) in original `f7_4ap_sos4_exact_3_7` caused raw Lean 4.36.0 `decide` to fail with a refutation: at `(D, A, X3, QA) = (7, 3, 21, 84)` (`2 * 7^4 * x4b = 147`), BOTH asserted `B1_0_line = 0` equations are false. The diagonal equation `2 * (D^2*A^2 + 2*D*X3 - 7*QA) + 2 * 147 = 2 * m11 7 D A X3 QA` evaluates to `588 = 294` (off by `+294 = +2 * 147`) because the draft miscounted the four 4-element diagonal shifts `{0, c, h, h + c}` in `F_7` as `2*x4a + 2*x4b` instead of the true `4*x4a + 0*x4b` (all 4 lie in the 4-AP orbit `4a`, leaving `0` in orbit `4b`). The off-diagonal equation `2 * (4*D*X3 - 7*QA) + 3 * 147 = 2 * m11 7 D A X3 QA` evaluates to `441 = 294` (off by `+147 = +1 * 147`) because line 152 wrote `+ 3 * 147` instead of the true `+ 2 * 147` (`1*x4a + 2*x4b`). Formally refuted in `defect_f7_4ap_B1_0_line_diag_refuted`, `defect_f7_4ap_B1_0_line_offdiag_refuted`, and `defect_f7_4ap_sos4_exact_3_7_original_refuted`, verified via direct `F_7` shift-orbit enumeration in `f7_line_shift_orbit_counts`, and repaired in `f7_4ap_sos4_exact_3_7_corrected` (`294 = 294` on both entries).",
+    "Disconnected literal check in original Part 3 conjunct (5): the raw draft of `f7_4ap_sos4_exact_3_7` checked only `0 < 18 ∧ 0 < 63 ∧ 4 * 63 < 18 * 18` on hardcoded integer constants without linking `18` and `63` to the `B1_chi` matrix or verifying `det(98 * B1_chi) = 0`. Repaired by computing `686 * B1_chi = 7 * (98 * B1_chi)` directly in `Z[zeta_7]` (`f7_4ap_B1_chi_exact_Z7`), verifying `tr = 18`, `e2 = 63`, `det = 0`, and proving its exact rank-2 Schur-complement SOS factorization (`f7_4ap_M98chi_Z7_sos`, `M_chi_psd_of_det_nonneg`, `nonvacuity_M_chi_psd`)."
+  ],
+  "headline_theorems": [
+    "Erdos142.F7SOSCollapse.M3_universal_nullvec",
+    "Erdos142.F7SOSCollapse.M3_qform_collapse_2x2",
+    "Erdos142.F7SOSCollapse.M3_psd_of_top2x2",
+    "Erdos142.F7SOSCollapse.f7_5ap_quartic_bracket",
+    "Erdos142.F7SOSCollapse.f7_5ap_quartic_eliminant",
+    "Erdos142.F7SOSCollapse.f7_5ap_sos4_certified_4611",
+    "Erdos142.F7SOSCollapse.f7_5ap_4611_marginals_and_sa4",
+    "Erdos142.F7SOSCollapse.f7_orbit_counts_and_4ap_free",
+    "Erdos142.F7SOSCollapse.f7_4ap_3_7_exact_subset_moments",
+    "Erdos142.F7SOSCollapse.f7_line_shift_orbit_counts",
+    "Erdos142.F7SOSCollapse.defect_f7_4ap_B1_0_line_diag_refuted",
+    "Erdos142.F7SOSCollapse.defect_f7_4ap_B1_0_line_offdiag_refuted",
+    "Erdos142.F7SOSCollapse.defect_f7_4ap_sos4_exact_3_7_original_refuted",
+    "Erdos142.F7SOSCollapse.f7_4ap_B1_chi_exact_Z7",
+    "Erdos142.F7SOSCollapse.f7_4ap_M98chi_Z7_sos",
+    "Erdos142.F7SOSCollapse.M_chi_schur_sos_identity",
+    "Erdos142.F7SOSCollapse.M_chi_psd_of_det_nonneg",
+    "Erdos142.F7SOSCollapse.nonvacuity_M_chi_psd",
+    "Erdos142.F7SOSCollapse.f7_4ap_sos4_exact_3_7_corrected"
+  ],
+  "honest_scope": "Verifies verbatim all 6 mathematically true theorems of Parts 0-2 (universal prime-p 3x3->2x2 collapse of B1_triv, the irreducible quartic bracket and eliminant derivation for F_7^inf 5-APs, and the alpha = 4611/10000 degree-4 SOS certificate with SA4 positivity), formally refutes BOTH false B1_0_line equations and the full raw statement of f7_4ap_sos4_exact_3_7, and proves the honestly corrected alpha = 3/7 4-AP SOS certificate supported by direct F_7 orbit/shift enumeration and exact Z[zeta_7] verification and rank-2 Schur-SOS factorization of 98*B1_chi in standalone zero-Mathlib Lean 4.36.0 Core (21 public theorems, 0 warnings, standard axioms only). Does not formalize the AGL(d, p) representation-theoretic block-diagonalization of the full degree-4 SOS moment matrix in Lean, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 772
+}

@@ -1,0 +1,32 @@
+{
+  "module": 109,
+  "original_filename": "M03_UniversalSubspace_ShiftCouplingCore.lean",
+  "namespace": "Erdos142.M03UniversalSubspaceShiftCoupling",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 63,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03UniversalSubspaceShiftCoupling.int_cs_2d",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.gnorm_nonneg",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.cyc5_trace_sq_le_4_gnorm",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.cyc5_gnorm_sq_sandwich",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.cyc5_trace_gnorm_sharp",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.f5_char_orthog_trace",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.f5_u2_parseval_exact_cyc5",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.f5_u3_bilinear_spectrum_sandwich",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.m03_universal_weighted_shift_coupling_const1",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.m03_sparse_bilinear_spectrum_additive_energy_floor",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.m03_universal_weighted_shift_coupling_sharp_all_n",
+    "Erdos142.M03UniversalSubspaceShiftCoupling.m03_sparse_bilinear_spectrum_energy_floor_const_one"
+  ],
+  "honest_scope": "Unconditionally verifies all 60 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 supplementary sharpness and all-dimension scaling checks; 63 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), establishing the Z[ζ_5] 6-square trace bound and Galois-2 sandwich, F_5^n character orthogonality and exact Z[ζ_5] U^2 Parseval identity, the U^3 bilinear spectral energy sandwich, the sharp universal weighted 2D shift-coupling inequality S_weighted^4 <= 256 * 5^n * L2^4 * U3 * E_add2D (attaining exact equality 256 * (5^n)^12 for all n at f ≡ 1, w(h, g) = 1_{g=0}), and the unconditional full-spectrum additive-energy floor 16 * (5^n)^3 * U3^3 <= L2^4 * E_add2D(W_spec). This formalizes foundational weighted harmonic-analysis and Gowers-U^3 shift-coupling steps on F_5^n; downstream BSG, Bogolyubov, symmetry, quadratic-phase integration, and 4-AP density-increment bounds are outside this module, and Erdős Problem #142 remains open.",
+  "lines": 1670
+}

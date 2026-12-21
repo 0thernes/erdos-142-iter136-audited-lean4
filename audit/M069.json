@@ -1,0 +1,29 @@
+{
+  "module": 69,
+  "original_filename": "S2_ZPFR_SmoothedGaussian_Core.lean",
+  "namespace": "Erdos142.S2ZPFRSmoothedGaussian",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 22,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.S2ZPFRSmoothedGaussian.intFinSum_mod_add_eq",
+    "Erdos142.S2ZPFRSmoothedGaussian.heatStep_sum_eq",
+    "Erdos142.S2ZPFRSmoothedGaussian.heatPow_sum_eq",
+    "Erdos142.S2ZPFRSmoothedGaussian.heatStep_dirichlet_dissipation_identity",
+    "Erdos142.S2ZPFRSmoothedGaussian.heatDual_dirichlet_dissipation_identity",
+    "Erdos142.S2ZPFRSmoothedGaussian.heatPow_l2_contraction",
+    "Erdos142.S2ZPFRSmoothedGaussian.heatStep_diffConv_comm",
+    "Erdos142.S2ZPFRSmoothedGaussian.s2_smoothed_ruzsa_energy_contraction",
+    "Erdos142.S2ZPFRSmoothedGaussian.s2_interval_boundary_dirichlet_eq_2"
+  ],
+  "honest_scope": "Unconditionally proves all 22 original public theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core, establishing modular shift invariance on Z/NZ, exact mass conservation for the unnormalized binomial heat flow heatPow (factor 2^t), the exact discrete Dirichlet-energy dissipation identities 4*E2_Z(p) - E2_Z(heatStep p) = dirichletEnergy(p) and 4*E2_Z(p) - E2_Z(heatDual p) = dirichletEnergy(p), t-step L^2 / Renyi-2 contraction E2_Z(heatPow t p) <= 4^t * E2_Z(p), exact difference-convolution commutation diffConvZ (heatStep p) (heatStep q) = heatStep (heatDual (diffConvZ p q)), the 16^t smoothed Renyi-2 difference-energy contraction E2_Z(diffConvZ (heatPow t p) (heatPow t q)) <= 16^t * E2_Z(diffConvZ p q), and the exact interval boundary identity dirichletEnergy(intervalInd L) = 2 and E2_Z(heatStep (intervalInd L)) = 4*L - 2 for all 1 <= L < N. Does not formalize continuous-time Gaussian heat flow, Shannon entropy, Marton/Z-PFR entropic distance minimization, or k-AP density bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 493
+}

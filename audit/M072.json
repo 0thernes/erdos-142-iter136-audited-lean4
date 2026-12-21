@@ -1,0 +1,34 @@
+{
+  "module": 72,
+  "original_filename": "OP21_HigherDuality_HorizonCore.lean",
+  "namespace": "Erdos142.OP21HigherDuality",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 27,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.OP21HigherDuality.int_cs_1d",
+    "Erdos142.OP21HigherDuality.int_cs_2d",
+    "Erdos142.OP21HigherDuality.intFinSum_mod_add_eq",
+    "Erdos142.OP21HigherDuality.higher_duality_pairing_eq",
+    "Erdos142.OP21HigherDuality.higher_duality_conv_adjoint",
+    "Erdos142.OP21HigherDuality.higher_duality_dual1_is_triple_conv",
+    "Erdos142.OP21HigherDuality.higher_duality_u1_pairing_exact",
+    "Erdos142.OP21HigherDuality.higher_duality_u2_dual_bound",
+    "Erdos142.OP21HigherDuality.higher_duality_u3_dual_bound",
+    "Erdos142.OP21HigherDuality.Uk1_nonneg",
+    "Erdos142.OP21HigherDuality.autocorrZ_even",
+    "Erdos142.OP21HigherDuality.higher_duality_dual1_eq_triple_convZ",
+    "Erdos142.OP21HigherDuality.higher_duality_u2_dual_bound_tight",
+    "Erdos142.OP21HigherDuality.higher_duality_u3_dual_bound_tight"
+  ],
+  "honest_scope": "Unconditionally proves all 20 original theorems verbatim without weakening (plus 7 supplementary non-negativity, autocorrelation-evenness, literal triple-convolution, and tightness theorems) for arbitrary unbounded integer-valued functions on Z/NZ in standalone zero-Mathlib Lean 4.36.0 Core, establishing finite-sum 1D/2D Cauchy-Schwarz, the all-order recursive Gowers dual pairing identity <f, D_r(f)> = U_{r+1}(f), convolution-correlation adjointness, the triple-convolution representation D_1(f) = f * (f * f~), and exact constant-1 U^1, U^2, and U^3 dual-norm pairing bounds. These are classical foundational identities and Gowers-Cauchy-Schwarz inequalities; the module does not formalize U^s dual bounds for s >= 4, inverse theorems, density-increment steps, or any resolution of Erdős Problem #142, which remains open.",
+  "lines": 783
+}

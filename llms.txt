@@ -1,0 +1,11 @@
+# erdos-142-iter136-audited-lean4
+
+> Forensic audit and complete 131/131 compiler-verified zero-Mathlib Lean 4.36.0 reconstruction (4,885 public theorems, 123,453 lines) of the Erdős Problem #142 Iterations 1–136 corpus, with formal Lean 4 refutations of all 13 defective raw claims. Erdős #142 remains open.
+
+## Core Documentation
+- [README.md](README.md): Overview, forensic reconciliation, quickstart
+- [STATEMENT_FIDELITY.md](STATEMENT_FIDELITY.md): Complete 131-module fidelity table and 22-module defect catalog
+- [CLAIMS.md](CLAIMS.md): Falsifiable claims ledger
+- [LIMITATIONS.md](LIMITATIONS.md): Honest epistemic proof boundaries
+- [REPLICATION.md](REPLICATION.md): Clean-clone verification protocol
+- [AGENTS.md](AGENTS.md): Repository rules and verification invariants

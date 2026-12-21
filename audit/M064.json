@@ -1,0 +1,30 @@
+{
+  "module": 64,
+  "original_filename": "Z_GT17_BilinearBohr_Increment.lean",
+  "namespace": "Erdos142.ZGT17BilinearBohr",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 25,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.ZGT17BilinearBohr.circDist_add_le",
+    "Erdos142.ZGT17BilinearBohr.circDist_mul_le",
+    "Erdos142.ZGT17BilinearBohr.gt17_bilinear_bohr_step_closure",
+    "Erdos142.ZGT17BilinearBohr.gt17_bilinear_4ap_interior_counting",
+    "Erdos142.ZGT17BilinearBohr.gt17_zero_sum_pos_part_eq_half_l1",
+    "Erdos142.ZGT17BilinearBohr.gt17_quad_factor_weighted_increment",
+    "Erdos142.ZGT17BilinearBohr.gt17_l2_discrepancy_to_weighted_increment",
+    "Erdos142.ZGT17BilinearBohr.nonvacuity_gt17_bilinear_4ap_interior_counting",
+    "Erdos142.ZGT17BilinearBohr.nonvacuity_gt17_quad_factor_weighted_increment",
+    "Erdos142.ZGT17BilinearBohr.nonvacuity_gt17_l2_discrepancy_to_weighted_increment"
+  ],
+  "honest_scope": "Proves all 22 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 nontrivial concrete nonvacuity witnesses), establishing exact circular-distance triangle/scaling bounds on Z/NZ, rank-(d1, d2) quadratic-factor Bohr atom step closure and modular 4-AP interior counting (including trivial h = 0 pairs), the zero-sum positive-part half-L^1 identity, and cleared-denominator weighted L^1 and L^2-to-weighted cell density-increment bounds with sharp constant 2. Does not formalize Bohr-set size lower bounds, quadratic-factor regularity, the Gowers U^3 inverse theorem, iterative density-increment termination, or any asymptotic bound on r_4(N) or r_k(N); Erdős Problem #142 remains open.",
+  "lines": 553
+}

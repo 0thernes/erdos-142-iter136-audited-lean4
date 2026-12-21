@@ -1,0 +1,39 @@
+{
+  "module": 33,
+  "original_filename": "F5_Bogolyubov_SubspaceCore.lean",
+  "namespace": "Erdos142.F5Bogolyubov",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 81,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Mathematically FALSE statement of original `f5_bogolyubov_r4_lower_bound`: the raw draft omitted the non-negativity hypothesis `0 <= eta` and quantified universally over `eta : Int`, which fails for every dimension `n : Nat` and every `eta < 0` (at `A = fun _ => true` and `x = 0`, `a = 5^n` and `5^n * r4SumDiff5 = (5^n)^4 < (5^n)^4 - eta * (5^n)^2`). Formally refuted in `defect_f5_bogolyubov_r4_lower_bound_refuted_all_n` and `defect_f5_bogolyubov_r4_lower_bound_refuted`, repaired under `0 <= eta` in `f5_bogolyubov_r4_lower_bound_sharp` and `f5_bogolyubov_r4_lower_bound_corrected`, and separated for `eta <= 0` in `f5_bogolyubov_r4_lower_bound_nonpos_eta`.",
+    "Unfinished proof in the raw draft: original `f5_bogolyubov_r4_lower_bound` aborted mid-proof with three unresolved `sorry_fix_eta_sign` placeholder identifiers (lines 518-520) and never completed the Bogolyubov 4-tuple extraction via `intFinSum_pos_exists`. Fully completed and verified with `r4SumDiff5_pos_imp_4tuple`, `f5_bogolyubov_subspace_in_2A_sub_2A`, and the concrete non-subspace, non-coset-union `F_5^2` witness `nonvacuity_f5_bogolyubov` (`|A| = 19`, `eta = 10`, nonzero `x = 5` in `Ann(Spec_10(A))`)."
+  ],
+  "headline_theorems": [
+    "Erdos142.F5Bogolyubov.Cyc5.galoisNorm_nonneg",
+    "Erdos142.F5Bogolyubov.Cyc5.galoisNorm_mul_self_le",
+    "Erdos142.F5Bogolyubov.Cyc5.tr_mul_conj_zeta_lb",
+    "Erdos142.F5Bogolyubov.chi5_sum_single",
+    "Erdos142.F5Bogolyubov.f5_orthogonality",
+    "Erdos142.F5Bogolyubov.f5_parseval_set",
+    "Erdos142.F5Bogolyubov.f5_r4SumDiff_fourier",
+    "Erdos142.F5Bogolyubov.f5_large_spectrum_bound",
+    "Erdos142.F5Bogolyubov.defect_f5_bogolyubov_r4_lower_bound_refuted_all_n",
+    "Erdos142.F5Bogolyubov.defect_f5_bogolyubov_r4_lower_bound_refuted",
+    "Erdos142.F5Bogolyubov.f5_bogolyubov_r4_lower_bound_sharp",
+    "Erdos142.F5Bogolyubov.f5_bogolyubov_r4_lower_bound_corrected",
+    "Erdos142.F5Bogolyubov.f5_bogolyubov_r4_lower_bound_nonpos_eta",
+    "Erdos142.F5Bogolyubov.r4SumDiff5_pos_imp_4tuple",
+    "Erdos142.F5Bogolyubov.f5_bogolyubov_subspace_in_2A_sub_2A",
+    "Erdos142.F5Bogolyubov.nonvacuity_f5_bogolyubov"
+  ],
+  "honest_scope": "Verifies verbatim all 71 mathematically true theorems from Parts 1-3 of the raw draft in standalone zero-Mathlib Lean 4.36.0 Core (exact Z[ζ_5] ring and Galois-norm arithmetic, root-of-unity trace lower bound, F_5^n orthogonality, Parseval, the 4-fold sum-difference Fourier identity, annihilator closure, and the Parseval large-spectrum bound), formally refutes the unguarded universal statement of `f5_bogolyubov_r4_lower_bound` for every n : Nat and eta < 0, and proves the honestly corrected sharp and original-form Bogolyubov lower bounds under `0 <= eta`, the `eta <= 0` regime bound, explicit 4-tuple subspace containment `Ann(Spec_eta(A)) subseteq 2A - 2A`, and a non-subspace F_5^2 non-vacuity witness (81 public theorems, 0 warnings, standard axioms only). Formalizes the classical Fourier-analytic Bogolyubov (1939) annihilator-subspace lemma over F_5^n without proving an annihilator cardinality lower bound from codimension or Sanders' quasi-polynomial Bogolyubov-Ruzsa theorem, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1152
+}

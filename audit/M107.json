@@ -1,0 +1,33 @@
+{
+  "module": 107,
+  "original_filename": "M03_SingleQuadBarrier_CollectiveSpectrumCore.lean",
+  "namespace": "Erdos142.M03SingleQuadBarrierCollective",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 71,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03SingleQuadBarrierCollective.natFinSum_f5_translate",
+    "Erdos142.M03SingleQuadBarrierCollective.f5_ker_product_le_sub",
+    "Erdos142.M03SingleQuadBarrierCollective.gnorm_nonneg",
+    "Erdos142.M03SingleQuadBarrierCollective.gnorm_add_le_two",
+    "Erdos142.M03SingleQuadBarrierCollective.gnorm_cycFinSum_le",
+    "Erdos142.M03SingleQuadBarrierCollective.f5_char_orthog_trace",
+    "Erdos142.M03SingleQuadBarrierCollective.f5_quad_gauss_sum_le_kerSize",
+    "Erdos142.M03SingleQuadBarrierCollective.m03_single_quad_barrier_at_most_one_block",
+    "Erdos142.M03SingleQuadBarrierCollective.m03_single_quad_superposition_ceiling",
+    "Erdos142.M03SingleQuadBarrierCollective.m03_single_quad_barrier_superposition_end_to_end",
+    "Erdos142.M03SingleQuadBarrierCollective.m03_collective_quad_subspace_parseval_exact",
+    "Erdos142.M03SingleQuadBarrierCollective.m03_collective_quad_subspace_parseval_nonzero",
+    "Erdos142.M03SingleQuadBarrierCollective.nonvacuity_m03_single_quad_barrier"
+  ],
+  "honest_scope": "Unconditionally verifies all 68 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 supplementary theorems establishing the end-to-end single-quadratic superposition barrier, the c != 0 collective Parseval split, and a concrete F_5^2 joint non-vacuity witness; 71 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), proving the subgroup kernel-product inequality |ker A| * |ker B| <= 5^n * |ker(A - B)| on F_5^n, Z[zeta_5] linear character orthogonality and the Weyl-differencing quadratic Gauss-sum bound gnorm(sum_x zeta_5^{Q(x)}) <= 4 * 5^n * |ker M|, the all-k (k >= 2) all-m single-quadratic block-separation barrier and superposition ceiling gnorm(sum_{j < k} S_j) <= 8 * N^2 + 8 * k^2 * D, and the exact collective quadratic-subspace Parseval identity over F_5^{d2}. Does not formalize Gowers U^3 inverse theory, high-rank polynomial-factor equidistribution, or 4-AP density-increment bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1469
+}

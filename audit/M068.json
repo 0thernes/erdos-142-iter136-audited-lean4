@@ -1,0 +1,24 @@
+{
+  "module": 68,
+  "original_filename": "S1_Corners3D_NOF_ReductionCore.lean",
+  "namespace": "Erdos142.S1Corners3DNOFReduction",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 16,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.S1Corners3DNOFReduction.nof4_monochromatic_leaf_is_3d_corner_free",
+    "Erdos142.S1Corners3DNOFReduction.s1_nof4_exact_sum_lb_from_3d_corners",
+    "Erdos142.S1Corners3DNOFReduction.s1_3d_corners_hyperplane_card_lb",
+    "Erdos142.S1Corners3DNOFReduction.s1_3d_corners_ub_ge_sq",
+    "Erdos142.S1Corners3DNOFReduction.nonvacuity_s1_nof4_exact_sum_lb_from_3d_corners"
+  ],
+  "honest_scope": "Proves all 11 original theorem statements verbatim in standalone zero-Mathlib Lean 4.36.0 (plus natFinSum_zero, natFinSum_indicator, card3D_le_cube, sharpness corollary s1_3d_corners_ub_ge_sq, and general nonvacuity witness nonvacuity_s1_nof4_exact_sum_lb_from_3d_corners via the explicit hyperplaneNOF4Protocol for all 0 < N <= 2^c), establishing the exact Chandra-Furst-Lipton 4-player NOF monochromatic-leaf to 3D-corner-free reduction on (Z/NZ)^3, the conditional communication lower bound N^3 <= 2^c * R_3, and the exact diagonal hyperplane lower bound |diagPlane3D N| = N^2. Does not prove any nontrivial asymptotic upper bound R_3 = o(N^3) on 3D-corner-free sets or unconditional NOF lower bound, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 433
+}

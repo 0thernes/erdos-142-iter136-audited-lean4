@@ -1,0 +1,31 @@
+{
+  "module": 123,
+  "original_filename": "M03_2D_ChangDissociated_PolylogCodimCore.lean",
+  "namespace": "Erdos142.M03_2D_ChangDissociated",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 29,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2D_ChangDissociated.int_weighted_cs_1d",
+    "Erdos142.M03_2D_ChangDissociated.int_even_pow_tangent_convex",
+    "Erdos142.M03_2D_ChangDissociated.f5_symmetrization_jensen_all_p",
+    "Erdos142.M03_2D_ChangDissociated.comb_oddDoubleFact_exact_identity",
+    "Erdos142.M03_2D_ChangDissociated.int_binomial_expand",
+    "Erdos142.M03_2D_ChangDissociated.f5_symm_diff_moments",
+    "Erdos142.M03_2D_ChangDissociated.f5_khintchine_subgaussian_all_p",
+    "Erdos142.M03_2D_ChangDissociated.int_weighted_pow2_holder_all_k",
+    "Erdos142.M03_2D_ChangDissociated.m03_chang_dissociated_dimension_bound_all_k",
+    "Erdos142.M03_2D_ChangDissociated.f5_khintchine_subgaussian_p0_sharp",
+    "Erdos142.M03_2D_ChangDissociated.nonvacuity_m03_chang_dissociated_dimension_bound_all_k"
+  ],
+  "honest_scope": "Unconditionally verifies all 27 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 2 supplementary p = 0 sharpness and all-d >= 1, k >= 1 non-vacuity theorems; 29 public theorems total, 0 warnings, standard axioms strictly within [Classical.choice, Quot.sound, propext]), proving weighted 1D integer Cauchy-Schwarz, even-power tangent convexity, F_5 zero-sum symmetrization Jensen, the exact binomial/odd-double-factorial identity C(2p,2r)*(2(p-r)-1)!!*(2r-1)!! = C(p,r)*(2p-1)!!, integer binomial expansion, F_5 symmetric-difference moments, the all-p all-d Khintchine sub-Gaussian moment bound on F_5^d, weighted 2^k-Holder for all k >= 1, and the pure-Int Chang dissociated-set dimension inequality Delta^(2p) <= C * M_A^(2p-1) * 5^d * oddDF p * (4*d*B^2)^p. Formalizes only the finite-field moment/Holder core of Chang's lemma; it does not prove dissociated Fourier spectrum extraction, Sanders's polylogarithmic Bogolyubov-Ruzsa theorem, inverse U^3 theory, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 963
+}

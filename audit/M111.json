@@ -1,0 +1,36 @@
+{
+  "module": 111,
+  "original_filename": "M03_OffDiagonalCrossStrip_EnergyFloorCore.lean",
+  "namespace": "Erdos142.M03OffDiagonalCrossStrip",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 31,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03OffDiagonalCrossStrip.int_cs_1d",
+    "Erdos142.M03OffDiagonalCrossStrip.intFinSum_f5_translate",
+    "Erdos142.M03OffDiagonalCrossStrip.intFinSum_2d_cross_strip_exact",
+    "Erdos142.M03OffDiagonalCrossStrip.intFinSum_2d_cross_strip_M0_boundary",
+    "Erdos142.M03OffDiagonalCrossStrip.r_auto_zero_eq_L2",
+    "Erdos142.M03OffDiagonalCrossStrip.f5_autocorr_sq_sum_eq_U2",
+    "Erdos142.M03OffDiagonalCrossStrip.f5_autocorr_fourth_le_L2sq_U2",
+    "Erdos142.M03OffDiagonalCrossStrip.f5_autocorr_fourth_sharp_const",
+    "Erdos142.M03OffDiagonalCrossStrip.m03_offdiag_bilinear_spectrum_floor",
+    "Erdos142.M03OffDiagonalCrossStrip.m03_offdiag_bilinear_spectrum_floor_minimal",
+    "Erdos142.M03OffDiagonalCrossStrip.m03_offdiag_pure_2d_energy_floor_const1",
+    "Erdos142.M03OffDiagonalCrossStrip.m03_offdiag_cross_strip_to_energy_floor",
+    "Erdos142.M03OffDiagonalCrossStrip.nonvacuity_m03_offdiag_bilinear_spectrum_floor",
+    "Erdos142.M03OffDiagonalCrossStrip.nonvacuity_m03_offdiag_bilinear_spectrum_floor_f5_two_point",
+    "Erdos142.M03OffDiagonalCrossStrip.nonvacuity_m03_offdiag_pure_2d_energy_floor_const1",
+    "Erdos142.M03OffDiagonalCrossStrip.nonvacuity_m03_offdiag_cross_strip_to_energy_floor"
+  ],
+  "honest_scope": "Unconditionally verifies all 21 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 10 supplementary constant-sum, M = 0 boundary, zero-shift autocorrelation, constant-function 4th-moment sharpness, minimal-hypothesis, coupled Theorem 3 -> Theorem 4, and all-dimension plus concrete F_5^1 non-vacuity/sharpness theorems; 31 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), establishing base-5 vector-space addition and translation invariance on F_5^n, the exact 2D cross-stripping inclusion-exclusion identity for all M > 0, the exact autocorrelation-to-U^2 identity sum_h r_auto(h)^2 = U2_f5 n f, the sharp 4th-moment bound sum_h (4 * r_auto(h)^2)^2 <= 16 * L2^2 * U2_f5 n f, and the conditional off-diagonal spectral floor and constant-1 quartic energy cancellation (5^n)^3 * U3^3 <= L2^4 * E_add_off. Does not define the Z[zeta_5] DFT or bilinear spectrum W_spec, does not prove the external U^3 spectral sandwich, row-0 bound, column-0 identity, quartic shift-coupling inequality, or off-diagonal half-floor hypothesis 4 * 5^n * U3 <= S_off, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 929
+}

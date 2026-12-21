@@ -1,0 +1,29 @@
+{
+  "module": 57,
+  "original_filename": "F5_M03_SingleRound_4AP_Loop.lean",
+  "namespace": "Erdos142.F5M03SingleRoundLoop",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 35,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F5M03SingleRoundLoop.intFinSum_f5Add_eq",
+    "Erdos142.F5M03SingleRoundLoop.intFinSum_f5Scale_bijective",
+    "Erdos142.F5M03SingleRoundLoop.f5_4ap_balanced_2term_identity",
+    "Erdos142.F5M03SingleRoundLoop.f5_4ap_u3_gvn_bounded",
+    "Erdos142.F5M03SingleRoundLoop.f5_4ap_to_u3_exact_lb",
+    "Erdos142.F5M03SingleRoundLoop.f5_4ap_free_implies_u3_lb",
+    "Erdos142.F5M03SingleRoundLoop.nonvacuity_f5_4ap_free_u3_lb",
+    "Erdos142.F5M03SingleRoundLoop.f5_quad_corr_implies_levelset_increment",
+    "Erdos142.F5M03SingleRoundLoop.f5_quad_corr_implies_positive_levelset_increment"
+  ],
+  "honest_scope": "Unconditionally proves all 33 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus concrete F_5^1 4-AP-free non-vacuity witness nonvacuity_f5_4ap_free_u3_lb and sharp constant-100 positive-sign level-set companion f5_quad_corr_implies_positive_levelset_increment), establishing F_5^n base-5 vector-space sum bijections, the exact 2-term balanced 4-AP telescoping identity, the sharp constant-1 bounded 4-AP U^3 generalized von Neumann inequality T4^8 <= 5^(12*n) * U3(f0), the homogeneous 4-AP-to-U^3 and 4-AP-free lower bounds, and the exact Z[zeta_5] norm identity N5(quadCorr5) = 5 * sum_{r=0}^4 Delta_r^2 with constant-25 squared-discrepancy and constant-100 nonnegative-discrepancy level-set pigeonhole bounds. Does not prove the U^3 inverse theorem on F_5^n connecting large U^3 energy to quadratic phase correlation, does not pass from quadratic level sets to affine subspaces or iterate density increments to bound r_4(F_5^n), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1513
+}

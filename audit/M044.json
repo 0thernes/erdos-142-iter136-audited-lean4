@@ -1,0 +1,39 @@
+{
+  "module": 44,
+  "original_filename": "F7_Gowers_U4_ShiftCoupling.lean",
+  "namespace": "Erdos142.F7GowersU4ShiftCoupling",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 83,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Mathematically FALSE theorem statement in raw `cubicChi7_conj_deriv2_of_symm`: the raw draft asserted `derivC7 n (derivC7 n (fun u => Cyc7.conj (cubicChi7 n (tensorScale6 T) u)) h1) h2 x = Cyc7.mul (Cyc7.zetaPow (3 * (trilin7 n T h1 h1 h2 + trilin7 n T h1 h2 h2))) (chi7 n (tensorVec7 n T h1 h2) x)`. Because `6 * 6 = 36 ≡ 1 (mod 7)`, `conj (cubicChi7 (tensorScale6 T) u) = zetaPow (T(u,u,u))`, whose 2nd discrete difference has linear term `6 * T(h1,h2,x) ≡ -T(h1,h2,x) (mod 7)` (since `3! = 6 ≡ -1 mod 7`), yielding `Cyc7.conj (chi7 n (tensorVec7 n T h1 h2) x)` rather than `chi7 n (tensorVec7 n T h1 h2) x`. At `n = 1`, `T ≡ 1`, `h1 = 1`, `h2 = 1`, `x = 1`, the LHS evaluates to `Cyc7.z5` while the claimed RHS evaluates to `Cyc7.one` (`z5 != one`). Formally refuted in `defect_cubicChi7_conj_deriv2_of_symm_refuted`, repaired in `cubicChi7_conj_deriv2_of_symm_corrected`, and paired with `cubicChi7_deriv2_of_symm` showing that the un-conjugated `cubicChi7 n (tensorScale6 T)` yields `+chi7` with phase constant `4 * (T(h1,h1,h2) + T(h1,h2,h2))`. Remarkably, raw Main Theorem 1 (`f7_symm_tensor_spec_eq_u3_cubic`) remains mathematically TRUE verbatim because `f` is `Int`-valued and `Cyc7.galoisNorm` is invariant under `Cyc7.conj`.",
+    "Existential-witness weakness in raw Part 4 (`f7_u4_to_3d_deriv_graph_energy` and its `hfiber` premise): neither `hfiber` nor the existential conclusion constrains `phi`/`psi` to correlate with the Fourier transform `hat7Int`, so both existential inequalities hold unconditionally for every `n : Nat` via the maximal-energy constant-zero map (`derivGraphEnergy7_const_zero`, `u3_f7_le_L2_pow4`, `nonvacuity_f7_u4_to_3d_deriv_graph_energy_hfiber`, `nonvacuity_f7_u4_to_3d_deriv_graph_energy`) without invoking Fourier analysis. Raw `f7_u4_to_3d_deriv_graph_energy` is preserved and proved verbatim, and strengthened with the constructive fixed-selector lift `f7_u4_to_3d_deriv_graph_energy_of_selector` (where `psi` is fixed rather than existentially quantified)."
+  ],
+  "headline_theorems": [
+    "Erdos142.F7GowersU4ShiftCoupling.Cyc7.galoisNorm_nonneg",
+    "Erdos142.F7GowersU4ShiftCoupling.Cyc7.galoisNorm_mul_conj_eq_sq",
+    "Erdos142.F7GowersU4ShiftCoupling.Cyc7.galoisNorm_mul_self_le",
+    "Erdos142.F7GowersU4ShiftCoupling.int_sum_pow4_le",
+    "Erdos142.F7GowersU4ShiftCoupling.f7Dot_tensorVec7_eq_trilin7",
+    "Erdos142.F7GowersU4ShiftCoupling.defect_cubicChi7_conj_deriv2_of_symm_refuted",
+    "Erdos142.F7GowersU4ShiftCoupling.cubicChi7_conj_deriv2_of_symm_corrected",
+    "Erdos142.F7GowersU4ShiftCoupling.cubicChi7_deriv2_of_symm",
+    "Erdos142.F7GowersU4ShiftCoupling.f7_symm_tensor_spec_eq_u3_cubic",
+    "Erdos142.F7GowersU4ShiftCoupling.f7_symm_tensor_spec_eq_u3_cubic_unconj",
+    "Erdos142.F7GowersU4ShiftCoupling.f7_u4_to_3d_deriv_graph_energy_of_selector",
+    "Erdos142.F7GowersU4ShiftCoupling.f7_u4_to_3d_deriv_graph_energy",
+    "Erdos142.F7GowersU4ShiftCoupling.derivGraphEnergy7_const_zero",
+    "Erdos142.F7GowersU4ShiftCoupling.u3_f7_le_L2_pow4",
+    "Erdos142.F7GowersU4ShiftCoupling.nonvacuity_f7_u4_to_3d_deriv_graph_energy_hfiber",
+    "Erdos142.F7GowersU4ShiftCoupling.nonvacuity_f7_u4_to_3d_deriv_graph_energy"
+  ],
+  "honest_scope": "Unconditionally verifies verbatim all 65 mathematically true original theorems (exact Z[ζ_7] ring and Galois-norm identities, exact 4th-power Hölder inequality, base-7 symmetric 3-tensor contraction calculus, the headline cubic U^4 symmetry integration identity `f7_symm_tensor_spec_eq_u3_cubic`, and the conditional U^3-to-U^4 3D derivative-graph energy lift `f7_u4_to_3d_deriv_graph_energy`), formally refutes the false character sign in raw `cubicChi7_conj_deriv2_of_symm` (`z5 != one` at `n = 1, T ≡ 1, h1 = h2 = x = 1`), proves the corrected conjugated and un-conjugated 2nd-derivative and U^3-cubic identities, and adds the constructive fixed-selector U^4 lift plus all-dimension non-vacuity and constant-zero energy audits in standalone zero-Mathlib Lean 4.36.0 Core (83 public theorems, 0 warnings, standard axioms only). This formalizes classical finite-field higher-order Fourier algebraic steps over Z[ζ_7] without proving the full F_7^n Gowers U^4 inverse theorem, Balog-Szemerédi-Gowers / bilinear Bogolyubov steps, or any asymptotic bound on r_k(N), and Erdős Problem #142 remains open.",
+  "lines": 1452
+}

@@ -1,0 +1,33 @@
+{
+  "module": 80,
+  "original_filename": "M18_Z4n_Universal_CosetCollapse.lean",
+  "namespace": "Erdos142.M18Z4nUniversalCoset",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 36,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M18Z4nUniversalCoset.z4Dbl_sub_eq_par",
+    "Erdos142.M18Z4nUniversalCoset.z4Dbl_sub_ne_zero_of_par_ne",
+    "Erdos142.M18Z4nUniversalCoset.z4Add_coset_dbl_eq_xor",
+    "Erdos142.M18Z4nUniversalCoset.natFinSum_xor_eq",
+    "Erdos142.M18Z4nUniversalCoset.xor_pair_pigeonhole",
+    "Erdos142.M18Z4nUniversalCoset.z4n_two_heavy_cosets_force_proper_4ap",
+    "Erdos142.M18Z4nUniversalCoset.cardZ4_eq_sum_cosetCard",
+    "Erdos142.M18Z4nUniversalCoset.z4n_proper_4ap_universal_ub",
+    "Erdos142.M18Z4nUniversalCoset.z4Dbl_ne_zero_iff_four_distinct",
+    "Erdos142.M18Z4nUniversalCoset.nonvacuity_single_coset",
+    "Erdos142.M18Z4nUniversalCoset.nonvacuity_xor_pair_pigeonhole",
+    "Erdos142.M18Z4nUniversalCoset.z4_1_r4_proper_eq_3",
+    "Erdos142.M18Z4nUniversalCoset.z4_2_r4_proper_eq_10"
+  ],
+  "honest_scope": "Unconditionally proves all 25 original theorem statements verbatim without weakening (plus 11 semantic-equivalence, all-n non-vacuity, and exact n=1,2 sharpness theorems; 36 public theorems total, 0 warnings, standard axioms only) in standalone zero-Mathlib Lean 4.36.0 Core, establishing the exact mod-2 coset XOR involution on (Z/4Z)^n, the universal all-n >= 1 forcing theorem that at most one mod-2 coset of a proper-4-AP-free set A subset (Z/4Z)^n can exceed 2^(n-1), the resulting upper bound |A| <= 2^(n-1) * (2^n + 1), and exact sharpness r_4^{proper}(Z/4Z) = 3 and r_4^{proper}((Z/4Z)^2) = 10. Does not claim tightness for n >= 3, does not prove any o(4^n) or integer r_k(N) asymptotic bound, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 889
+}

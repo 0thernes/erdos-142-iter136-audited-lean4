@@ -1,0 +1,26 @@
+{
+  "module": 3,
+  "original_filename": "DyadicPigeonhole.lean",
+  "namespace": "Erdos142.DyadicKit",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 12,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.DyadicKit.pigeonhole_exists_ge_avg",
+    "Erdos142.DyadicKit.lagrange_step",
+    "Erdos142.DyadicKit.intFinSum_cauchy_schwarz",
+    "Erdos142.DyadicKit.finSum_sq_le_mul_sum_sq",
+    "Erdos142.DyadicKit.dyadic_sum_partition",
+    "Erdos142.DyadicKit.dyadic_pigeonhole_exists"
+  ],
+  "honest_scope": "Unconditionally proves all 12 elementary finite-sum, averaging pigeonhole, integer Cauchy-Schwarz, L2-vs-L1, and dyadic energy pigeonhole theorems verbatim in zero-Mathlib Lean 4.36.0 Core. These are standard combinatorial/analytic inequalities and do not prove any new bound on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 328
+}

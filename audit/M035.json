@@ -1,0 +1,34 @@
+{
+  "module": 35,
+  "original_filename": "F5_Quadratic_DensityIncrement.lean",
+  "namespace": "Erdos142.F5QuadDensityIncrement",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 42,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F5QuadDensityIncrement.Cyc5.two_galoisNorm_lincomb5",
+    "Erdos142.F5QuadDensityIncrement.zero_sum_five_sq_le_20_max_sq",
+    "Erdos142.F5QuadDensityIncrement.phaseCorr5_eq_lincomb5",
+    "Erdos142.F5QuadDensityIncrement.f5_phase_corr_implies_level_set_increment",
+    "Erdos142.F5QuadDensityIncrement.f5_phase_corr_constant_50_sharp",
+    "Erdos142.F5QuadDensityIncrement.gaussSum1_mul_conj",
+    "Erdos142.F5QuadDensityIncrement.diagQuadGaussSum_factor",
+    "Erdos142.F5QuadDensityIncrement.diagQuadGaussSum_mul_conj",
+    "Erdos142.F5QuadDensityIncrement.diagQuadGaussSum_galoisNorm",
+    "Erdos142.F5QuadDensityIncrement.nonvacuity_diagQuad",
+    "Erdos142.F5QuadDensityIncrement.diagQuad_level_set_variance_eq",
+    "Erdos142.F5QuadDensityIncrement.diagQuad_level_set_size_bound",
+    "Erdos142.F5QuadDensityIncrement.diagQuad_level_set_size_bound_sharp",
+    "Erdos142.F5QuadDensityIncrement.diagQuad_level_set_size_bound_sharp_attained"
+  ],
+  "honest_scope": "Unconditionally proves all 38 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus four supplementary theorems establishing sharpness of the constant 50 at n = 1, nonvacuity of the non-degeneracy hypothesis for all n : Nat, the sharpened individual level-set bound (5 * |Q_r| - 5^n)^2 <= 16 * 5^n, and its equality attainment at n = 2), establishing the exact Z[ζ_5] Parseval-5 norm identity, the sharp 5-term zero-sum bound, the phase-correlation-to-level-set density-increment inequality on F_5^n with exact constant 50, exact nD diagonal quadratic Gauss sum norms, and diagonal quadratic level-set variance and size bounds. Does not formalize diagonalization of general non-diagonal quadratic forms over F_5^n, extraction of quadratic phase correlation from Gowers U^3 norms, or multi-round density-increment iteration, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 683
+}

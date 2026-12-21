@@ -1,0 +1,12 @@
+{
+  "total_audited_theorems": 4885,
+  "axiom_free_theorems": 479,
+  "constructive_propext_quot_only": 2444,
+  "classical_choice_theorems": 1962,
+  "all_axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "forbidden_axioms_found": 0
+}

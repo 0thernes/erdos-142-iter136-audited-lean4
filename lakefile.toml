@@ -1,0 +1,14 @@
+name = "iter136_audited"
+version = "1.0.0"
+defaultTargets = ["Iter136Audited"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Iter136Audited"
+globs = ["Iter136Audited.*"]
+
+[[lean_lib]]
+name = "VerifyAxioms"

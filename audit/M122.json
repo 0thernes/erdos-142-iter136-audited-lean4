@@ -1,0 +1,30 @@
+{
+  "module": 122,
+  "original_filename": "M03_2D_CrootSisask_LpAlmostPeriodCore.lean",
+  "namespace": "Erdos142.M03_2D_CrootSisask",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 27,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2D_CrootSisask.intFinSum_f5_translate",
+    "Erdos142.M03_2D_CrootSisask.tupleShiftPowSum_p2",
+    "Erdos142.M03_2D_CrootSisask.cs_exact_L2_sampling_variance_all_k",
+    "Erdos142.M03_2D_CrootSisask.tupleShiftPowSum_p3",
+    "Erdos142.M03_2D_CrootSisask.tupleShiftPowSum_p4",
+    "Erdos142.M03_2D_CrootSisask.cs_exact_L4_sampling_moment_all_k",
+    "Erdos142.M03_2D_CrootSisask.m03_2d_conv_L2_sampling_exact",
+    "Erdos142.M03_2D_CrootSisask.m03_2d_conv_L2_sampling_bound",
+    "Erdos142.M03_2D_CrootSisask.m03_2d_almost_period_triangle_and_difference",
+    "Erdos142.M03_2D_CrootSisask.nonvacuity_m03_2d_croot_sisask"
+  ],
+  "honest_scope": "Unconditionally proves all 25 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 2 supplementary theorems m03_2d_conv_L2_sampling_exact and nonvacuity_m03_2d_croot_sisask; 27 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), establishing F_5^n group laws and translation invariance, exact all-k centered tuple-sum L^2 and L^4 sampling moment identities, the exact 2D centered-translate L^2 sampling variance identity and upper bound <= k * M^(k + 2) * ||F||_2^2 on F_5^n x F_5^n, and exact negation symmetry plus 2-step quadratic triangle additivity for L2_defect2D. Formalizes only the elementary algebraic moment and L^2 almost-period defect-additivity core of the Croot-Sisask framework; does not formalize probabilistic or pigeonhole extraction of a large L^p almost-period set, Bogolyubov-Ruzsa or U^3 inverse bounds, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 696
+}

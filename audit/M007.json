@@ -1,0 +1,28 @@
+{
+  "module": 7,
+  "original_filename": "SSV_FullBSG_Bridge.lean",
+  "namespace": "Erdos142.FullBSG",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 25,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.FullBSG.sum_octRepCount_eq_card_pow8",
+    "Erdos142.FullBSG.bsg_2path_quad_lower_bound",
+    "Erdos142.FullBSG.ssv_good_center_exists",
+    "Erdos142.FullBSG.ssv_pruned_core_card_lb",
+    "Erdos142.FullBSG.ssv_good_bridges_lb",
+    "Erdos142.FullBSG.ssv_octRep_lower_bound",
+    "Erdos142.FullBSG.bsg_full_ssv_theorem",
+    "Erdos142.FullBSG.nonvacuity_bsg_full_ssv_hypotheses"
+  ],
+  "honest_scope": "Formally proves in standalone zero-Mathlib Lean 4.36.0 all 24 original theorems of the Sudakov-Szemeredi-Vu graph-pruning bridge for the Balog-Szemeredi-Gowers theorem over Z/NZ (good-center extraction, neighborhood pruning, good 2-step bridges, Q_8 octuple-convolution lower bound, and the difference-set bound |A' - A'| * deg(z0) * (eta * tau^2)^2 <= 2 |A|^8 given the 2-path gap hypothesis on popGraph N A tau), together with a concrete non-vacuity witness on A = {0, 2} strictly inside Z/4Z. Does not formalize the upstream additive-energy-to-2-path-gap reduction in this standalone file, does not establish any new asymptotic bound on r_k(N), and does not resolve Erdos Problem #142 (which remains open).",
+  "lines": 713
+}

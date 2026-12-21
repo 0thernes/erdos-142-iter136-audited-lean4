@@ -1,0 +1,28 @@
+{
+  "module": 95,
+  "original_filename": "Erdos142_OptimalTriangularBehrend_NoGo.lean",
+  "namespace": "Erdos142.OptimalTriangularBehrendNoGo",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 21,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.OptimalTriangularBehrendNoGo.convex_right_growth",
+    "Erdos142.OptimalTriangularBehrendNoGo.convex_left_growth",
+    "Erdos142.OptimalTriangularBehrendNoGo.universal_strictly_convex_min_range_nogo",
+    "Erdos142.OptimalTriangularBehrendNoGo.two_mul_triG_eq",
+    "Erdos142.OptimalTriangularBehrendNoGo.triG_exact_half_curvature",
+    "Erdos142.OptimalTriangularBehrendNoGo.triG_le_optimal_bound",
+    "Erdos142.OptimalTriangularBehrendNoGo.universal_strictly_convex_min_range_tight",
+    "Erdos142.OptimalTriangularBehrendNoGo.triangular_behrend_exact_8x_optimal_lb"
+  ],
+  "honest_scope": "Unconditionally proves all 17 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 4 supplementary tightness theorems showing that triG M attains exact equality for every M), establishing the exact discrete strictly-convex minimum-range lower bound ((M / 2) * (M / 2 + 1) : Int) <= 2 * (maxVal - minVal) on {0 .. M}, the exact half-curvature identity triG M x + triG M z = 2 * triG M y + (x - y)^2 for 3-APs, and the exact triangular Behrend 3-AP-free integer lower bound (M + 1)^d <= (d * ((M / 2) * (M / 2 + 1) / 2) + 1) * |A| inside {0 .. (2 * M + 1)^d - 1} for all d, M : Nat. Does not rule out non-separable or non-convex 3-AP-free constructions, does not formalize real-analytic parameter optimization yielding N * exp(-c * sqrt(log N)) or Elkin/Green-Wolf refinements, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 787
+}

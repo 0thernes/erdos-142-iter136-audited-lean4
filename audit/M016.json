@@ -1,0 +1,33 @@
+{
+  "module": 16,
+  "original_filename": "F7_3_Witness107.lean",
+  "namespace": "Erdos142.F7ThreeWitness",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "EXPANDED_FROM_GENERATOR_AND_VERIFIED",
+  "epistemic_class": "C_BoundedOrFinite",
+  "public_theorems": 19,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Unexpanded Python template placeholder {best_ids_F73} in witness107List caused raw Lean 4.36.0 elaboration failure (Unknown identifier best_ids_F73); expanded during audit with the independently verified exact 110-point witness in F_7^3 (beating the draft's 107-point target), while also preserving and verifying the 107-point prefix sub-witness witness107List.",
+    "Original naive decide proofs over (List.range 343).foldl and linear List.contains exceeded Lean 4.36.0 default maxRecDepth; replaced by formally proved equivalent 49-bit slice lookup and low-depth sum7/all7 decompositions."
+  ],
+  "headline_theorems": [
+    "Erdos142.F7ThreeWitness.witness110_card",
+    "Erdos142.F7ThreeWitness.witness110_beats_107",
+    "Erdos142.F7ThreeWitness.witness110_all_lines_le_4",
+    "Erdos142.F7ThreeWitness.witness110_every_affine_line_le_4",
+    "Erdos142.F7ThreeWitness.witness110_5ap_free",
+    "Erdos142.F7ThreeWitness.witness107_card",
+    "Erdos142.F7ThreeWitness.witness107_all_lines_le_4",
+    "Erdos142.F7ThreeWitness.witness107_5ap_free",
+    "Erdos142.F7ThreeWitness.all_affine_lines_le_4",
+    "Erdos142.F7ThreeWitness.exists_f73_cap4_size_110"
+  ],
+  "honest_scope": "Expands the draft's unexpanded {best_ids_F73} generator placeholder with the independently verified exact 110-point witness in F_7^3 and machine-checks in standalone zero-Mathlib Lean 4.36.0 Core (19 public theorems, 0 warnings, standard axioms only) both |A| = 110 (beating 107) and <= 4 hits on all 2,793 canonical affine lines, together with the preserved 107-point prefix sub-witness and an algebraic completeness proof that every affine line in F_7^3 has <= 4 hits and no non-trivial 5-AP exists. Does not prove any upper bound or optimality in F_7^3, does not generalize to higher dimensions F_7^n, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 992
+}

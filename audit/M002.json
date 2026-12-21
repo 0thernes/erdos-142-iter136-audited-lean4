@@ -1,0 +1,27 @@
+{
+  "module": 2,
+  "original_filename": "BourgainRegularBohr_v2.lean",
+  "namespace": "Erdos142.RegularBohr",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 32,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.RegularBohr.distMod_add_le",
+    "Erdos142.RegularBohr.same_boxIdx_sub_le",
+    "Erdos142.RegularBohr.countBelow_mod_shift_eq",
+    "Erdos142.RegularBohr.bohrCard_double_le",
+    "Erdos142.RegularBohr.mult_pigeonhole_exists",
+    "Erdos142.RegularBohr.bourgain_regular_bohr_unconditional",
+    "Erdos142.RegularBohr.nonvacuity_bourgain_regular_bohr"
+  ],
+  "honest_scope": "Unconditionally proves all 31 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 (plus general parameter nonvacuity nonvacuity_bourgain_regular_bohr for all N > 0, Gamma, delta, and 0 < b < a), establishing the discrete torus triangle inequality on Z/NZ, the exact 4^|Gamma| Bohr set doubling bound |B(Gamma, 2*rho)| <= 4^|Gamma| * |B(Gamma, rho)|, and the existence of a single-step two-sided regular Bohr radius rho in [r0, 2*r0] whenever 2*K*delta <= r0 and 4^|Gamma| * b^K < a^K. Does not formalize uniform multi-scale Bourgain regularity simultaneously across all perturbation scales, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 753
+}

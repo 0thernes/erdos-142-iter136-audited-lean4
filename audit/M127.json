@@ -1,0 +1,31 @@
+{
+  "module": 127,
+  "original_filename": "M03_2D_AlmostPeriod_MassTransferCore.lean",
+  "namespace": "Erdos142.M03_2D_AlmostPeriodMassTransfer",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 28,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.int_cs_2d",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.intFinSum_f5_translate",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.intFinSum_f5_neg",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.L2_defect2D_neg",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.L2_defect2D_add",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.m03_2d_fourfold_almost_period_defect",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.m03_2d_subgroup_H_smoothing_L2_error",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.m03_2d_subgroup_coset_adjoint_identity",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.m03_2d_almost_period_hot_coset_W_extraction",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.nonvacuity_m03_2d_hot_coset_strict_almost_period_f5",
+    "Erdos142.M03_2D_AlmostPeriodMassTransfer.nonvacuity_m03_2d_hot_coset_all_n"
+  ],
+  "honest_scope": "Unconditionally verifies all 26 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 2 supplementary non-vacuity witnesses for strictly positive almost-period smoothing error on F_5 x F_5 and for the diagonal subgroup of F_5^n x F_5^n in every dimension n; 28 public theorems total, 0 warnings, all 28 audited strictly within [Classical.choice, Quot.sound, propext]), establishing 2D integer Cauchy-Schwarz, F_5^n group arithmetic and translation/negation invariance, the exact 4-step 2P - 2P almost-period L^2-defect bound <= 4 * (d(a) + d(b) + d(c) + d(d)), the exact H-smoothing L^2 approximation inequality, the exact coset-mass adjoint identity for symmetric H = -H, and conditional hot-coset W-mass extraction. Formalizes only the elementary algebraic almost-period smoothing and coset mass-transfer step on F_5^n x F_5^n; does not construct Croot-Sisask almost-period sets, Bogolyubov-Ruzsa subspaces, inverse U^3 bounds, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 893
+}

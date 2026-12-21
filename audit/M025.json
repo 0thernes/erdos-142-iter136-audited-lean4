@@ -1,0 +1,32 @@
+{
+  "module": 25,
+  "original_filename": "Universal_kAP_PolyDegreeBarrier.lean",
+  "namespace": "Erdos142.PolyDegreeBarrier",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 21,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.PolyDegreeBarrier.finSum_base_p_split",
+    "Erdos142.PolyDegreeBarrier.degP_top",
+    "Erdos142.PolyDegreeBarrier.sum_monomP_eq_top",
+    "Erdos142.PolyDegreeBarrier.sum_evalPolyM_eq_top_coeff",
+    "Erdos142.PolyDegreeBarrier.universal_vanishing_top_degree_nonzero",
+    "Erdos142.PolyDegreeBarrier.f5_pow1d_spec",
+    "Erdos142.PolyDegreeBarrier.f5_cancel_4pow",
+    "Erdos142.PolyDegreeBarrier.f5_4ap_universal_degree_8n",
+    "Erdos142.PolyDegreeBarrier.cancel_pred_pow",
+    "Erdos142.PolyDegreeBarrier.evalPolyM_deltaZeroCoeff",
+    "Erdos142.PolyDegreeBarrier.nonvacuity_universal_vanishing",
+    "Erdos142.PolyDegreeBarrier.nonvacuity_f5_4ap_universal_degree_8n"
+  ],
+  "honest_scope": "Proves all 16 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary theorems establishing unconditional (p - 1)^m cancellation mod p for all p >= 2 and explicit all-dimension non-vacuity via the reduced indicator polynomial prod_{i < m} (1 - x_i^(p - 1))), verifying base-p sum splitting, the exact monomial-sum and top-monomial coefficient extraction identities on F_p^m, the classical Alon-Furedi / Chevalley-Warning degree-m*(p - 1) non-vanishing barrier for reduced polynomials vanishing on F_p^m \\ {0} with P(0) != 0 (mod p), and its concrete instantiation at p = 5, m = 2*n giving exact top degree 8*n. Does not formalize the linear-algebraic quotient identifying the 4-AP transverse space in (F_5^n)^4 with F_5^(2n), arbitrary-prime proofs of the 1D power-sum hypothesis, or slice-rank upper bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 520
+}

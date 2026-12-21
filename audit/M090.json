@@ -1,0 +1,36 @@
+{
+  "module": 90,
+  "original_filename": "M04_F7n_Cubic_U3_Obstruction.lean",
+  "namespace": "Erdos142.M04F7nCubicU3Obstruction",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 36,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M04F7nCubicU3Obstruction.c7FinSum_base7_split",
+    "Erdos142.M04F7nCubicU3Obstruction.deriv7_tensor",
+    "Erdos142.M04F7nCubicU3Obstruction.U2_cyc7_tensor",
+    "Erdos142.M04F7nCubicU3Obstruction.U3_cyc7_tensor",
+    "Erdos142.M04F7nCubicU3Obstruction.U4_cyc7_tensor",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_f7n_cubic_phase_exact_u3_decay",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_f7n_cubic_phase_exact_u4_max",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_f7n_cubic_phase_exact_t5_max",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_disprove_universal_u3_controls_5ap",
+    "Erdos142.M04F7nCubicU3Obstruction.cubicPhase7k_unit_modulus",
+    "Erdos142.M04F7nCubicU3Obstruction.U3_cyc7_const_one",
+    "Erdos142.M04F7nCubicU3Obstruction.U4_cyc7_const_one",
+    "Erdos142.M04F7nCubicU3Obstruction.T5_cyc7_const_one",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_f7n_cubic_phase_k_exact_u3_decay",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_f7n_cubic_phase_k_exact_u4_max",
+    "Erdos142.M04F7nCubicU3Obstruction.m04_disprove_universal_poly_u3_controls_5ap"
+  ],
+  "honest_scope": "Unconditionally proves all 28 original theorem statements verbatim without weakening (plus 8 supplementary unit-modulus, constant-1 baseline, general nonzero power g^k, and all-factor/all-exponent refutation theorems; 36 public theorems total, 0 warnings, standard axioms only) in standalone zero-Mathlib Lean 4.36.0 Core, establishing exact Z[ζ_7] ring and base-7 sum-splitting laws, tensor multiplicativity of unnormalized U^2/U^3/U^4 norms on F_7^n, exact all-dimension U^3 decay U3_cyc7(n, g^k) = 637^n (ratio (13/49)^n against the 2401^n constant-1 baseline for all k % 7 != 0), 100% U^4 maximality 16807^n, 100% 5-AP multilinear correlation T5_cyc7(n, g, g^3, g^6, g^3, g) = 49^n, and the all-constant/all-exponent refutation of universal U^3 control for 5-APs. This formalizes the classical finite-field cubic-phase obstruction (Gowers 2001) on F_7^n; it does not prove a U^4 inverse theorem, construct dense 5-AP-free integer sets, establish asymptotic bounds on r_5(N), or resolve Erdős Problem #142, which remains open.",
+  "lines": 960
+}

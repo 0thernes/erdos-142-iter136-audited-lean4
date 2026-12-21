@@ -1,0 +1,32 @@
+{
+  "module": 55,
+  "original_filename": "Z_NilBohr_B03_CountingCore.lean",
+  "namespace": "Erdos142.ZNilBohrB03Counting",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 24,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.ZNilBohrB03Counting.circDist_add_le",
+    "Erdos142.ZNilBohrB03Counting.circDist_mul_le",
+    "Erdos142.ZNilBohrB03Counting.nilBohr2_mod",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_quad_step_closure",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_4ap_interior_counting",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_5ap_interior_counting",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_4ap_nontrivial_counting",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_regular_radius_exists",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_shell_regular_radius_exists",
+    "Erdos142.ZNilBohrB03Counting.nilBohr_fiber_density_increment",
+    "Erdos142.ZNilBohrB03Counting.nonvacuity_nilBohr_counting",
+    "Erdos142.ZNilBohrB03Counting.nonvacuity_nilBohr_fiber_density_increment"
+  ],
+  "honest_scope": "Unconditionally proves all 20 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus nontrivial-step 4-AP counting nilBohr_4ap_nontrivial_counting, nested nil-Bohr shell specialization nilBohr_shell_regular_radius_exists, and concrete non-vacuity witnesses on Z/37Z, Z/24Z, and Z/16Z), establishing the circular-distance triangle inequality, exact polarized quadratic step closure for rank-(d1, d2) 2-step nil-Bohr sets and localized bilinear fibers, interior 4-AP and 5-AP counting lower bounds, one-step telescoping additive shell pigeonhole, and weighted fiber density extraction on Z/NZ. Does not prove quantitative cardinality lower bounds for nil-Bohr sets or fibers, multiplicative doubling or two-sided Bourgain/Green-Tao regularity, any 4-AP-free or 5-AP-free density increment, or any resolution of Erdős Problem #142, which remains open.",
+  "lines": 622
+}

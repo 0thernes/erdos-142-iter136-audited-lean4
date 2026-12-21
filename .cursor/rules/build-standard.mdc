@@ -1,0 +1,5 @@
+---
+description: Project verification and honesty rules for erdos-142-iter136-audited-lean4
+alwaysApply: true
+---
+Follow `AGENTS.md` in the repository root. Erdős #142 remains open. Every Lean module must compile under Lean 4.36.0 with zero Mathlib, zero sorry, zero native_decide, and standard axioms only.

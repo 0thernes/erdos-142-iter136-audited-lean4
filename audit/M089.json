@@ -1,0 +1,37 @@
+{
+  "module": 89,
+  "original_filename": "M03_F5n_Quadratic_U2_Obstruction.lean",
+  "namespace": "Erdos142.M03F5nQuadU2Obstruction",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 43,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03F5nQuadU2Obstruction.zeta5Pow_add",
+    "Erdos142.M03F5nQuadU2Obstruction.zeta5Pow_conj",
+    "Erdos142.M03F5nQuadU2Obstruction.c5FinSum_base5_split",
+    "Erdos142.M03F5nQuadU2Obstruction.deriv5_tensor",
+    "Erdos142.M03F5nQuadU2Obstruction.U2_cyc5_tensor",
+    "Erdos142.M03F5nQuadU2Obstruction.U3_cyc5_tensor",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_f5n_quad_phase_exact_u2_decay",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_f5n_quad_phase_exact_u3_max",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_f5n_quad_phase_exact_t4_max",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_disprove_universal_u2_controls_4ap",
+    "Erdos142.M03F5nQuadU2Obstruction.quadPhase5k_unit_modulus",
+    "Erdos142.M03F5nQuadU2Obstruction.U2_cyc5_const_one",
+    "Erdos142.M03F5nQuadU2Obstruction.U3_cyc5_const_one",
+    "Erdos142.M03F5nQuadU2Obstruction.T4_cyc5_const_one",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_f5n_quadPhase5k_exact_u2_decay",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_f5n_quadPhase5k_exact_u3_max",
+    "Erdos142.M03F5nQuadU2Obstruction.m03_disprove_universal_u2_controls_4ap_all_four"
+  ],
+  "honest_scope": "Unconditionally proves all 30 original theorems verbatim without weakening (plus 13 supplementary closure, unit-modulus, constant-1 maximal-benchmark, and all-four-factor theorems; 43 public theorems, 0 warnings, standard axioms only) in standalone zero-Mathlib Lean 4.36.0 Core, formalizing Gowers's classical (1998) quadratic-phase U^2-obstruction for 4-APs over F_5^n in exact Z[ζ_5] arithmetic: tensor-product multiplicativity of U^2 and U^3, exact exponential U^2 decay (5^(2n) vs U^2(1) = 5^(3n)) for all non-degenerate quadratic phases quadPhase5k k n (k % 5 != 0), 100% U^3 maximality (5^(4n)), 100% 4-AP multilinear correlation T_4(f, f^2, f^3, f^4) = 5^(2n), and the all-constant refutation of universal U^2 control for 4-APs. Does not formalize the Gowers U^3 inverse theorem or generalized von Neumann upper bound, and does not prove any bound on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 789
+}

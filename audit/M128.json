@@ -1,0 +1,31 @@
+{
+  "module": 128,
+  "original_filename": "M03_2D_CosetShift_BilinearAnnihilationCore.lean",
+  "namespace": "Erdos142.M03_2DCosetSkewAnnihilation",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 65,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2DCosetSkewAnnihilation.int_cs_2d",
+    "Erdos142.M03_2DCosetSkewAnnihilation.intFinSum_f5_translate",
+    "Erdos142.M03_2DCosetSkewAnnihilation.cyc5_trace_sq_le_4_gnorm",
+    "Erdos142.M03_2DCosetSkewAnnihilation.gnorm_mul_zeta",
+    "Erdos142.M03_2DCosetSkewAnnihilation.zero_abs_zeta_trace_amgm",
+    "Erdos142.M03_2DCosetSkewAnnihilation.f5_char_orthog_trace",
+    "Erdos142.M03_2DCosetSkewAnnihilation.m03_two_func_affine_skew_annihilation_cyc5",
+    "Erdos142.M03_2DCosetSkewAnnihilation.m03_2d_coset_shift_skew_annihilation_cyc5",
+    "Erdos142.M03_2DCosetSkewAnnihilation.m03_2d_coset_vertical_fiber_skew_ceiling",
+    "Erdos142.M03_2DCosetSkewAnnihilation.nonvacuity_m03_2d_coset_sharp_lagrangian_f5_2",
+    "Erdos142.M03_2DCosetSkewAnnihilation.nonvacuity_m03_2d_coset_all_dim_sharp_const"
+  ],
+  "honest_scope": "Unconditionally proves all 60 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary cyclotomic-refactor, F_5^2 symplectic Lagrangian sharpness with kerSkewCount = 1, distinct f1 != f2, and nonzero 2D coset shift (h0, g0) = (5, 9), and all-dimension exact-equality non-vacuity theorems; 65 public theorems total, 0 warnings, all 65 theorems audited strictly within [Classical.choice, Quot.sound, propext]), establishing F_5^n arithmetic, Z[zeta_5] trace-norm bounds and character orthogonality, the two-function affine skew-symmetry annihilation bound Phi^2 <= 16 * 5^n * kerSkewCount n M MT * (L2_f5 n f1)^2 * (L2_f5 n f2)^2, the full 2D-coset-shifted single-function annihilation bound for every (h0, g0), and the 2D-coset vertical-fiber subspace aggregation ceiling S^2 <= 16 * (card1D n H0)^2 * 5^n * kerSkewCount n M MT * (L2_f5 n f)^4. Formalizes only the two-function and 2D-coset-shifted skew-annihilation step of the Gowers U^3(F_5^n) inverse framework; does not formalize 2D subspace/fiber extraction (Bogolyubov-Ruzsa/Freiman), full U^3(F_5^n) inverse bounds, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 1723
+}

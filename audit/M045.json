@@ -1,0 +1,32 @@
+{
+  "module": 45,
+  "original_filename": "Majorant_Entropic_U3_SiftingCore.lean",
+  "namespace": "Erdos142.MajorantEntropicU3",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 38,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.MajorantEntropicU3.int_weighted_cs_1d",
+    "Erdos142.MajorantEntropicU3.int_cs_lift",
+    "Erdos142.MajorantEntropicU3.intFinSum_f5Add_eq",
+    "Erdos142.MajorantEntropicU3.intFinSum_f5Scale_eq",
+    "Erdos142.MajorantEntropicU3.f5_4ap_gvn_exact_boundfree",
+    "Erdos142.MajorantEntropicU3.f5_4ap_gvn_exact_const_eq",
+    "Erdos142.MajorantEntropicU3.f5_4ap_gvn_unbounded_majorant",
+    "Erdos142.MajorantEntropicU3.nonvacuity_f5_4ap_gvn_unbounded_majorant",
+    "Erdos142.MajorantEntropicU3.discrete_renyi2_divergence_nonneg",
+    "Erdos142.MajorantEntropicU3.majorant_renyi2_entropic_sifting",
+    "Erdos142.MajorantEntropicU3.majorant_pattern_free_entropic_lb",
+    "Erdos142.MajorantEntropicU3.nonvacuity_majorant_pattern_free_entropic_lb"
+  ],
+  "honest_scope": "Unconditionally proves all 32 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 helper arithmetic lemmas, exact constant-function tightness check f5_4ap_gvn_exact_const_eq, and non-vacuity witnesses nonvacuity_f5_4ap_gvn_unbounded_majorant and nonvacuity_majorant_pattern_free_entropic_lb), establishing weighted/lifted integer Cauchy-Schwarz, exact F_5^n translation and nonzero-dilation sum invariance, the bound-free and nonnegative-majorant 4-AP U^3 Generalized von Neumann inequalities T4^8 <= 5^n * L2(f0)^4 * L2(f1)^4 * U2(f2^2) * U3(f3) and T4^8 <= 5^n * L2(nu)^8 * U2(nu^2) * U3(f3) (avoiding ||nu||_inf while retaining L2(nu) and U2(nu^2)), discrete chi-square/Renyi-2 variance non-negativity, and majorant-weighted and pattern-free 4-term linear-pattern sifting bounds on F_5^n. Does not construct pseudorandom majorants, prove Green-Tao / relative Szemeredi transference, establish density-increment bounds for 4-AP-free sets, or resolve Erdos Problem #142, which remains open.",
+  "lines": 1075
+}

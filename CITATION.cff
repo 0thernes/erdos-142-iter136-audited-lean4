@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this audited Lean 4 corpus or forensic report, please cite it as below."
+title: "Erdos Problem #142 (Iterations 1-136): Forensic Audit and Zero-Mathlib Lean 4.36.0 Verified Suite"
+version: 1.0.0
+date-released: 2026-12-21
+license: Apache-2.0
+repository-code: "https://github.com/0thernes/erdos-142-iter136-audited-lean4"
+authors:
+  - family-names: Donahue
+    given-names: Alexander Stephen
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+keywords:
+  - erdos-142
+  - arithmetic-progressions
+  - additive-combinatorics
+  - lean4
+  - formal-verification
+  - zero-mathlib
+  - gowers-norms
+  - cap-set
+  - behrend

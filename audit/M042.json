@@ -1,0 +1,37 @@
+{
+  "module": 42,
+  "original_filename": "F7_Cubic_LevelSet_Increment.lean",
+  "namespace": "Erdos142.F7CubicLevelSet",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 52,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7CubicLevelSet.Cyc7.parseval7_gnorm",
+    "Erdos142.F7CubicLevelSet.Cyc7.weylCubic1_sos_ring_identity",
+    "Erdos142.F7CubicLevelSet.Cyc7.weylCubic1_base_contraction",
+    "Erdos142.F7CubicLevelSet.Cyc7.weylCubic1_gal2_contraction",
+    "Erdos142.F7CubicLevelSet.Cyc7.weylCubic1_gal2_sq_contraction",
+    "Erdos142.F7CubicLevelSet.zero_sum7_sq_le_42_max",
+    "Erdos142.F7CubicLevelSet.f7_phase_corr_levelset_increment",
+    "Erdos142.F7CubicLevelSet.f7_phase_corr_constant_147_sharp",
+    "Erdos142.F7CubicLevelSet.f7_diagQuad_gauss_norm",
+    "Erdos142.F7CubicLevelSet.f7_phase_levelset_variance_eq",
+    "Erdos142.F7CubicLevelSet.f7_diagQuad_levelset_variance",
+    "Erdos142.F7CubicLevelSet.f7_diagCubic_weyl_norm_bound",
+    "Erdos142.F7CubicLevelSet.f7_diagCubic_levelset_variance",
+    "Erdos142.F7CubicLevelSet.nonvacuity_diag_nondeg7",
+    "Erdos142.F7CubicLevelSet.f7_diagQuad_levelset_size_bound_sharp",
+    "Erdos142.F7CubicLevelSet.f7_diagQuad_levelset_size_bound_sharp_attained",
+    "Erdos142.F7CubicLevelSet.f7_diagCubic_levelset_size_bound_sharp"
+  ],
+  "honest_scope": "Unconditionally proves all 46 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus six supplementary theorems confirming the Z[ζ_7] ring SOS identity W_1^2 + v_1^2 + v_2^2 = 26, sharpness of constant 147 at n = 1, nonvacuity of the non-degeneracy hypothesis in every dimension n, and sharp individual level-set deviation bounds (7 * |P^{-1}(r)| - 7^n)^2 <= 36 * 7^n for diagonal quadratics with equality at n = 2 and <= 36 * 26^n for diagonal cubics), establishing the Parseval-7 norm identity, the sharp 7-term zero-sum bound, the constant-147 phase-correlation-to-level-set increment for arbitrary phases on F_7^n, exact nD diagonal quadratic Gauss sum norms and level-set variance 6 * 7^{n+1}, and exponential Weyl-norm (<= 3 * 26^n) and level-set variance (<= 42 * 26^n) bounds for all nondegenerate diagonal cubics on F_7^n via a purely algebraic 2-term SOS contraction. Does not formalize non-diagonal cubic forms on F_7^n, Gowers U^4 inverse theory, or multi-round density-increment iteration, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 995
+}

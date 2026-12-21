@@ -1,0 +1,29 @@
+{
+  "module": 121,
+  "original_filename": "Iter126_M03_Complete2DBogolyubovSymmetryVault.lean",
+  "namespace": "Erdos142.Iter126MasterVault",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "CONDITIONAL_IMPLICATION_VERIFIED",
+  "epistemic_class": "F_ConditionalOrInfrastructure",
+  "public_theorems": 12,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.Iter126MasterVault.m03_2d_subspace_fiber_rank_cap_budget",
+    "Erdos142.Iter126MasterVault.m03_2d_fiber_rank_cap_domain_bounds",
+    "Erdos142.Iter126MasterVault.nonvacuity_m03_2d_subspace_fiber_rank_cap_budget",
+    "Erdos142.Iter126MasterVault.m03_2d_bogolyubov_nonemptiness_threshold",
+    "Erdos142.Iter126MasterVault.nonvacuity_m03_2d_bogolyubov_nonemptiness_threshold",
+    "Erdos142.Iter126MasterVault.m03_2d_bogolyubov_strict_threshold_necessary",
+    "Erdos142.Iter126MasterVault.m03_2d_energy_bsg_chain",
+    "Erdos142.Iter126MasterVault.m03_full_2d_bsg_bogolyubov_symmetry_pipeline",
+    "Erdos142.Iter126MasterVault.nonvacuity_m03_full_2d_pipeline",
+    "Erdos142.Iter126MasterVault.iter126_121kernel_60k_seal"
+  ],
+  "honest_scope": "Verifies all 5 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 7 supplementary domain-bound, infinite-family sharpness, strict-threshold necessity, energy-chain, and joint non-vacuity theorems; 12 public theorems total, 0 warnings, constructive axioms [Quot.sound, propext] only), proving three purely algebraic conditional implications over abstract Int parameters (vertical-fiber rank-cap budget 5^r <= D^2, Bogolyubov trigger 1 <= r4, and their 4-conjunct combination where the fourth conjunct is a pass-through of h108_jump) together with four closed Nat arithmetic identities. Does not import or instantiate F_5^n Gowers U^3, 2D-BSG, Bogolyubov, or symplectic-fiber objects from other modules, does not certify compilation or soundness of any external module, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 524
+}

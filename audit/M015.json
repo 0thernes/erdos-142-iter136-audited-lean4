@@ -1,0 +1,32 @@
+{
+  "module": 15,
+  "original_filename": "WalshHadamard_F2_Core.lean",
+  "namespace": "Erdos142.WalshF2",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 35,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.WalshF2.intFinSum_xor_eq",
+    "Erdos142.WalshF2.walsh_orthogonality",
+    "Erdos142.WalshF2.walsh_inversion",
+    "Erdos142.WalshF2.walsh_plancherel",
+    "Erdos142.WalshF2.walsh_parseval",
+    "Erdos142.WalshF2.walsh_conv",
+    "Erdos142.WalshF2.walsh_u2_eq_l4",
+    "Erdos142.WalshF2.int_weighted_max_exists",
+    "Erdos142.WalshF2.f2_u2_inverse_exists",
+    "Erdos142.WalshF2.f2_large_spectrum_bound",
+    "Erdos142.WalshF2.f2U2_eq_boxSum",
+    "Erdos142.WalshF2.nonvacuity_f2_u2_inverse"
+  ],
+  "honest_scope": "Unconditionally proves all 33 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus f2U2_eq_boxSum confirming f2U2 equals the explicit 3-variable Gowers U^2 box sum and nonvacuity_f2_u2_inverse verifying non-vacuity and 2^(3n) scaling), establishing n-bit XOR group identities, XOR-shift invariance, Walsh character orthogonality, Fourier inversion, Plancherel/Parseval identities, the convolution theorem, 2^n * U^2 = l^4, the exact U^2 inverse theorem, and the Parseval large-spectrum L^2 cardinality bound on F_2^n. These are classical finite harmonic-analysis results (note f2_large_spectrum_bound is the elementary Parseval L^2 cardinality bound rather than Chang's dissociated-set dimension theorem) and do not resolve Erdős Problem #142, which remains open.",
+  "lines": 738
+}

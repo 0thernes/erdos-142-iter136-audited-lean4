@@ -1,0 +1,28 @@
+{
+  "module": 81,
+  "original_filename": "M05_M19_Erdos142_SpecBridge_Exact.lean",
+  "namespace": "Erdos142.M05M19SpecBridgeExact",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 14,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M05M19SpecBridgeExact.erdos142_spec_equiv_kAPFree",
+    "Erdos142.M05M19SpecBridgeExact.erdos142_kAPFree_mono_and_shift",
+    "Erdos142.M05M19SpecBridgeExact.erdos142_subadditivity_rk",
+    "Erdos142.M05M19SpecBridgeExact.has3AP_eq_false_iff_free",
+    "Erdos142.M05M19SpecBridgeExact.bitSet_encMask",
+    "Erdos142.M05M19SpecBridgeExact.m19_exact_r3_8_eq_4",
+    "Erdos142.M05M19SpecBridgeExact.m19_exact_r3_9_eq_5",
+    "Erdos142.M05M19SpecBridgeExact.m19_r3_8_linear_tiling_ub"
+  ],
+  "honest_scope": "Unconditionally proves all 11 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus supplementary cardInt_le, has3AP_eq_false_iff_free, and depth-8 Boolean-cube kernel check r3_8_bool_ub), establishing equivalence between bounded Boolean k-AP-freeness and a standalone Prop-set k-AP-free predicate for k >= 1, monotonicity and shift invariance, Fekete subadditivity r_k(N1 + N2) <= r_k(N1) + r_k(N2), bitmask encoding soundness, exact Erdős–Turán values r_3(8) = 4 and r_3(9) = 5, and the linear tiling bound r_3(8*q) <= 4*q for all q. Does not import an external FormalConjectures package, prove sublinear bounds on r_k(N), or resolve Erdős Problem #142, which remains open.",
+  "lines": 328
+}

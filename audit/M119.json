@@ -1,0 +1,31 @@
+{
+  "module": 119,
+  "original_filename": "M03_2DSubspace_FiberProjection_GraphCore.lean",
+  "namespace": "Erdos142.M03_2DSubspaceFiberGraph",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 29,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2DSubspaceFiberGraph.intFinSum_f5_translate",
+    "Erdos142.M03_2DSubspaceFiberGraph.m03_2d_subgroup_fiber_coset_uniformity",
+    "Erdos142.M03_2DSubspaceFiberGraph.m03_2d_subgroup_rank_nullity_card_product",
+    "Erdos142.M03_2DSubspaceFiberGraph.m03_2d_subgroup_graph_lift_sum_exact",
+    "Erdos142.M03_2DSubspaceFiberGraph.m03_2d_subgroup_pigeonhole_hot_fiber_shift",
+    "Erdos142.M03_2DSubspaceFiberGraph.canonSection_spec",
+    "Erdos142.M03_2DSubspaceFiberGraph.projH_isSubgroup1D",
+    "Erdos142.M03_2DSubspaceFiberGraph.vertical_fiber_isSubgroup1D",
+    "Erdos142.M03_2DSubspaceFiberGraph.m03_2d_subgroup_card_pos",
+    "Erdos142.M03_2DSubspaceFiberGraph.m03_2d_subgroup_pigeonhole_canonical",
+    "Erdos142.M03_2DSubspaceFiberGraph.nonvacuity_m03_2d_subgroup_tilted_f5_2"
+  ],
+  "honest_scope": "Unconditionally verifies all 21 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 8 supplementary theorems proving constructive canonical section existence, 1D subgroup closure of projH(H) and H_0, cardinality positivity, a section-free canonical pigeonhole corollary, and a concrete non-product tilted 2D subspace witness on F_5^2 x F_5^2; 29 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), establishing exact coset-fiber uniformity, the rank-nullity product |H| = |projH(H)| * |H_0|, the lifted-graph sum decomposition, and hot vertical-fiber shift extraction for any 2D subgroup H <= F_5^n x F_5^n. Does not formalize linear-algebraic construction of a linear section s (only constructive set-theoretic section existence), bilinear Bogolyubov-Ruzsa or Gowers U^3 inverse machinery, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 717
+}

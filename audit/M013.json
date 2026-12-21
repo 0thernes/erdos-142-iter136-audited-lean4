@@ -1,0 +1,33 @@
+{
+  "module": 13,
+  "original_filename": "F7_2_Exact22Witness.lean",
+  "namespace": "Erdos142.F7TwoWitness",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "EXPANDED_FROM_GENERATOR_AND_VERIFIED",
+  "epistemic_class": "C_BoundedOrFinite",
+  "public_theorems": 17,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Unexpanded Python f-string template placeholder `{wit_ids}` in `witness22List` (and escaped double-brace template syntax `{{...}}` in docstrings) caused raw Lean 4.36.0 compilation failure; expanded using the independently verified 22-element witness list `[0, 1, 3, 5, 7, 8, 9, 14, 17, 19, 20, 23, 29, 30, 31, 32, 36, 37, 39, 40, 42, 45]`.",
+    "Original docstring described `witness22` as \"optimal\", whereas the Lean module proves only the 22-element witness lower bound (and, in the audited version, inclusion-maximality / completeness as a (22, 4)-arc), not a global upper bound `|A| <= 22` over all 5-AP-free subsets of F_7^2."
+  ],
+  "headline_theorems": [
+    "Erdos142.F7TwoWitness.witness22_card",
+    "Erdos142.F7TwoWitness.witness22_all_lines_le_4",
+    "Erdos142.F7TwoWitness.witness22_5ap_free",
+    "Erdos142.F7TwoWitness.f72_5ap_free_iff_all_lines_le_4",
+    "Erdos142.F7TwoWitness.witness22_no_nontrivial_5ap",
+    "Erdos142.F7TwoWitness.witness22_lineHits_le_4",
+    "Erdos142.F7TwoWitness.witness22_attains_4_on_line",
+    "Erdos142.F7TwoWitness.witness22_is_complete_arc",
+    "Erdos142.F7TwoWitness.witness22_inclusion_maximal",
+    "Erdos142.F7TwoWitness.witness22_not_extendable_5ap_free"
+  ],
+  "honest_scope": "Expands the raw draft's unexpanded `{wit_ids}` Python template placeholder to the verified 22-element witness in F_7^2 and proves all 3 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 (exact cardinality 22, all affine lines <= 4 hits, and direct 5-AP-freeness), plus 14 strengthening theorems establishing list integrity, coordinate injectivity, the universal equivalence in F_7^2 between 5-AP-freeness and the <= 4-points-per-line property, Prop-level universal reflections, 4-secant sharpness, and inclusion-maximality (no strict superset in F_7^2 is 5-AP-free). Does not prove the global upper bound |A| <= 22 over all 5-AP-free subsets of F_7^2 (optimality is external to this Lean file), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 464
+}

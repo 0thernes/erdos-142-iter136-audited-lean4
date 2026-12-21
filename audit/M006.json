@@ -1,0 +1,26 @@
+{
+  "module": 6,
+  "original_filename": "M006.lean",
+  "namespace": "Erdos142.BSGCore",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 29,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.BSGCore.bsg_popular_edges_lb",
+    "Erdos142.BSGCore.bsg_common_neighbor_energy",
+    "Erdos142.BSGCore.bsg_ssv_bad_pairs_bound",
+    "Erdos142.BSGCore.bsg_2path_quad_lower_bound",
+    "Erdos142.BSGCore.bsg_good_diff_set_bound",
+    "Erdos142.BSGCore.nonvacuity_bsg_core"
+  ],
+  "honest_scope": "Formally proves all 25 original statements in Erdos142.BSGCore verbatim, covering five classical Balog-Szemerédi-Gowers and Sudakov-Szemerédi-Vu combinatorial inequalities over Z/NZ (popular-difference energy decomposition, common-neighbor Cauchy-Schwarz, bad-pair double-counting, 2-path quadruple representation lower bound, and good-difference cardinality bound), plus support lemmas and a strict-subset non-vacuity witness achieving tight equality. Does NOT formalize full BSG subset extraction or the Ruzsa triangle inequality, and does NOT resolve Erdős Problem #142, which remains open worldwide.",
+  "lines": 691
+}

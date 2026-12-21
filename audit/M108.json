@@ -1,0 +1,36 @@
+{
+  "module": 108,
+  "original_filename": "M03_FiberwiseLinear_To_CollectiveQuadLiftCore.lean",
+  "namespace": "Erdos142.M03FiberwiseCollectiveQuadLift",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 35,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03FiberwiseCollectiveQuadLift.intFinSum_base5_split",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.int_weighted_cs",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.f5Add_assoc",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.f5Sub_eq_iff",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.intFinSum_f5_translate",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_fiberwise_to_quadratic_convolution_identity",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_fiberwise_zero_offset_exact_L2_identity",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.sum_quadAtomSum_eq_total",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_fiberwise_young_L2_to_quad_energy",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_oneshot_fiberwise_to_multiplicative_quad_atom_jump",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_linear_offset_absorption_invariance",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_linear_drift_zero_offset_L2_identity",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.m03_fiberwise_young_L2_sharp",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.nonvacuity_m03_oneshot_branchA",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.nonvacuity_m03_oneshot_branchB",
+    "Erdos142.M03FiberwiseCollectiveQuadLift.nonvacuity_m03_linear_offset_absorption"
+  ],
+  "honest_scope": "Unconditionally verifies all 30 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary theorems establishing end-to-end linear-drift L^2 absorption, universal equality attainment of the Young L^2 inequality, non-vacuity of both branches of the one-shot atom jump with strictly positive increment p > 0 and q > 0, and non-vacuity of linear-drift absorption on a nontrivial quadratic/linear pair; 35 public theorems, 0 warnings, standard axioms only), establishing base-5 F_5^n group arithmetic and translation invariance, weighted integer Cauchy-Schwarz, the exact discrete convolution identity and c = 0 L^2 identity for any map Q : F_5^n -> F_5^{d2} and f : F_5^n -> Int, Young's L^2 bound for f >= 0, conditional multiplicative atom-mass extraction from either branch, and exact zero-codimension linear-drift absorption Q'(x) = Q(x) - L(x). Does not formalize Gowers U^3 inverse theorems, rank or regularity bounds for quadratic factors, or density bounds for 4-AP-free subsets, and Erdős Problem #142 remains open.",
+  "lines": 783
+}

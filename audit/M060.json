@@ -1,0 +1,28 @@
+{
+  "module": 60,
+  "original_filename": "S5_Erdos142_Behrend_CrownCore.lean",
+  "namespace": "Erdos142.S5Erdos142BehrendCrown",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 35,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.S5Erdos142BehrendCrown.list_top_m_pigeonhole",
+    "Erdos142.S5Erdos142BehrendCrown.inBox_card",
+    "Erdos142.S5Erdos142BehrendCrown.behrend_nocarry_mid_eq",
+    "Erdos142.S5Erdos142BehrendCrown.strict_parabola_at_most_2_hits",
+    "Erdos142.S5Erdos142BehrendCrown.list_pigeonhole_3hit_nat",
+    "Erdos142.S5Erdos142BehrendCrown.rankin_integer_kAP_free",
+    "Erdos142.S5Erdos142BehrendCrown.s5_rankin_m_sphere_integer_lower_bound",
+    "Erdos142.S5Erdos142BehrendCrown.s5_behrend_exact_integer_lower_bound"
+  ],
+  "honest_scope": "Unconditionally proves all 33 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core (plus two minor corollaries rankinSet_lt_pow and behrendSet_3AP_free), establishing the exact top-m sublist pigeonhole inequality, base-(2*M+1) box cardinality (M+1)^d and zero-carry midpoint linearity, universal m-sphere (2*m+1)-AP-freeness over Nat, and exact integer lower bounds m*(M+1)^d <= (d*M^2+1)*|A| (for all 1 <= m <= d*M^2+1) and Behrend's 3-AP-free bound (M+1)^d <= (d*M^2+1)*|A| inside {0 .. (2*M+1)^d - 1}. Does not formalize real-analytic parameter optimization yielding N*exp(-c*sqrt(log N)) or Rankin's iterated higher-k exponent, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 885
+}

@@ -1,0 +1,40 @@
+{
+  "module": 75,
+  "original_filename": "M17_M18_CompositeTorsion_AG3q_Core.lean",
+  "namespace": "Erdos142.M17M18CompositeAG3q",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 25,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Incomplete headline claim in raw Part 2: the raw section header announced `Exact Machine-Checked r_4^{proper}((Z/4Z)^2) = 10`, whereas the raw Lean code proved only the 10-point lower-bound witness (`z4_2_witness10_is_proper_4ap_free`, giving `>= 10`) without the matching universal upper bound `<= 10`. Closed in the audited module via `z4_2_order4_iff_four_distinct`, the structural parity-class upper bound `z4_2_proper_4ap_free_ub`, extremal `(4, 2, 2, 2)` profile classification `z4_2_proper_4ap_free_max_profile`, and the two-sided exact theorem `z4_2_r4_proper_eq_10`.",
+    "Prose geometric overstatement in raw `ag3q_bose_plane_pencil_cap_ub` docstring (and 3 raw Lean 4.36.0 tactic failures): while all 11 original Lean theorem statements are mathematically true verbatim (since `ag3q_bose_plane_pencil_cap_ub` explicitly assumes `hbose : forall p < q + 1, planeOtherCnt p <= q - 1`), the raw prose asserted that Bose's 2D oval bound `<= q + 1` and the resulting 3D cap bound `|A| <= q^2 + 1` apply to every `q >= 1`, overlooking characteristic 2 where `AG(2, 2^r)` contains hyperovals of size `q + 2` and the full 8-point cube `AG(3, 2)` is 3-collinear-free (`8 > 2^2 + 1 = 5`, formally recorded in `ag3_2_full_cube_exceeds_bose_bound`; for even `q >= 4`, `|A| <= q^2 + 1` requires Qvist's theorem rather than the per-plane `q + 1` bound). Additionally, raw `M075.lean` failed Lean 4.36.0 compilation on `natFinSum_swap` (inner-lambda simp before `rw [ihr]`), `ag3q_parallel_line_ub` (`grind` split limit with folded `vertLineCard`), and `even_torsion_2ap_coset_collapse` (single-line `;` chaining after `by omega`)."
+  ],
+  "headline_theorems": [
+    "Erdos142.M17M18CompositeAG3q.natFinSum_swap",
+    "Erdos142.M17M18CompositeAG3q.ag3q_parallel_plane_fiber_ub",
+    "Erdos142.M17M18CompositeAG3q.ag3q_parallel_line_ub",
+    "Erdos142.M17M18CompositeAG3q.ag3q_cap_pencil_ub",
+    "Erdos142.M17M18CompositeAG3q.ag3q_bose_plane_pencil_cap_ub",
+    "Erdos142.M17M18CompositeAG3q.nonvacuity_ag3q_parallel_plane_fiber_ub",
+    "Erdos142.M17M18CompositeAG3q.nonvacuity_ag3q_parallel_line_ub",
+    "Erdos142.M17M18CompositeAG3q.nonvacuity_ag3q_cap_pencil_ub",
+    "Erdos142.M17M18CompositeAG3q.nonvacuity_ag3q_bose_plane_pencil_cap_ub",
+    "Erdos142.M17M18CompositeAG3q.ag3_2_full_cube_exceeds_bose_bound",
+    "Erdos142.M17M18CompositeAG3q.even_torsion_2ap_coset_collapse",
+    "Erdos142.M17M18CompositeAG3q.nonvacuity_even_torsion_2ap_coset_collapse",
+    "Erdos142.M17M18CompositeAG3q.z4_2_witness10_is_proper_4ap_free",
+    "Erdos142.M17M18CompositeAG3q.z4_2_order4_iff_four_distinct",
+    "Erdos142.M17M18CompositeAG3q.z4_2_order2_step8_collapse",
+    "Erdos142.M17M18CompositeAG3q.z4_2_proper_4ap_free_ub",
+    "Erdos142.M17M18CompositeAG3q.z4_2_proper_4ap_free_max_profile",
+    "Erdos142.M17M18CompositeAG3q.z4_2_r4_proper_eq_10"
+  ],
+  "honest_scope": "Unconditionally proves all 11 original theorems verbatim without weakening (plus 14 nonvacuity, sharpness, equivalence, characteristic-2 caveat, and matching upper-bound theorems; 25 public theorems total, 0 warnings, constructive axioms [Quot.sound, propext] only) in standalone zero-Mathlib Lean 4.36.0 Core, establishing abstract AG(3, q) parallel-plane/parallel-line/pencil counting bounds, universal Z/(2m)Z order-2 torsion collapse (|A| <= m, instantiated to <= 8 on (Z/4Z)^2), and the complete two-sided exact extremal theorem r_4^{proper}((Z/4Z)^2) = 10 together with its (4, 2, 2, 2) parity-class structure. Does not formalize finite-field F_q incidence geometry, Bose's 1947 2D oval theorem, Qvist's 1952 ovoid theorem, higher-rank (Z/4Z)^n bounds, or asymptotic bounds on r_k(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 700
+}

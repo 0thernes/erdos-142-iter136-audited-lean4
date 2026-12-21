@@ -1,0 +1,30 @@
+{
+  "module": 14,
+  "original_filename": "KelleyMeka_SiftingCore.lean",
+  "namespace": "Erdos142.KelleyMekaSifting",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 26,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.KelleyMekaSifting.finSum_masked_pow2_le",
+    "Erdos142.KelleyMekaSifting.masked_pigeonhole_exists",
+    "Erdos142.KelleyMekaSifting.sum_repSum_eq_mul_card",
+    "Erdos142.KelleyMekaSifting.kelley_meka_tuple_extraction",
+    "Erdos142.KelleyMekaSifting.kelley_meka_disjoint_sifting",
+    "Erdos142.KelleyMekaSifting.ap3_free_repSum_diag",
+    "Erdos142.KelleyMekaSifting.card_twoA_eq",
+    "Erdos142.KelleyMekaSifting.kelley_meka_3ap_free_sifting",
+    "Erdos142.KelleyMekaSifting.nonvacuity_disjoint_sifting",
+    "Erdos142.KelleyMekaSifting.nonvacuity_3ap_free_sifting"
+  ],
+  "honest_scope": "Unconditionally proves all 24 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 (plus concrete non-vacuity witnesses nonvacuity_disjoint_sifting on Z/5Z and nonvacuity_3ap_free_sifting on Z/7Z), establishing the masked 2^m-power Jensen inequality, exact k-fold additive convolution energy k-tuple sifting extraction, disjoint-target sifting |B|^(2^m) <= (N - |C|)^(2^m - 1) * |⋂ (B + a)|, and the 3-AP-free odd-modulus sifting bound (|A|^2 - |A|)^(2^m) + (N - |A|)^(2^m - 1) * |A| <= (N - |A|)^(2^m - 1) * |A|^(2^m) * |⋂ (A + a)| on Z/NZ. Does not formalize the subsequent Kelley-Meka spectral positivity, almost-periodicity / Bohr-set regularization, or density-increment iteration for r_3(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 754
+}

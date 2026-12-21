@@ -1,0 +1,37 @@
+{
+  "module": 97,
+  "original_filename": "M01_OneShot_RenyiKL_CompressionCore.lean",
+  "namespace": "Erdos142.M01OneShotRenyiKLCompression",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 21,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Unused codimension-budget hypotheses in raw Theorem 4 (`oneshot_codim_budget_compression_halting`): while all 10 original theorem statements are mathematically true verbatim without weakening, raw `oneshot_codim_budget_compression_halting` declares six codimension-budget parameters and hypotheses (`B`, `C_comp`, `V_min`, `hB`, `hvol`, `hret`) that are never used in its proof or conclusion because `hpos : forall s <= T, 0 < den s` is assumed independently. Made explicit via `oneshot_mult_density_halting_minimal` and closed via `oneshot_codim_volume_floor_survival`, `oneshot_codim_budget_compression_coupled` (which derives both `hpos` and `V_min <= den T` from `1 <= B`, `1 <= V_min`, `hvol`, and `hret` without assuming `hpos`), and `oneshot_codim_compression_budget_monotone`.",
+    "Prose scope overstatement and raw Lean 4.36.0 compilation failures: the draft filename and commentary reference Rényi/KL divergence compression and single-translate density increments, whereas the formal Lean statements prove elementary domain-independent `Nat` inequalities (Cauchy-Schwarz support bound, `L^{2^m}` power-mean step, `L^p <= L^inf` averaging, and finite-path geometric progression halting) without defining KL divergence, probability measures, additive convolutions, Bohr sets, or `r_k(N)`. Additionally, raw `M097.lean` failed Lean 4.36.0 compilation due to single-line `;` tactic chaining after `by omega`, the Mathlib tactic `push_cast`, and unfolded `ih` vs. `let`-bound `S, A, B` in `nat_cs_1d`; recursive `simp only [natFinSum]` over-unfolding `t + 1 + 1` in `oneshot_Lp_to_translate_increment`; and redundant `; grind` after `simp` in `oneshot_codim_budget_compression_halting`."
+  ],
+  "headline_theorems": [
+    "Erdos142.M01OneShotRenyiKLCompression.nat_cs_1d",
+    "Erdos142.M01OneShotRenyiKLCompression.renyi2_support_compression_bound",
+    "Erdos142.M01OneShotRenyiKLCompression.renyi2_support_compression_sharp",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_L2m_moment_ladder",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_L2m_iterated_ladder",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_L2m_iterated_ladder_sharp",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_Lp_to_translate_increment",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_Lp_p_zero_boundary",
+    "Erdos142.M01OneShotRenyiKLCompression.nonvacuity_oneshot_Lp_to_translate_increment",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_mult_density_halting_minimal",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_codim_budget_compression_halting",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_codim_volume_floor_survival",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_codim_budget_compression_coupled",
+    "Erdos142.M01OneShotRenyiKLCompression.oneshot_codim_compression_budget_monotone",
+    "Erdos142.M01OneShotRenyiKLCompression.nonvacuity_oneshot_codim_budget_compression_halting"
+  ],
+  "honest_scope": "Unconditionally verifies all 10 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 11 supplementary AM-GM, sharpness, iterated `L^1 -> L^{2^m}` ladder, `p = 0` boundary, minimal-hypothesis, coupled volume-floor survival, budget-monotonicity, and universal/concrete non-vacuity theorems; 21 public theorems total, 0 warnings, constructive axioms `[Quot.sound, propext]` only), establishing 1D discrete Cauchy-Schwarz, the exact Rényi-2 support compression bound, the single-step and iterated `L^{2^m}` discrete moment ladder, the discrete `L^p <= L^inf` maximum principle for `p >= 1`, and finite-path multiplicative density-increment halting coupled with round-by-round codimension volume survival `V_min * B^(C_comp * (T - t)) <= den t`. Does not formalize KL divergence, probability distributions, additive convolutions, Bohr sets, Kelley-Meka sifting/almost-periodicity, single-round density increments on `Z/NZ`, or any asymptotic bound on `r_3(N)` or `r_k(N)`, and Erdős Problem #142 remains open.",
+  "lines": 733
+}

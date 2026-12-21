@@ -1,0 +1,35 @@
+{
+  "module": 110,
+  "original_filename": "M03_SymplecticSelfDuality_BilinearOrthoCore.lean",
+  "namespace": "Erdos142.M03SymplecticSelfDuality",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 68,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03SymplecticSelfDuality.gnorm_nonneg",
+    "Erdos142.M03SymplecticSelfDuality.cyc5_gnorm_sq_lb",
+    "Erdos142.M03SymplecticSelfDuality.f5_char_orthog_trace",
+    "Erdos142.M03SymplecticSelfDuality.W_spec_eq_parallelogram_sum",
+    "Erdos142.M03SymplecticSelfDuality.f5_bilinear_spectrum_symplectic_self_duality",
+    "Erdos142.M03SymplecticSelfDuality.m03_transpose_graph_duality_exact",
+    "Erdos142.M03SymplecticSelfDuality.m03_bilinear_ortho_parallelogram_identity",
+    "Erdos142.M03SymplecticSelfDuality.m03_symmetric_quad_u2_parseval_exact",
+    "Erdos142.M03SymplecticSelfDuality.quadMixedDFT_parseval_exact",
+    "Erdos142.M03SymplecticSelfDuality.m03_bilinear_ortho_forces_collective_mixed_linquad_corr",
+    "Erdos142.M03SymplecticSelfDuality.gnorm_quadMixedDFT_le_parseval",
+    "Erdos142.M03SymplecticSelfDuality.f5Dot_self_second_diff",
+    "Erdos142.M03SymplecticSelfDuality.nonvacuity_m03_transpose_graph_duality_asymmetric",
+    "Erdos142.M03SymplecticSelfDuality.nonvacuity_m03_bilinear_ortho_and_collective_extraction",
+    "Erdos142.M03SymplecticSelfDuality.nonvacuity_m03_nontrivial_bilinear_ortho_witness_n2"
+  ],
+  "honest_scope": "Unconditionally verifies all 59 original theorems verbatim without weakening (plus 9 supplementary Parseval-ceiling, scalar-multiplication, quadratic second-difference, asymmetric adjoint non-vacuity, all-dimension quadratic-family non-vacuity, and concrete n = 2 orthogonal-box witness theorems; 68 public theorems total, 0 warnings, all 68 theorems audited strictly within [Classical.choice, Quot.sound, propext]) in standalone zero-Mathlib Lean 4.36.0 Core, establishing in exact Z[ζ_5] trace arithmetic over F_5^n: 2D symplectic Fourier self-duality of W_cyc, adjoint transpose-graph duality, the d2-dimensional bilinear-orthogonal parallelogram identity, symmetric bilinear-to-mixed-L^4 Parseval, Galois-norm Cauchy-Schwarz 2*gnorm(|u|^2) <= gnorm(u)^2, and collective mixed linear-quadratic spectrum extraction. Does not formalize Gowers U^3 inverse theory, Bogolyubov-Ruzsa / Sanders quasi-polynomial bounds, or density bounds for 4-AP-free subsets, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1299
+}

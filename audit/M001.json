@@ -1,0 +1,33 @@
+{
+  "module": 1,
+  "original_filename": "SOS_IntegralityGap_F3_F5.lean",
+  "namespace": "Erdos142.SOSBarrier",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "B_NewTheorem",
+  "public_theorems": 24,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.SOSBarrier.f3_B0_sos_identity",
+    "Erdos142.SOSBarrier.f3_B0_psd",
+    "Erdos142.SOSBarrier.f3_B1_sos_identity",
+    "Erdos142.SOSBarrier.f3_B1_psd",
+    "Erdos142.SOSBarrier.f3_B0_nt_pos",
+    "Erdos142.SOSBarrier.f3_sa4_4_3col_nonneg",
+    "Erdos142.SOSBarrier.f3_sa4_4_2d_nonneg",
+    "Erdos142.SOSBarrier.f3_sa4_4_3d_nonneg",
+    "Erdos142.SOSBarrier.f5_witness_powers",
+    "Erdos142.SOSBarrier.f5_B1_0_sym_eq_zero",
+    "Erdos142.SOSBarrier.f5_minor02_strict_pos",
+    "Erdos142.SOSBarrier.f5_alpha_inf_cubic_bracket",
+    "Erdos142.SOSBarrier.f5_cubic_strict_mono"
+  ],
+  "honest_scope": "Proves all 21 original exact algebraic/arithmetic SOS-block PSD, SA4 inclusion-exclusion non-negativity, scalar irrep, 2x2 minor positivity, and cubic sign-change bracket theorems (plus 3 SA4 normalization and cubic strict-monotonicity checks) for the F_3^d (all N >= 9, 27; M >= 3) cap-set and F_5^inf (alpha = 17/40) 4-AP degree-4 SOS witnesses in standalone zero-Mathlib Lean 4.36.0. Does not formalize the AGL(d, p) representation-theoretic block-diagonalization of the full moment matrix in Lean, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 375
+}

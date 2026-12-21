@@ -1,0 +1,37 @@
+{
+  "module": 79,
+  "original_filename": "M15_Pellegrino20_Edel960K_Core.lean",
+  "namespace": "Erdos142.M15PellegrinoEdel960K",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 42,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M15PellegrinoEdel960K.admissible_tensor_product_is_admissible_and_card",
+    "Erdos142.M15PellegrinoEdel960K.f3Add_eq_double_iff_sum_zero",
+    "Erdos142.M15PellegrinoEdel960K.f3Add_sum_zero_iff_third",
+    "Erdos142.M15PellegrinoEdel960K.pellegrino20NoZero_is_cap_and_card",
+    "Erdos142.M15PellegrinoEdel960K.pellegrino20NoZero_central_sym",
+    "Erdos142.M15PellegrinoEdel960K.pellegrino20NoZero_complete",
+    "Erdos142.M15PellegrinoEdel960K.pellegrino20NoZero_inclusion_maximal",
+    "Erdos142.M15PellegrinoEdel960K.edelI64_is_admissible",
+    "Erdos142.M15PellegrinoEdel960K.edelI64_tensor_square",
+    "Erdos142.M15PellegrinoEdel960K.edel_expansion_is_cap",
+    "Erdos142.M15PellegrinoEdel960K.edel_expansion_card",
+    "Erdos142.M15PellegrinoEdel960K.m15_edel_960000_cap_f3_24",
+    "Erdos142.M15PellegrinoEdel960K.capSet_pow_is_cap_and_card",
+    "Erdos142.M15PellegrinoEdel960K.m15_infinite_960000_power_family",
+    "Erdos142.M15PellegrinoEdel960K.m15_pellegrino20_pow6_cap_f3_24",
+    "Erdos142.M15PellegrinoEdel960K.m15_edel960k_growth_rate_bracket",
+    "Erdos142.M15PellegrinoEdel960K.m15_edelI64_crossover_vs_tensor_power"
+  ],
+  "honest_scope": "Unconditionally proves all 24 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 18 supplementary fidelity, completeness, tensor-power, and growth-rate comparison theorems; 42 public theorems total, 0 warnings, standard axioms only), establishing exact Edel admissible-set tensor-product closure and cardinality, the 1-line elliptic-quadric Pellegrino 20-cap in F_3^4 \\ {0} (with central symmetry, completeness, and inclusion-maximality), general Edel (2004) admissible-set cap expansion and cardinality sum_{u in I} |B1|^{wt(u)}, the explicit 960,000-cap (6 * 20^4) in F_3^{24} and its infinite 960000^r family in F_3^{24r}, and the honest crossover comparison showing 6 * M^4 < M^6 for all M >= 3 (so 960,000 < 20^6 = 64,000,000 in F_3^{24}). Formalizes known finite-field cap-set constructions only; it does not prove Pellegrino's global upper bound |A| <= 20 in F_3^4, does not improve known asymptotic cap-set lower bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 944
+}

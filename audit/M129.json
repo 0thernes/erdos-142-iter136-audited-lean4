@@ -1,0 +1,35 @@
+{
+  "module": 129,
+  "original_filename": "M04_AllQ_PureInt_KhintchineChangCore.lean",
+  "namespace": "Erdos142.M04AllQKhintchineChang",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 34,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M04AllQKhintchineChang.intFinSum_baseq_split",
+    "Erdos142.M04AllQKhintchineChang.int_weighted_cs_1d",
+    "Erdos142.M04AllQKhintchineChang.int_even_pow_tangent_convex",
+    "Erdos142.M04AllQKhintchineChang.zq_symmetrization_jensen_all_p",
+    "Erdos142.M04AllQKhintchineChang.oddDF_le_two_p_pow_p",
+    "Erdos142.M04AllQKhintchineChang.comb_oddDoubleFact_exact_identity",
+    "Erdos142.M04AllQKhintchineChang.int_binomial_expand",
+    "Erdos142.M04AllQKhintchineChang.zq_symm_diff_moments",
+    "Erdos142.M04AllQKhintchineChang.zq_khintchine_subgaussian_all_q_all_p",
+    "Erdos142.M04AllQKhintchineChang.int_weighted_pow2_holder_all_k",
+    "Erdos142.M04AllQKhintchineChang.m04_all_q_chang_polylog_linear_cap",
+    "Erdos142.M04AllQKhintchineChang.m04_f7d_chang_polylog_codim_cap",
+    "Erdos142.M04AllQKhintchineChang.zq_khintchine_subgaussian_p0_sharp",
+    "Erdos142.M04AllQKhintchineChang.nonvacuity_m04_all_q_chang_all_qdk",
+    "Erdos142.M04AllQKhintchineChang.nonvacuity_m04_f7d_chang_positive_correlation"
+  ],
+  "honest_scope": "Unconditionally verifies all 31 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 supplementary theorems for p = 0 sharpness, all-(q, d, k) non-vacuity, and a concrete strictly-positive-correlation F_7^1 non-vacuity witness; 34 public theorems total, 0 warnings, standard axioms strictly within [Classical.choice, Quot.sound, propext]), proving universal base-q sum splitting, weighted 1D integer Cauchy-Schwarz, even-power tangent convexity, Z/qZ symmetrization Jensen, the odd double-factorial envelope oddDF p <= (2*p)^p and exact binomial identity C(2p,2r)*oddDF(p-r)*oddDF(r) = C(p,r)*oddDF(p), integer binomial expansion, symmetric-difference moments, the universal all-q (q >= 1), all-d, all-p Khintchine sub-Gaussian moment bound on (Z/qZ)^d, weighted 2^k-Holder for all k >= 1, the pure-Int Chang moment inequality and polylog linear codimension cap (d : Int) * eta_num^2 <= 16 * p * B^2 (p = 2^(k-1)), and its q = 7 (F_7^d) specialization. Formalizes only the product-alphabet moment, Holder, and algebraic codimension-extraction core of Chang's lemma; it does not prove dissociated Fourier spectrum extraction, Sanders's polylogarithmic Bogolyubov-Ruzsa theorem, higher-order inverse Gowers theory, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 1202
+}

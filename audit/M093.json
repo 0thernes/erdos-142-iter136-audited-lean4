@@ -1,0 +1,27 @@
+{
+  "module": 93,
+  "original_filename": "S5_Erdos142_Supersat_Behrend_Duality.lean",
+  "namespace": "Erdos142.S5Erdos142Erdos3Duality",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 14,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.S5Erdos142Erdos3Duality.natFinSum_dyadic_decomp",
+    "Erdos142.S5Erdos142Erdos3Duality.s5_erdos142_to_erdos3_dyadic_reciprocal_bridge",
+    "Erdos142.S5Erdos142Erdos3Duality.s5_telescoping_inv_sq_bound",
+    "Erdos142.S5Erdos142Erdos3Duality.s5_erdos142_quadratic_log_implies_erdos3_convergent",
+    "Erdos142.S5Erdos142Erdos3Duality.pow2Set_dyadic_block_card",
+    "Erdos142.S5Erdos142Erdos3Duality.pow2Set_three_ap_free",
+    "Erdos142.S5Erdos142Erdos3Duality.nonvacuity_s5_erdos142_to_erdos3_dyadic_reciprocal_bridge",
+    "Erdos142.S5Erdos142Erdos3Duality.nonvacuity_s5_erdos142_quadratic_log_implies_erdos3_convergent"
+  ],
+  "honest_scope": "Unconditionally verifies all 10 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (14 public theorems total, 0 warnings, axioms strictly within [Quot.sound, propext]), proving exact dyadic decomposition on [0, 2^M), the integer-floor dyadic reciprocal-sum bridge, the unconditional telescoping bound sum_{m < M} floor(D / (m + 1)^2) <= 2 * D, and the conditional implication that |A cap [2^m, 2^{m+1})| * (m + 1)^2 <= C * 2^m for all m < M yields sum_{1 <= n < 2^M, n in A} floor(D / n) <= 2 * (C * D), paired with 4 supplementary witness/nonvacuity theorems instantiating both conditional hypotheses on the infinite 3-AP-free set of powers of two. Does not formalize k-AP-freeness inside the bridge hypotheses, supersaturation, Behrend constructions, or any upper bound on r_k(N), and neither Erdős Problem #142 nor Erdős Problem #3 is resolved, as both remain open.",
+  "lines": 362
+}

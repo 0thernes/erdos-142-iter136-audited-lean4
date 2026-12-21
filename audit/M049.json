@@ -1,0 +1,48 @@
+{
+  "module": 49,
+  "original_filename": "Z_Ruzsa_k5_Obstruction_Witness.lean",
+  "namespace": "Erdos142.ZRuzsaK5Obstruction",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 37,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Three mathematically FALSE hardcoded `d = 1` witness assertions inside raw Part 1 `decide` proofs caused Lean 4.36.0 compilation to fail with explicit `decide` refutations: (a) raw `ruzsaA29_popular_3ap_exists` (line 21) attempted `d = 1`, where `apCountStep 29 3 ruzsaA29 1 = 3` and `3 * 29^2 = 2523 < 3375 = 15^3`; (b) raw `ruzsaA29_popular_4ap_exists` (line 24) attempted `d = 1`, where `apCountStep 29 4 ruzsaA29 1 = 2` and `2 * 29^3 = 48778 < 50625 = 15^4`; and (c) raw `ruzsaA23_popular_3ap_and_4ap` (line 38, right conjunct) attempted `d = 1`, where `apCountStep 23 4 ruzsaA23 1 = 1` and `1 * 23^3 = 12167 < 20736 = 12^4`. All 8 original Part 1 existential/universal theorem statements are mathematically TRUE verbatim; all three false `d = 1` assertions are formally refuted (`defect_ruzsaA29_step1_popular_3ap_refuted`, `defect_ruzsaA29_step1_popular_4ap_refuted`, `defect_ruzsaA23_step1_popular_4ap_refuted`, `defect_raw_step1_witnesses_refuted`) and repaired using the valid witnesses `d = 3` on `Z/29Z` (`6 * 29^2 = 5046 >= 3375`, `3 * 29^3 = 73167 >= 50625`, `1 * 29^4 = 707281 < 759375`) and `d = 2` on `Z/23Z` (`4 * 23^2 = 2116 >= 1728`, `2 * 23^3 = 24334 >= 20736`, `0` 5-APs).",
+    "Mathematically FALSE branch sub-claim in raw `int_sq_pos_of_ne_zero` (line 61): splitting on `Int.le_total 1 x` placed `x = 1` in the `x <= 1` branch where the asserted `1 <= -x` is false (`1 != 0` and `1 <= 1`, yet `not (1 <= -1)`), formally refuted in `defect_int_sq_pos_branch_refuted` and repaired via `Int.le_total 0 x`. Additional Lean 4.36.0 syntax/tactic errors from single-line `have ... := by simp [...]; omega` chains in `int_sq_nonneg` and `int_sq_pos_of_ne_zero` and unreduced `Fin.val` goals in Part 1 are also repaired."
+  ],
+  "headline_theorems": [
+    "Erdos142.ZRuzsaK5Obstruction.defect_ruzsaA29_step1_popular_3ap_refuted",
+    "Erdos142.ZRuzsaK5Obstruction.defect_ruzsaA29_step1_popular_4ap_refuted",
+    "Erdos142.ZRuzsaK5Obstruction.defect_ruzsaA23_step1_popular_4ap_refuted",
+    "Erdos142.ZRuzsaK5Obstruction.defect_raw_step1_witnesses_refuted",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_popular_3ap_step3_corrected",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_popular_4ap_step3_corrected",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_simultaneous_step3_separation_corrected",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA23_popular_4ap_step2_corrected",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA23_simultaneous_step2_separation_corrected",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_popular_3ap_exists",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_popular_4ap_exists",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_has_nontriv_5ap",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsa_k5_Z29_popular_failure",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA23_popular_3ap_and_4ap",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsa_k5_Z23_zero_5ap",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_step_classification",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA23_step_classification",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA29_exact_nontrivial_5aps_direct",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsaA23_no_nontrivial_5ap_direct",
+    "Erdos142.ZRuzsaK5Obstruction.defect_int_sq_pos_branch_refuted",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsa_5ap_quadratic_shell_identity",
+    "Erdos142.ZRuzsaK5Obstruction.ruzsa_5ap_skew14_obstruction",
+    "Erdos142.ZRuzsaK5Obstruction.thin_shell_no_nontriv_5ap",
+    "Erdos142.ZRuzsaK5Obstruction.two_shell_no_nontriv_5ap",
+    "Erdos142.ZRuzsaK5Obstruction.nonvacuity_ruzsa_5ap_skew14_obstruction"
+  ],
+  "honest_scope": "Unconditionally verifies all 16 original theorem statements verbatim without weakening (finite density->1/2 5-AP popular-difference separation witnesses on Z/29Z and Z/23Z plus the universal all-dimension Z^d Euclidean quadratic-shell 5-AP identities and conditional (1:4)-skewed-average-free 5-AP obstruction), formally refutes all three false hardcoded d = 1 decide witness checks from raw Part 1 and the false x = 1 branch sub-claim in raw int_sq_pos_of_ne_zero, proves the corrected concrete step witnesses (d = 3 on Z/29Z, d = 2 on Z/23Z), complete step classifications, direct Prop-level 5-AP audits, and all-dimension non-vacuity instantiations including 4-layer shells [R, R + 3] and two-sphere shells {u, v} (notably {1, 9}, which contains nontrivial 4-APs while forbidding all nontrivial 5-APs in every dimension d >= 1) in standalone zero-Mathlib Lean 4.36.0 Core (37 public theorems, 0 warnings, standard axioms only). Does not construct an asymptotic positive-density subset of {1, ..., N} violating the 5-AP popular-difference threshold alpha^5 - eps (Ruzsa's full Behrend-density construction for Bergelson-Host-Kra 2005) or prove any asymptotic bound on r_k(N), and Erdős Problem #142 remains open.",
+  "lines": 564
+}

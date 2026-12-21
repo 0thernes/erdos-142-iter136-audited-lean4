@@ -1,0 +1,44 @@
+{
+  "module": 31,
+  "original_filename": "F5_LinearitySymmetry_Zeta5.lean",
+  "namespace": "Erdos142.F5LinearSymmetry",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 102,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Mathematically FALSE theorem statement & unfinished placeholder proof in raw `f5_corrC5_hat`: the draft asserted `hat5 n (corrC5 n g) gam = Cyc5.mul (hat5 n g gam) (Cyc5.conj (hat5 n g gam))` for arbitrary `g : Nat -> Cyc5` and stopped mid-proof with `sorry_placeholder` after noting a character-sign mismatch. At `n = 1`, `gam = 1`, and `g x = chi5 1 1 x`, the LHS evaluates to `Cyc5.ofInt 25` while the RHS evaluates to `Cyc5.zero` (`25 != 0`). Formally refuted in `defect_f5_corrC5_hat_original_refuted`, repaired with the exact negated-frequency identity in `f5_corrC5_hat_corrected` (`hat5 n (corrC5 n g) gam = mul (hat5 n g (f5Neg n gam)) (conj (hat5 n g (f5Neg n gam)))`), and reconciled on integer-valued functions in `f5_corrC5_hat_ofInt`.",
+    "Raw Lean 4.36.0 compilation failures and truncated Part 4: `Cyc5.conj_conj` had redundant goals after `simp [conj]`, `Cyc5.galoisNorm_mul_conj_eq_sq` had an unmatched rewrite pattern, several single-line `have ... := by ...; ...` chains mis-parsed subsequent tactics, and the raw extract truncated at line 533 before stating the `Cyc5` `U^2` inverse and symmetry-to-quadratic-correlation theorems advertised by Part 4. All 82 mathematically true original theorems are repaired and proved verbatim, and Part 4 is completed with `f5_U2_c5_eq_galois_l4`, `f5_U2_c5_inverse_exists`, `f5_symm_linear_to_U2_c5`, `f5_symm_linear_to_quad_corr`, and general all-dimension nonvacuity witnesses (`nonvacuity_f5_U2_c5_inverse`, `nonvacuity_f5_symm_quad_corr`)."
+  ],
+  "headline_theorems": [
+    "Erdos142.F5LinearSymmetry.Cyc5.galoisNorm_nonneg",
+    "Erdos142.F5LinearSymmetry.Cyc5.galoisNorm_mul_conj_eq_sq",
+    "Erdos142.F5LinearSymmetry.Cyc5.galoisNorm_mul_self_le",
+    "Erdos142.F5LinearSymmetry.f5Dot_matVec5_adj",
+    "Erdos142.F5LinearSymmetry.chi5_matSym5",
+    "Erdos142.F5LinearSymmetry.quadChi5_deriv",
+    "Erdos142.F5LinearSymmetry.chi5_matSym5_scale3_of_symm",
+    "Erdos142.F5LinearSymmetry.quadChi5_deriv_of_symm",
+    "Erdos142.F5LinearSymmetry.f5_orthogonality",
+    "Erdos142.F5LinearSymmetry.f5_U3_mul_quadChi_eq",
+    "Erdos142.F5LinearSymmetry.f5_inversion",
+    "Erdos142.F5LinearSymmetry.f5_parseval_c5",
+    "Erdos142.F5LinearSymmetry.defect_f5_corrC5_hat_original_refuted",
+    "Erdos142.F5LinearSymmetry.f5_corrC5_hat_corrected",
+    "Erdos142.F5LinearSymmetry.f5_corrC5_hat_ofInt",
+    "Erdos142.F5LinearSymmetry.f5_U2_c5_eq_galois_l4",
+    "Erdos142.F5LinearSymmetry.f5_U2_c5_inverse_exists",
+    "Erdos142.F5LinearSymmetry.f5_symm_linear_to_U2_c5",
+    "Erdos142.F5LinearSymmetry.f5_symm_linear_to_quad_corr",
+    "Erdos142.F5LinearSymmetry.nonvacuity_f5_U2_c5_inverse",
+    "Erdos142.F5LinearSymmetry.nonvacuity_f5_symm_quad_corr"
+  ],
+  "honest_scope": "Unconditionally verifies verbatim all 82 mathematically true original theorems (exact Z[ζ_5] arithmetic and Galois-norm bounds, F_5^n matrix adjointness, characteristic-5 symmetric matrix surjectivity matSym5(matScale3 S) = S with zero non-classical quadratic-phase obstruction, exact U^3 quadratic-phase invariance, F_5^n Fourier inversion, and Parseval), formally refutes the false raw sign in f5_corrC5_hat with an explicit counterexample (25 != 0), proves the corrected negated-frequency autocorrelation transform and integer-valued reconciliation, and completes Part 4 with the exact constant-1 Cyc5 U^2 inverse theorem and characteristic-5 symmetry-to-quadratic-correlation lift (with all-dimension nonvacuity witnesses) in standalone zero-Mathlib Lean 4.36.0 Core (102 public theorems, 0 warnings, standard axioms only). Does not formalize the Balog-Szemerédi-Gowers / Freiman-Ruzsa additive-combinatorics step producing the symmetric linear map S from a large U^3 norm, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1483
+}

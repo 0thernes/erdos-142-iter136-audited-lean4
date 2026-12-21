@@ -1,0 +1,37 @@
+{
+  "module": 106,
+  "original_filename": "M03_PythagoreanCappedReg_RelativeU3Core.lean",
+  "namespace": "Erdos142.M03PythagoreanCappedRelU3",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 32,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03PythagoreanCappedRelU3.int_cs_1d",
+    "Erdos142.M03PythagoreanCappedRelU3.int_cs_2d",
+    "Erdos142.M03PythagoreanCappedRelU3.int_cs_3d",
+    "Erdos142.M03PythagoreanCappedRelU3.pythagorean_refinement_step",
+    "Erdos142.M03PythagoreanCappedRelU3.m03_pythagorean_capped_regularity_ceiling",
+    "Erdos142.M03PythagoreanCappedRelU3.m03_pythagorean_regularity_or_120x_jump",
+    "Erdos142.M03PythagoreanCappedRelU3.nonvacuity_m03_pythagorean_capped_regularity_ceiling",
+    "Erdos142.M03PythagoreanCappedRelU3.sharpness_m03_pythagorean_halting_bound",
+    "Erdos142.M03PythagoreanCappedRelU3.nonvacuity_m03_pythagorean_regularity_or_120x_jump",
+    "Erdos142.M03PythagoreanCappedRelU3.intFinSum_f5_translate",
+    "Erdos142.M03PythagoreanCappedRelU3.intFinSum_f5_scale2",
+    "Erdos142.M03PythagoreanCappedRelU3.intFinSum_f5_scale3",
+    "Erdos142.M03PythagoreanCappedRelU3.m03_relative_u3_gvn_sharp_const1",
+    "Erdos142.M03PythagoreanCappedRelU3.m03_u2_pseudorandom_relative_u3_corollary",
+    "Erdos142.M03PythagoreanCappedRelU3.sharpness_m03_relative_u3_gvn_all_dim",
+    "Erdos142.M03PythagoreanCappedRelU3.nonvacuity_m03_u2_pseudorandom_all_dim",
+    "Erdos142.M03PythagoreanCappedRelU3.nonvacuity_m03_u2_pseudorandom_proper_f5"
+  ],
+  "honest_scope": "Unconditionally verifies all 26 original theorem statements verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 6 supplementary non-vacuity and sharpness witnesses; 32 public theorems total, 0 warnings, standard axioms only), establishing 1D/2D/3D integer Cauchy-Schwarz, the exact (q+p)/q-capped Pythagorean regularity energy ceiling and halting/atom-jump dichotomy for finite orthogonal refinements, and the sharp constant-1 relative U^3 generalized von Neumann inequality (T4_rel n A h)^8 <= 5^n * |A|^8 * U2_f5 n (indA A) * U3_f5 n h on F_5^n together with its U^2-pseudorandom corollary. Does not formalize Gowers U^3 inverse theorems, Bogolyubov-Ruzsa regularity iteration, or asymptotic density bounds for 4-AP-free subsets, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1048
+}

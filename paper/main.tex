@@ -1,0 +1,213 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage[hyphens,obeyspaces,spaces]{url}
+\def\UrlBreaks{\do\/\do-\do_\do\.}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!70!black,urlcolor=blue!60!black]{hyperref}
+
+\setlength{\emergencystretch}{3em}
+\hfuzz=0pt
+\vfuzz=0pt
+\hbadness=1000
+\vbadness=1000
+
+\newcommand{\code}[1]{{\normalfont\ttfamily\nolinkurl{#1}}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Forensic Audit and Lean 4.36.0 Suite for Erd\H{o}s \#142 (Iter.\ 1--136)]{A Forensic Audit and Zero-Mathlib Lean 4.36.0 Verified Suite for the 131-Module Erd\H{o}s Problem \#142 Research Corpus (Iterations 1--136)}
+
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, WA, USA}
+\email{0\_0@0thernes.art}
+\thanks{ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}. Repository: \url{https://github.com/0thernes/erdos-142-iter136-audited-lean4}. This is an independent, AI-assisted formal verification and forensic audit monograph and has not undergone journal peer review. \textbf{Erd\H{o}s Problem \#142 remains open worldwide.}}
+
+\date{December 21, 2026}
+
+\begin{document}
+
+\begin{abstract}
+We present a complete, line-by-line forensic audit and standalone zero-Mathlib Lean~4.36.0 formalization of the 131-module research corpus (Iterations~1--136) produced during AI-assisted exploratory work on Erd\H{o}s Problem~\#142. First, we establish the exact empirical cause of the discrepancy between prior browser-session claims (which reported 131 zero-\code{sorry} kernels) and independent compiler checks: the browser sandbox executed Python string checks (\code{assert "sorry" not in ...}) without invoking the Lean compiler, so only \textbf{3/131} raw extracts (\code{M029}, \code{M071}, \code{M126}) compiled verbatim under Lean~4.36.0, while 127 failed and 1 timed out (\code{M092}). Second, we separate blind-written Lean~4 tactic errors from genuine mathematical defects: across all 131 modules, \textbf{111} contain mathematically sound theorem statements proved verbatim without weakening, \textbf{3} contain unexpanded Python template placeholders (\code{M013}, \code{M016}, \code{M032}) now expanded and kernel-checked---including a newly verified \textbf{110-point} 5-AP-free witness in $\F_7^3$ improving upon the draft's 107-point target---\textbf{4} are conditional arithmetic vault wrappers (\code{M116}, \code{M121}, \code{M126}, \code{M131}) now paired with non-vacuity witnesses and algebraic coupling, and \textbf{13} contain genuinely false statements, invalid finite witnesses, or unsatisfiable universal density-increment premises (\code{M023}, \code{M031}, \code{M033}, \code{M044}, \code{M049}, \code{M065}, \code{M066}, \code{M067}, \code{M074}, \code{M082}, \code{M086}, \code{M087}, \code{M099}), every one of which is formally refuted inside Lean~4 and paired with an honestly repaired theorem. The resulting audited repository compiles cleanly across all \textbf{131/131} standalone zero-Mathlib modules (\textbf{123,453} lines, \textbf{4,885} public theorems, 0 warnings, 0~\code{sorry}, 0~\code{native\_decide}), audited by \code{VerifyAxioms.lean} (479 axiom-free, 2,444 strictly constructive in \code{[propext, Quot.sound]}, 1,962 using \code{Classical.choice}, 0 forbidden axioms), independent \code{leanchecker --fresh} replay, exact-integer Python oracles, and live negative tamper controls. \textbf{Erd\H{o}s Problem \#142 remains open worldwide}; nothing herein proves an asymptotic formula for $r_k(N)$ for any $k \ge 3$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and Honest Epistemic Boundaries}
+
+Erd\H{o}s Problem~\#142 asks for an asymptotic formula for $r_k(N)$, the maximum cardinality of a subset of $\{1,\dots,N\}$ containing no nontrivial $k$-term arithmetic progression ($k$-AP), for fixed $k \ge 3$ \cite{behrend1946,roth1953,gowers2001,kelleymeka2023,lengsahsahwney2024}. As of December~21, 2026, the problem remains completely open even for $k=3$, where a substantial exponent chasm persists between Behrend--Elkin lower bounds $N\exp(-c\sqrt{\log N})$ and Kelley--Meka--Bloom--Sisask--Raghavan quasipolynomial upper bounds $N\exp(-c(\log N)^{\theta_3})$.
+
+During December~19--21, 2026, an exploratory browser-based research session (Iterations~1--136) generated 131 standalone Lean~4 draft modules spanning additive combinatorics, finite-field harmonic analysis over $\Z[\zeta_5]$ and $\Z[\zeta_7]$, Gowers uniformity norms, polynomial-method cap-set bounds, Behrend--Rankin constructions, and conditional multi-round density-increment architectures. An accompanying offline dashboard (\code{v55}) advertised 131 verified zero-\code{sorry} Lean~4 Core kernels. Subsequent forensic checks revealed that only \textbf{3 of the 131} original extracts compiled verbatim under Lean~4.36.0.
+
+This monograph resolves that tension with complete transparency and machine-checked evidence:
+\begin{enumerate}
+  \item \textbf{Root-cause forensics.} Inspecting the archived session transcripts demonstrates that the browser Python sandbox never invoked a \code{lean} binary; its automated check consisted solely of Python substring assertions (\code{assert "sorry" not in ...}). Thus raw files contained uncompiled Lean~4 tactic syntax errors, and genuine mathematical errors went uncaught.
+  \item \textbf{Preservation of raw vs.\ audited status.} Original raw extracts remain untouched and are permanently recorded as \textbf{3/131} raw passes (127 failures, 1 timeout). No repaired module is retroactively counted as an unedited pass.
+  \item \textbf{Complete 131-module audited Lean~4.36.0 formalization.} Every one of the 131 modules (\code{M001}--\code{M131}) was independently audited, repaired, and formally verified in standalone zero-Mathlib Lean~4.36.0 (\code{autoImplicit = false}, zero external imports, zero \code{sorry}, zero \code{native\_decide}). Every mathematically sound original theorem was proved verbatim without weakening; every mathematically false statement, invalid witness, or vacuous/impossible premise was \emph{formally refuted inside Lean~4} and paired with a clearly labeled corrected theorem.
+\end{enumerate}
+
+\FloatBarrier
+\section{Quantitative Summary of the Forensic Audit}
+
+Table~\ref{tab:summary} reconciles the original raw browser extracts against the audited repository (\code{erdos-142-iter136-audited-lean4}, v1.0.0) under Lean~4.36.0.
+
+\begin{table}[htbp]
+\centering
+\caption{Forensic reconciliation of the 131-module Iterations~1--136 corpus under Lean~4.36.0.}
+\label{tab:summary}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}Lrr@{}}
+\toprule
+Metric & Original Raw Extracts & Audited Lean 4.36.0 Suite \\
+\midrule
+Total modules (Iterations 1--136) & 131 & 131 \\
+Clean Lean 4.36.0 compiles (\code{exit 0}) & 3 (\code{M029}, \code{M071}, \code{M126}) & 131 / 131 \\
+Compiler failures / timeouts & 127 fail, 1 timeout (\code{M092}) & 0 fail, 0 timeout, 0 warnings \\
+Lean source lines (zero Mathlib) & 56,241 (63,875 catalogued) & 123,453 \\
+Audited public theorems (\code{VerifyAxioms}) & N/A (128 failed) & 4,885 \\
+\quad Axiom-free (\code{[]}) & --- & 479 \\
+\quad Constructive (\code{[propext, Quot.sound]}) & --- & 2,444 \\
+\quad Classical (\code{Classical.choice} included) & --- & 1,962 \\
+Forbidden axioms (\code{sorryAx}, \code{ofReduceBool}, etc.) & \code{sorryAx} on failed files & 0 \\
+Independent \code{leanchecker --fresh} replay & Failed (128 files) & Pass (\code{exit 0}) \\
+Modules with documented defects / scope flags & Unreported in raw HTML & 22 (13 formally refuted) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Each module is classified by both its \emph{audit verdict} and its \emph{epistemic class} (following Playbook~v1.3 Classes~A--F):
+\begin{itemize}\raggedright
+  \item \textbf{Audit verdicts:} 111 \code{VERIFIED\_ORIGINAL\_STATEMENTS}; 13 \code{REVISED\_DEFECT\_REFUTED}; 3 \code{EXPANDED\_FROM\_GENERATOR\_AND\_VERIFIED}; and 4 \code{CONDITIONAL\_IMPLICATION\_VERIFIED}.
+  \item \textbf{Epistemic classes:} 113 \code{E\_FormalizedKnown} (zero-Mathlib formalizations of known theorems with primary literature attribution), 8 \code{F\_ConditionalOrInfrastructure}, 4 \code{C\_BoundedOrFinite}, 3 \code{D\_Refutation}, and 3 \code{B\_NewTheorem} (unrefereed finite-field/combinatorial constructions). Zero modules claim Class~A closure of Erd\H{o}s~\#142.
+\end{itemize}
+
+\FloatBarrier
+\section{Genuine Mathematical Defects Discovered and Formally Refuted}
+
+The central scientific benefit of compiling all 131 modules with Lean~4.36.0 was uncovering genuine mathematical, witness, and logical errors that escaped prose inspection. Every defect below is accompanied by an explicit machine-checked refutation theorem (\code{defect\_*\_refuted}) inside the corresponding Lean module.
+
+\subsection{Direct Algebraic, Sign, and Finite-Witness Errors (6 Modules)}
+
+\begin{enumerate}
+  \item \textbf{\code{M023} (\code{F7\_SOS\_UniversalCollapse}):} In the raw $\F_7^\infty$ 4-AP degree-4 SOS certificate at $\alpha = 3/7$, both claimed \code{B1\_0\_line = 0} equations were mathematically false: the diagonal identity evaluated to $588 = 294$ (miscounting the four 4-element shift orbits in $\F_7$ as $2x_{4a}+2x_{4b}$ instead of $4x_{4a}+0x_{4b}$) and the off-diagonal identity evaluated to $441 = 294$ (writing $+3\cdot 147$ instead of $+2\cdot 147$). Moreover, the \code{B1\_chi} positivity check asserted only hardcoded inequalities ($0<18$, $0<63$, $4\cdot 63 < 18^2$) disconnected from the matrix. We formally refuted both false equations, verified the exact $\F_7$ orbit counts directly, proved the corrected identity ($294=294$), and proved the exact $\Z[\zeta_7]$ rank-2 Schur-complement SOS factorization of $686\,B_{1,\chi}$.
+  \item \textbf{\code{M031} (\code{F5\_LinearitySymmetry\_Zeta5}):} Raw \code{f5\_corrC5\_hat} asserted $\widehat{g\circ g}(\gamma) = \hat{g}(\gamma)\overline{\hat{g}(\gamma)}$ for arbitrary $\Z[\zeta_5]$-valued $g$ and halted mid-proof at \code{sorry\_placeholder}. At $n=1$, $\gamma=1$, and $g(x)=\chi_1(x)$, the left-hand side equals $25$ whereas the right-hand side equals $0$. We formally refuted the raw statement, proved the exact negated-frequency identity $\widehat{g\circ g}(\gamma)=\hat{g}(-\gamma)\overline{\hat{g}(-\gamma)}$, and completed Part~4.
+  \item \textbf{\code{M033} (\code{F5\_Bogolyubov\_SubspaceCore}):} Raw \code{f5\_bogolyubov\_r4\_lower\_bound} omitted the hypothesis $0 \le \eta$ and halted at three \code{sorry\_fix\_eta\_sign} placeholders. The unguarded statement is false in every dimension $n \ge 0$ for every $\eta < 0$ (witnessed by $A = \F_5^n$, $x = 0$). We formally refuted it for all $n$, proved the sharp corrected bound under $0 \le \eta$, and constructed a concrete non-subspace $\F_5^2$ witness ($|A|=19$, $\eta=10$).
+  \item \textbf{\code{M044} (\code{F7\_Gowers\_U4\_ShiftCoupling}):} Raw \code{cubicChi7\_conj\_deriv2\_of\_symm} asserted a $+\chi_7$ sign on the second discrete derivative of $\overline{\zeta_7^{6T(u,u,u)}}$, which is false at $n=1$, $T\equiv 1$, $h_1=h_2=x=1$ ($\zeta_7^5 \ne 1$) because $3! = 6 \equiv -1 \pmod 7$ yields $\overline{\chi_7}$. We additionally exposed an anti-vacuity defect in Part~4: the existential formulation of \code{f7\_u4\_to\_3d\_deriv\_graph\_energy} admitted the trivial constant-zero map $\psi \equiv 0$ without invoking Fourier analysis. Both defects are formally documented/refuted and repaired via a fixed-selector lift.
+  \item \textbf{\code{M049} (\code{Z\_Ruzsa\_k5\_Obstruction\_Witness}):} While the core Ruzsa $k=5$ popular-difference counterexamples on $\Z/29\Z$ ($|A|=15$) and $\Z/23\Z$ ($|A|=12$) are mathematically true \cite{bhk2005}, three raw proof terms hardcoded $d=1$ as the popular 3-AP/4-AP step, which is false ($3\cdot 29^2 = 2523 < 15^3$, $2\cdot 29^3 = 48778 < 15^4$, $1\cdot 23^3 = 12167 < 12^4$). We formally refuted all three $d=1$ claims and proved the valid witnesses $d=3$ on $\Z/29\Z$ and $d=2$ on $\Z/23\Z$.
+  \item \textbf{\code{M082} (\code{M29\_Erdos160\_CyclicWindow\_Sharp}):} Raw \code{erdos160Col9} ($[0,0,1,1,2,0,2,1,2]$ on $\{0,\dots,8\}$) is invalid: it contains three bichromatic 4-APs, including $\{1,3,5,7\}$ with colors $(0,1,0,1)$. Moreover, raw commentary claimed $2\cdot 9 = 3\,r_4(9) = 18$ (implying $r_4(9)=6$), whereas $r_4(9) = 7$ (witnessed by $\{0,1,2,4,5,7,8\}$). Both defects are formally refuted and paired with a verified valid 3-coloring on $\{0,\dots,8\}$.
+\end{enumerate}
+
+\subsection{Impossible Universal Density-Increment Premises (7 Modules)}
+
+In seven multi-round recursion drafts (\code{M065}, \code{M066}, \code{M067}, \code{M074}, \code{M086}, \code{M087}, \code{M099}), the universal \code{stepOracle} quantified over \emph{all} valid states above a minimum volume threshold---including full-density states with $\alpha = 1$---while demanding a strict positive density increase ($p > 0$). Because density cannot exceed $1$, every such universal oracle is logically equivalent to $p = 0$ and is unsatisfiable for every $p > 0$ (consistent with the independent finding in \code{lab/finite\_transfer/DensitySteps.lean}). In all seven modules, we proved formal impossibility theorems (\code{defect\_*\_iff\_p\_eq\_zero}, \code{defect\_*\_refuted}) and supplied three non-vacuous replacements: explicit finite-path halting theorems, bounded-density ceiling-hit dichotomies, and invariant-guarded recurrences, each backed by concrete $p > 0$ non-vacuity witnesses. In \code{M099}, we further exposed that the raw \code{err} field advertised as ``Killer~C'' was completely unused in the raw oracle and proved a genuinely error-coupled corrected finite-path theorem.
+
+\subsection{Template Expansions, Unfinished Placeholders, and Scope Clarifications (9 Modules)}
+
+\begin{itemize}
+  \item \textbf{Unexpanded generator templates (\code{M013}, \code{M016}, \code{M032}):} Expanded using independently verified exact mathematical data: the 22-element $(22,4)$-arc in $\F_7^2$ (\code{M013}), a newly constructed \textbf{110-point} 5-AP-free set in $\F_7^3$ where all 2,793 affine lines meet the set in at most 4 points (\code{M016}, strictly surpassing the draft's 107-point target while also verifying a 107-point subset), and the exact 29-term expansion of $1-(u+5v+w)^6 \pmod 7$ (\code{M032}).
+  \item \textbf{Unfinished \code{sorry\_*} identifiers (\code{M037}):} All 39 original statements in the $\F_7^n$ 5-AP $U^4$ Generalized von Neumann bridge proved mathematically true verbatim; the three unfinished draft placeholders (\code{sorry\_not\_needed}, \code{sorry\_combine}) were fully discharged.
+  \item \textbf{Scope and tautology flags (\code{M075}, \code{M076}, \code{M077}, \code{M097}, \code{M126}):} Closed the missing upper bound $r_4^{\mathrm{proper}}((\Z/4\Z)^2) \le 10$ in \code{M075}; documented lower-bound-only scope for odd-cycle strong products in \code{M076}; documented real-axis vs.\ complex-disk scope in \code{M077}; closed unused codimension hypotheses in \code{M097}; and exposed the propositional pass-through and closed arithmetic seal ($121+5=126$) in \code{M126} while adding genuine cross-stage algebraic coupling.
+  \item \textbf{Universal blind-tactic bugs across 75+ files:} Identified two systemic Lean~4.36.0 draft patterns: one-line \code{have ... := by simp [...]; omega} chaining (parsed inside \code{by simp}) and \code{Int.le\_total 1 S} inside integer Cauchy--Schwarz (unsound at $S=1$, replaced by \code{Int.le\_total 0 S}).
+\end{itemize}
+
+\FloatBarrier
+\section{Architecture of the Verified 131-Module Lean 4.36.0 Corpus}
+
+Every module \code{Iter136Audited/M001.lean} through \code{M131.lean} is self-contained (zero \code{import} statements, zero Mathlib) and compiles both standalone and inside the unified \code{lake} library \code{Iter136Audited}. Table~\ref{tab:clusters} gives a strict disjoint partition of all 131 modules by mathematical family, and Table~\ref{tab:flagged} summarizes all 22 modules with documented defects, template expansions, or scope flags.
+
+\begin{table}[!htbp]
+\centering
+\caption{Strict disjoint 6-cluster partition of the 131 audited zero-Mathlib Lean~4.36.0 modules.}
+\label{tab:clusters}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}lrrrL@{}}
+\toprule
+Cluster & Mods & Thms & Lines & Core Verified Content (Primary Literature Attribution) \\
+\midrule
+Finite-Field 3-AP \& Poly.\ Method & 5 & 224 & 8,014 & Meshulam--Roth on $\F_3^n$ \cite{meshulam1995}; Ellenberg--Gijswijt \cite{eg2017} on $\F_3^n, \F_5^n, \F_7^n$ and universal odd-prime theorem $\forall p\ge 3$ (\code{M019}, \code{M021}, \code{M028}, \code{M032}, \code{M034}). \\
+$\Z[\zeta_5]$ \& M03 4-AP Engine & 36 & 1,632 & 38,221 & Exact $\Z[\zeta_5]$ harmonic analysis, Galois norm SOS, sharp $U^3$ GvN, shift coupling, Bogolyubov, flat-dual disproof, 2D symplectic self-duality, skew-symmetry annihilation, 2D Croot--Sisask, Chang, Sanders, coset mass transfer \cite{gt2009,gt2017}. \\
+$\Z[\zeta_7]$ \& M04 5-AP Engine & 18 & 992 & 22,807 & Exact $\Z[\zeta_7]$ 21/15-square SOS, sharp $U^4$ 5-AP GvN, symmetric 3-tensor analytic-vs-partition rank, quadratic-variety Killer-C counting, all-$q$ Khintchine/Chang, $\Z[\zeta_7]$ skew-symmetry annihilation. \\
+Additive Core, Bohr \& Gowers & 39 & 1,287 & 32,502 & Bourgain regular Bohr sets \cite{bourgain1999}, BSG, Pl\"unnecke--Ruzsa, Kelley--Meka physical-space sifting \cite{kelleymeka2023}, Gowers $U^k$ inductive GvN \cite{gowers2001}, Ruzsa $k=5$ obstruction \cite{bhk2005}, 3D-corner $\square^3$ \& NOF reduction, Host--Kra $Z_2$, PFR, Roth/Varnavides loops. \\
+Behrend, Cap Sets, SOS \& Extremal & 27 & 665 & 18,593 & Universal prime-$p$ SOS4, Alon--Warning barriers, Pellegrino 20-cap \& Edel 960,000-cap in $\F_3^{24}$, 110-point $\F_7^3$ witness, $(\Z/4\Z)^n$ coset collapse, centered-parabola Behrend/Rankin all-$k$ \cite{behrend1946,rankin1961}, optimal triangular Behrend no-go, Erd\H{o}s~\#160 $\Z/27\Z$ coloring, dyadic $\#142\Rightarrow\#3$ bridge. \\
+Master Vaults \& Crown Wrappers & 6 & 85 & 3,316 & Explicit-hypothesis arithmetic/rank halting implications with non-vacuity witnesses and strict epistemic disclaimers (\code{M094}, \code{M100}, \code{M116}, \code{M121}, \code{M126}, \code{M131}). \\
+\midrule
+\textbf{Total (exact partition)} & \textbf{131} & \textbf{4,885} & \textbf{123,453} & \textbf{100\% standalone zero-Mathlib Lean 4.36.0 (\code{0 sorry}, \code{0 warnings}).} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary ledger of all 22 modules with documented defects, template expansions, or scope flags.}
+\label{tab:flagged}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabularx}{\textwidth}{@{}llL@{}}
+\toprule
+Module & Audit Category & Defect / Scope Finding and Machine-Checked Resolution \\
+\midrule
+\code{M013} & Template Expanded & Unexpanded \texttt{\{wit\_ids\}} expanded with verified 22-element $(22,4)$-arc in $\F_7^2$; optimality docstring corrected to lower bound + inclusion-maximality. \\
+\code{M016} & Template Expanded & Unexpanded \texttt{\{best\_ids\_F73\}} expanded with newly verified \textbf{110-point} 5-AP-free set in $\F_7^3$ (plus 107-point prefix) across all 2,793 lines. \\
+\code{M023} & Defect Refuted & False \code{B1\_0\_line} equations ($588=294$, $441=294$) \& disconnected \code{B1\_chi} check formally refuted; exact $\F_7$ orbits \& $\Z[\zeta_7]$ rank-2 SOS proved. \\
+\code{M031} & Defect Refuted & False \code{f5\_corrC5\_hat} ($25 \ne 0$) \& \code{sorry\_placeholder} refuted; negated-frequency identity proved and Part~4 completed. \\
+\code{M032} & Template Expanded & Unexpanded \texttt{\{poly\_terms\}} expanded with verified 29-term identity for $1-(u+5v+w)^6 \pmod 7$ over all 343 triples. \\
+\code{M033} & Defect Refuted & Missing $0 \le \eta$ in \code{f5\_bogolyubov\_r4\_lower\_bound} (false $\forall n, \eta<0$) \& 3 \code{sorry\_*} refuted and repaired under $0\le\eta$. \\
+\code{M037} & Placeholder Closed & Three unfinished \code{sorry\_*} identifiers discharged; all 39 original $\F_7^n$ $U^4$ GvN statements proved verbatim. \\
+\code{M044} & Defect Refuted & False $+\chi_7$ sign ($\zeta_7^5 \ne 1$) \& trivial $\psi\equiv 0$ Part~4 existential refuted/exposed and repaired via fixed-selector lift. \\
+\code{M049} & Defect Refuted & Three false hardcoded $d=1$ witnesses on $\Z/29\Z, \Z/23\Z$ refuted and repaired with valid steps $d=3$ and $d=2$. \\
+\code{M065}--\code{M067} & Defect Refuted (3) & Universal density-increment \code{stepOracle} impossible for $p>0$ ($\iff p=0$); refuted and replaced by finite-path/ceiling/invariant theorems. \\
+\code{M074} & Defect Refuted & Same universal \code{stepOracle} impossibility ($\iff p=0$) in Kelley--Meka recursion; formally refuted and repaired with $p>0$ witnesses. \\
+\code{M075}--\code{M077} & Scope / Upper Bound (3) & Closed missing $r_4^{\mathrm{proper}}((\Z/4\Z)^2)\le 10$ (\code{M075}); clarified lower-bound-only (\code{M076}) and real-axis-only (\code{M077}) scopes. \\
+\code{M082} & Defect Refuted & Invalid 9-coloring (contains bichromatic 4-AP $\{1,3,5,7\}$) \& false $r_4(9)=6$ claim ($r_4(9)=7$) both refuted and repaired. \\
+\code{M086}--\code{M087} & Defect Refuted (2) & Same universal \code{stepOracle} impossibility ($\iff p=0$) in Roth--Bohr \& Varnavides loops; refuted and repaired. \\
+\code{M097} & Scope Clarified & Unused codimension hypotheses in R\'enyi--KL compression documented and coupled to explicit finite-subspace bounds. \\
+\code{M099} & Defect Refuted & Universal \code{stepOracle} impossibility ($\iff p=0$) plus unused ``Killer~C'' \code{err} field refuted and replaced with error-coupled halting. \\
+\code{M126} & Tautology Flagged & Exposed propositional pass-through $P\to Q\to R\to P\land Q\land R$ and closed arithmetic seal ($121+5=126$); added cross-stage algebraic coupling. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Verification Stack, Companion M03 Draft, and Reproducibility}
+
+Every artifact in this repository clears a six-layer verification bar via a single reproducible entry point (\code{python3 -I -B scripts/verify\_all.py}):
+\begin{enumerate}
+  \item \textbf{Static forbidden-token audit:} Verifies zero \code{sorry}, \code{admit}, \code{native\_decide}, custom \code{axiom}, \code{unsafe}, \code{partial}, \code{opaque}, \code{@[extern]}, \code{@[implemented\_by]}, external \code{import} statements, and mandatory \code{autoImplicit = false} across all 131 modules.
+  \item \textbf{Privacy and legal-hygiene firewall:} Verifies zero local drive paths, private document identifiers, or unformed entity attributions.
+  \item \textbf{Full \code{lake build} and \code{VerifyAxioms.lean} replay:} Compiles all 266 Lake jobs under \code{leanprover/lean4:v4.36.0} with 0 warnings and parses every single one of the \textbf{4,885} \code{\#print axioms} declarations (confirming 479 axiom-free, 2,444 strictly in \code{[propext, Quot.sound]}, 1,962 using \code{Classical.choice}, and 0 forbidden axioms).
+  \item \textbf{Independent \code{leanchecker} replay:} Re-checks the compiled \code{Iter136Audited} environment from scratch via \code{lake env leanchecker --fresh Iter136Audited} (\code{exit 0}).
+  \item \textbf{Independent exact-integer Python oracles:} Cross-checks key finite witnesses and refuted defects directly in Python (\code{M013} 22-set, \code{M016} 110-set across all 2,793 lines, \code{M023} $\F_7$ orbit equations, \code{M032} 29-term polynomial identity across all 343 triples, \code{M049} $\Z/29\Z$ step counts, \code{M082} 4-AP refutation, and \code{M096} $\{0,1,3,4\}^3$).
+  \item \textbf{Live negative tamper controls:} Confirms Lean~4.36.0 rejects a planted false theorem ($2+2=5$) with non-zero exit code and flags an injected \code{sorry} via \code{sorryAx}.
+\end{enumerate}
+
+\begin{remark}[Companion M03 v6 Finite-Field Manuscript]
+An independent companion research draft (\code{M03\_Collective\_20261220\_v6}, 24 pages, fixed prime fields $p \ge 5$) was also audited during this verification pass. Its Tectonic build contains zero overfull hboxes or undefined references, and all six accompanying Lean and Python checks (\code{Merge.lean}, \code{Tags.lean}, \code{bridge\_checks.py}, \code{general\_tags.py}, \code{selector\_checks.py}, \code{cube\_checks.py}) replayed cleanly with exit~0 and standard axioms only. As stated in its own verification boundary, those finite checks do not formalize the full analytic comparison theorems or resolve Erd\H{o}s~\#142.
+\end{remark}
+
+\section{Authorship, AI-Assistance Disclosure, and Limitations}
+
+\textbf{Author:} Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}). \textbf{AI Disclosure:} The original 131 exploratory draft extracts (Iterations~1--136) were generated with AI assistance (Google Gemini); forensic compilation, mathematical defect discovery, Lean~4.36.0 proof reconstruction, refutation proofs, and Python oracle cross-checks were conducted with AI assistance under author direction and mechanically verified by the Lean~4.36.0 kernel and \code{leanchecker}. \textbf{Limitations:} This monograph is not peer reviewed; formalizations of known theorems establish machine-checked verification rather than mathematical priority; conditional implications do not discharge their external hypotheses; and Erd\H{o}s Problem~\#142 remains open worldwide.
+
+\FloatBarrier
+\begingroup
+\raggedright
+\bibliographystyle{amsplain}
+\bibliography{references}
+\endgroup
+
+\end{document}

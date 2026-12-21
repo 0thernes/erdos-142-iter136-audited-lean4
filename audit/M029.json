@@ -1,0 +1,36 @@
+{
+  "module": 29,
+  "original_filename": "F3_4_Pellegrino20_Witness.lean",
+  "namespace": "Erdos142.F3FourCap20",
+  "original_raw_compile": "PASS",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "C_BoundedOrFinite",
+  "public_theorems": 31,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F3FourCap20.cap20_card",
+    "Erdos142.F3FourCap20.cap20_is_capset",
+    "Erdos142.F3FourCap20.f3Add4_sum_zero_iff_third",
+    "Erdos142.F3FourCap20.f34_3ap_free_iff_no_collinear",
+    "Erdos142.F3FourCap20.f34_3ap_free_iff_all_lines_le_2",
+    "Erdos142.F3FourCap20.cap20_no_collinear_triple",
+    "Erdos142.F3FourCap20.cap20_no_nontrivial_3ap",
+    "Erdos142.F3FourCap20.cap20_all_lines_le_2",
+    "Erdos142.F3FourCap20.exists_f34_cap_size_20",
+    "Erdos142.F3FourCap20.cap20_is_complete_cap",
+    "Erdos142.F3FourCap20.cap20_inclusion_maximal",
+    "Erdos142.F3FourCap20.cap20_not_extendable",
+    "Erdos142.F3FourCap20.cap20_center_31_involution",
+    "Erdos142.F3FourCap20.cap20_secant_spectrum",
+    "Erdos142.F3FourCap20.cap20_hyperplane_le_9",
+    "Erdos142.F3FourCap20.cap20_hyperplane_attains_9"
+  ],
+  "honest_scope": "Unconditionally verifies both original raw-passing theorems verbatim with zero axioms (cap20_card: setCard81 inCap20 = 20 and cap20_is_capset: noCollinearTriple81 = true) and adds 29 strengthening theorems in standalone zero-Mathlib Lean 4.36.0 Core (31 public theorems total, 0 warnings, standard axioms only), establishing the exact F_3^4 exponent-3 group laws, universal equivalence between 3-AP-freeness, no-collinear-triple, and <= 2-points-per-line conditions, Prop-level reflections, completeness / inclusion-maximality (no strict superset in F_3^4 is 3-AP-free), the unique symmetry center 31 with exact (10, 3^60) outside 2-secant spectrum, and the sharp <= 9 hyperplane-section bound. Does not formally prove Pellegrino's global upper bound |A| <= 20 over all cap sets in F_3^4, does not treat F_3^n for n >= 5, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 583
+}

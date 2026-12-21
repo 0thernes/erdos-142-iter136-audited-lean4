@@ -1,0 +1,33 @@
+{
+  "module": 10,
+  "original_filename": "Gowers5AP_U4_VonNeumann.lean",
+  "namespace": "Erdos142.Gowers5AP",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 24,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.Gowers5AP.intFinSum_bijection_eq",
+    "Erdos142.Gowers5AP.intFinSum_mod_shift_eq",
+    "Erdos142.Gowers5AP.intFinSum_mul_mod_eq",
+    "Erdos142.Gowers5AP.inv4_of_inv2",
+    "Erdos142.Gowers5AP.intFinSum_cauchy_schwarz",
+    "Erdos142.Gowers5AP.intFinSum2_cauchy_schwarz",
+    "Erdos142.Gowers5AP.intFinSum3_cauchy_schwarz",
+    "Erdos142.Gowers5AP.expand_pair_3ap_sq",
+    "Erdos142.Gowers5AP.expand_triple_4ap_sq",
+    "Erdos142.Gowers5AP.expand_quad_5ap_sq",
+    "Erdos142.Gowers5AP.sum_deriv_sq_eq_L2sq_sq",
+    "Erdos142.Gowers5AP.sum_deriv2_sq_eq_U2_sq",
+    "Erdos142.Gowers5AP.gen_von_neumann_5ap"
+  ],
+  "honest_scope": "Unconditionally proves all 24 original theorems verbatim in standalone zero-Mathlib Lean 4.36.0 Core, including finite bijection and modular shift/dilation invariance, exact 1D/2D/3D integer Cauchy-Schwarz, 3-AP/4-AP/5-AP squared derivative expansions, the second-order derivative U^2 square-sum identity, and the sharp 5-AP Generalized von Neumann inequality T5^16 <= (L2sq f0)^8 * (L2sq f1)^8 * (U2_int (f2^2))^2 * U4_int f3 * U4_int f4 over Z/NZ for all N > 0 coprime to 6. This is an exact integer formalization of the known Gowers U^4 control inequality for 5-term arithmetic progressions and does not establish any new asymptotic bound on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 862
+}

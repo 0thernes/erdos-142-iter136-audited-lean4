@@ -1,0 +1,40 @@
+{
+  "module": 37,
+  "original_filename": "F7_Gowers_U4_5AP_Bridge.lean",
+  "namespace": "Erdos142.F7GowersU4",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 42,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Unfinished proof in the raw draft: `f7_5ap_gvn_u4_exact` aborted at the final combination step (lines 665-668) with three unresolved placeholder identifiers (`sorry_not_needed` twice and `sorry_combine` once). Zero mathematical statement defects were found; all 39 original theorem statements are mathematically true and proved verbatim without weakening, with the final 4-step combination completed via repeated squaring of nonnegative terms."
+  ],
+  "headline_theorems": [
+    "Erdos142.F7GowersU4.int_cauchy_schwarz",
+    "Erdos142.F7GowersU4.int_cauchy_schwarz_2d",
+    "Erdos142.F7GowersU4.f7Add_assoc",
+    "Erdos142.F7GowersU4.f7Scale_add",
+    "Erdos142.F7GowersU4.f7Scale_add_coeff",
+    "Erdos142.F7GowersU4.intFinSum_f7Add_eq",
+    "Erdos142.F7GowersU4.intFinSum_f7Scale_eq",
+    "Erdos142.F7GowersU4.U1_f7_eq_double_sum",
+    "Erdos142.F7GowersU4.U2_f7_eq_triple_sum",
+    "Erdos142.F7GowersU4.U3_f7_eq_quad_sum",
+    "Erdos142.F7GowersU4.U4_f7_eq_quint_sum",
+    "Erdos142.F7GowersU4.L2_f7_le_of_abs_le_one",
+    "Erdos142.F7GowersU4.U2_f7_sq_le_of_abs_le_one",
+    "Erdos142.F7GowersU4.U3_f7_sq_le_of_abs_le_one",
+    "Erdos142.F7GowersU4.f7_5ap_gvn_u4_exact",
+    "Erdos142.F7GowersU4.f7_5ap_gvn_u4_bounded",
+    "Erdos142.F7GowersU4.f7_5ap_gvn_u4_exact_attained",
+    "Erdos142.F7GowersU4.nonvacuity_f7_5ap_gvn_u4_bounded"
+  ],
+  "honest_scope": "Unconditionally proves all 39 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (completing the unfinished final combination block of f7_5ap_gvn_u4_exact and adding 3 supplementary theorems: the 1-bounded corollary f7_5ap_gvn_u4_bounded, exact equality attainment f7_5ap_gvn_u4_exact_attained, and bounded nonvacuity/sharpness nonvacuity_f7_5ap_gvn_u4_bounded), establishing F_7^n vector-space arithmetic with bijective translation/dilation invariance, 1D-4D integer Cauchy-Schwarz, exact multi-sum Gowers U^1-U^4 identities, the bound-free 5-AP U^4 Generalized von Neumann inequality (T5_f7)^16 <= 7^n * (L2 f0)^8 * (L2 f1)^8 * (U2 f2^2)^2 * U3 f3^2 * U4 f4, and the sharp constant-1 bounded corollary (T5_f7)^16 <= (7^n)^27 * U4 f4 for all n : Nat. This formalizes a known finite-field Gowers-norm control inequality (Gowers 2001) on F_7^n without proving the U^4 inverse theorem, cubic phase extraction, 5-AP density-increment bounds, or integer r_5(N) bounds, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1224
+}

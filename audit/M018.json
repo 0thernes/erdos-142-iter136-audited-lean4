@@ -1,0 +1,33 @@
+{
+  "module": 18,
+  "original_filename": "Gowers_U3_ShiftCouplingCore.lean",
+  "namespace": "Erdos142.GowersU3Coupling",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 41,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.GowersU3Coupling.walsh_orthogonality",
+    "Erdos142.GowersU3Coupling.walsh_inversion",
+    "Erdos142.GowersU3Coupling.walsh_parseval",
+    "Erdos142.GowersU3Coupling.f2_autocorr_fourier",
+    "Erdos142.GowersU3Coupling.walsh_u2_eq_l4",
+    "Erdos142.GowersU3Coupling.gowers_u3_spectrum_expansion",
+    "Erdos142.GowersU3Coupling.psi_l4_eq_graphEnergy2D",
+    "Erdos142.GowersU3Coupling.sum_deriv_hat_sq_eq",
+    "Erdos142.GowersU3Coupling.sum_deriv_hat_pow4_eq",
+    "Erdos142.GowersU3Coupling.gowers_u3_shift_coupling_energy",
+    "Erdos142.GowersU3Coupling.bestFreqBelow_spec",
+    "Erdos142.GowersU3Coupling.gowers_u3_implies_large_graph_energy",
+    "Erdos142.GowersU3Coupling.gowers_u3_coupling_sharp_const_one"
+  ],
+  "honest_scope": "Unconditionally proves all 40 original theorems verbatim (plus the constant-1 sharpness and non-vacuity check gowers_u3_coupling_sharp_const_one) for all n : Nat and arbitrary signed functions f : Nat -> Int on F_2^n in standalone zero-Mathlib Lean 4.36.0, establishing Walsh-Hadamard orthogonality/Parseval/inversion, the U^2 = L^4 identity, the 4-corner Gowers spectrum expansion, the 4th-moment 2D derivative-graph additive energy identity, and the cleared-denominator U^3 shift-coupling energy bounds (shiftSpecSum)^4 <= 2^n * L2^4 * U3 * E2 and U3^3 <= (2^n)^5 * B^8 * L2^4 * E2(phiStar). These formalize a classical step of the Gowers U^3(F_2^n) inverse pipeline; subsequent Balog-Szemerédi-Gowers, Freiman/Bogolyubov, symmetry, and quadratic-phase steps are external to this module, and nothing here resolves Erdős Problem #142, which remains open.",
+  "lines": 1342
+}

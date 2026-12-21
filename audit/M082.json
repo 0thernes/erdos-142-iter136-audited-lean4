@@ -1,0 +1,46 @@
+{
+  "module": 82,
+  "original_filename": "M29_Erdos160_CyclicWindow_Sharp.lean",
+  "namespace": "Erdos142.M29Erdos160CyclicWindow",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 30,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Mathematically FALSE witness and theorem in original Part 3 (`erdos160_tight_N9_C3_witness`): raw Lean 4.36.0 `decide` proved the finite 3-color-per-4-AP check false for `erdos160Col9` (`[0, 0, 1, 1, 2, 0, 2, 1, 2]` on `{0..8}`). Specifically, `erdos160Col9` contains three distinct bichromatic (`<= 2`-color) 4-APs in `{0..8}`: `{0, 1, 2, 3}` (`x = 0, d = 1`, colors `(0, 0, 1, 1) <= {0, 1}`), `{1, 3, 5, 7}` (`x = 1, d = 2`, colors `(0, 1, 0, 1) <= {0, 1}`), and `{2, 4, 6, 8}` (`x = 2, d = 2`, colors `(1, 2, 2, 2) <= {1, 2}`). Formally refuted in `defect_erdos160Col9_2color_4ap_0_1`, `defect_erdos160Col9_2color_4ap_1_2`, `defect_erdos160Col9_2color_4ap_2_2`, and `defect_erdos160_tight_N9_C3_witness_original_refuted`, and repaired on `N = 9` via `erdos160Col9Corrected` (`x |-> x % 3`) in `erdos160_N9_C3_witness_corrected`.",
+    "Mathematically FALSE tightness claim (`2 * 9 = 3 * r_4(9) = 18`, implicitly asserting `r_4(9) = 6`) in raw Part 3 commentary: `{0, 1, 2, 4, 5, 7, 8}` is a 7-element 4-AP-free subset of `{0..8}` and two disjoint 4-APs `{0..3}, {4..7}` bound every 4-AP-free subset by 7, so `r_4(9) = 7` and `2 * 9 = 18 < 21 = 3 * r_4(9)` is strictly non-tight. Formally refuted in `defect_r4_9_eq_6_refuted` (`witness4APFree9_valid`, `r4_9_le_7`), and replaced by the genuinely tight `N = 12, C = 3` instance (`erdos160_tight_N12_C3_witness`, `witness4APFree12_valid`, `r4_12_le_8`, `erdos160_N12_C3_exact_tightness`) attaining `2 * 12 = 24 = 3 * 8 = 3 * r_4(12)`, plus the direct packing lower bound `h(14) = 4` from `r_4(14) = 9` (`erdos160_N14_no_3coloring`, `erdos160_N14_C4_witness`).",
+    "Raw Lean 4.36.0 compilation failures in Parts 1 and 3: `natFinSum_swap` base case unfolded inner `natFinSum ... 0` before `rw [ihr]`; `natFinSum_indicator` and raw `erdos160_tight_N9_C3_witness` used single-line `have ... := by omega; simp ...` chaining that parsed `; simp` inside `by omega`; `cyclicWindow_hit_count` had a `Nat.add_mod` rewrite mismatch (`c` vs `c % C`), single-line `cases` bullet syntax, and an unused `ite_false` simp warning. All 12 mathematically true original theorems in Parts 1-2 are repaired and verified verbatim with zero warnings."
+  ],
+  "headline_theorems": [
+    "Erdos142.M29Erdos160CyclicWindow.cyclicWindow_hit_count",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_pair_union_4ap_free_of_3color",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_generalized_cyclic_window_lb",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_3color_4ap_sharp_factor2_lb",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_3color_impossible_le2",
+    "Erdos142.M29Erdos160CyclicWindow.defect_erdos160Col9_2color_4ap_0_1",
+    "Erdos142.M29Erdos160CyclicWindow.defect_erdos160Col9_2color_4ap_1_2",
+    "Erdos142.M29Erdos160CyclicWindow.defect_erdos160Col9_2color_4ap_2_2",
+    "Erdos142.M29Erdos160CyclicWindow.defect_erdos160_tight_N9_C3_witness_original_refuted",
+    "Erdos142.M29Erdos160CyclicWindow.witness4APFree9_valid",
+    "Erdos142.M29Erdos160CyclicWindow.defect_r4_9_eq_6_refuted",
+    "Erdos142.M29Erdos160CyclicWindow.r4_9_le_7",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_N9_C3_witness_corrected",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_tight_N12_C3_witness",
+    "Erdos142.M29Erdos160CyclicWindow.witness4APFree12_valid",
+    "Erdos142.M29Erdos160CyclicWindow.r4_12_le_8",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_N12_C3_exact_tightness",
+    "Erdos142.M29Erdos160CyclicWindow.nonvacuity_erdos160_cyclic_window_and_factor2_lb",
+    "Erdos142.M29Erdos160CyclicWindow.witness4APFree14_valid",
+    "Erdos142.M29Erdos160CyclicWindow.r4_14_le_9",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_N14_no_3coloring",
+    "Erdos142.M29Erdos160CyclicWindow.erdos160_N14_C4_witness"
+  ],
+  "honest_scope": "Verifies verbatim all 12 mathematically true theorems of Parts 1-2 (exact cyclic-window double counting, the bichromatic pair-union characterization of Erdős #160, the generalized `(r - 1) * N <= C * R_k` and sharp factor-2 `2 * N <= C * R_4` packing lower bounds), formally refutes BOTH the false `erdos160Col9` witness (`{0,1,2,3}`, `{1,3,5,7}`, `{2,4,6,8}`) and the false `r_4(9) = 6` tightness claim (`r_4(9) = 7`), and machine-checks the corrected `N = 9` witness (`h(9) = 3`), the genuinely tight `N = 12` instance (`r_4(12) = 8`, `h(12) = 3`, `2 * 12 = 3 * 8`) with explicit non-vacuity of the main bounds, and the direct packing consequence `h(14) = 4` (`r_4(14) = 9`) in standalone zero-Mathlib Lean 4.36.0 Core (30 public theorems, 0 warnings, standard axioms only). Does not prove any asymptotic bound on `r_k(N)` or `h(N)` and does not resolve Erdős Problem #142 or Erdős Problem #160, both of which remain open.",
+  "lines": 888
+}

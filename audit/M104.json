@@ -1,0 +1,35 @@
+{
+  "module": 104,
+  "original_filename": "M03_EvenK_AntisymPositivity_MixedFactorCore.lean",
+  "namespace": "Erdos142.M03EvenKAntisymPositivity",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 28,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03EvenKAntisymPositivity.nat_consec_sq_bound",
+    "Erdos142.M03EvenKAntisymPositivity.nat_rounding_excess_cs",
+    "Erdos142.M03EvenKAntisymPositivity.nat_rounding_excess_cs_sharp",
+    "Erdos142.M03EvenKAntisymPositivity.mirroredPairCount_eq_bucket_sq_sum",
+    "Erdos142.M03EvenKAntisymPositivity.bucketCount_sum_eq_halfCard",
+    "Erdos142.M03EvenKAntisymPositivity.universal_even_k_antisym_energy_positivity",
+    "Erdos142.M03EvenKAntisymPositivity.k4AltCount_eq_mirrored",
+    "Erdos142.M03EvenKAntisymPositivity.m03_k4_pure_quadratic_factor_strict_positivity",
+    "Erdos142.M03EvenKAntisymPositivity.m03_mixed_factor_deficiency_forces_linear_coupling",
+    "Erdos142.M03EvenKAntisymPositivity.mixedK4AltCount_const_fiber",
+    "Erdos142.M03EvenKAntisymPositivity.m03_mixed_const_fiber_lower_bound",
+    "Erdos142.M03EvenKAntisymPositivity.nonvacuity_m03_k4_pure_quadratic_factor",
+    "Erdos142.M03EvenKAntisymPositivity.k5_alt_binom_mod5_iff",
+    "Erdos142.M03EvenKAntisymPositivity.odd_k_deficiency_exact_counts_z5",
+    "Erdos142.M03EvenKAntisymPositivity.odd_k_deficiency_contrast_z5"
+  ],
+  "honest_scope": "Unconditionally verifies all 18 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 10 supplementary sharpness, index-splitting, constant-fiber mixed-model bridge, prime non-vacuity, mod-5 binomial equivalence, and exact-count theorems; 28 public theorems total, 0 warnings, axioms strictly within [Classical.choice, Quot.sound, propext]), establishing the sharp integer rounding-excess Cauchy-Schwarz bound, mirrored-congruence energy positivity, strict positivity |S|^4 < p * k4AltCount p S for proper nonempty S subset Z/pZ at prime p, constant-fiber mixed-factor non-deficiency over H x Z/MZ, and concrete odd-k (k = 3, 5) deficiency witnesses on Z/5Z. Does not formalize Gowers-Wolf equidistribution of high-rank polynomial factors over F_p^n, higher-order Fourier analysis, or density bounds for 4-AP-free subsets, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 611
+}

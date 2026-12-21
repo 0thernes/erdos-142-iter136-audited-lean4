@@ -1,0 +1,28 @@
+{
+  "module": 48,
+  "original_filename": "Box3_Corners_VarnavidesCore.lean",
+  "namespace": "Erdos142.Box3CornersVarnavides",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 28,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.Box3CornersVarnavides.int_cs_lift",
+    "Erdos142.Box3CornersVarnavides.intFinSum_mod_add_eq",
+    "Erdos142.Box3CornersVarnavides.T_corner3_eq_hyperplane",
+    "Erdos142.Box3CornersVarnavides.corner3_gvn_box3",
+    "Erdos142.Box3CornersVarnavides.corner3_gvn_box3_sharp",
+    "Erdos142.Box3CornersVarnavides.varnavides_interval_surplus",
+    "Erdos142.Box3CornersVarnavides.varnavides_supersaturation_prime",
+    "Erdos142.Box3CornersVarnavides.nonvacuity_varnavides_supersaturation_prime"
+  ],
+  "honest_scope": "Proves all 25 original theorem statements verbatim in standalone zero-Mathlib Lean 4.36.0 (plus intFinSum_indicator, constant-1 sharpness witness corner3_gvn_box3_sharp, and concrete nonvacuity/tightness witness nonvacuity_varnavides_supersaturation_prime at p = 5, k = 3, L = 3, r = 2), establishing the sharp 3D-corner degree-3 Gowers box norm Generalized von Neumann inequality T_corner3^8 <= M^26 * box3(f0) on (Z/MZ)^3 and quantitative Varnavides supersaturation (p - 1) * (L * |A| - r * p) <= C_AP(k, L) * orderedKAPCountZ(p, k, A) on Z/pZ. Does not prove any new upper bound on r_k(N) or box-norm inverse theorem, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 1224
+}

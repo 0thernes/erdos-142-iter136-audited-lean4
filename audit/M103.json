@@ -1,0 +1,37 @@
+{
+  "module": 103,
+  "original_filename": "M04_GoogleAudit_AnisotropicRuzsa_ConvexCeiling.lean",
+  "namespace": "Erdos142.M04GoogleAuditAnisotropicConvex",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "D_Refutation",
+  "public_theorems": 33,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M04GoogleAuditAnisotropicConvex.quadForm_second_diff_exact",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.quad_three_hits_forces_zero",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.anisotropic_fiveAP_annihilation_all_primes",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.nonvacuity_anisotropic_step",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.anisotropic_fiveAP_annihilation_Fp",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.weighted_anisotropic_fiveAP_annihilation_all_primes",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.isotropic_orthogonal_line_constant",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.google_search_isotropic_popular_diff_refutation",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.f5_3_step11_is_nonzero_isotropic",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.fixed_anisotropic_f5_2_zero_5ap",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.fixed_anisotropic_f5_2_popular_diff_refutation",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.strictly_convex_level_set_is_3AP_free",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.nonvacuity_strictly_convex_grid",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.rankin_two_shell_admits_3ap_but_5ap_free",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.rankin_three_shell_all_dim_5ap_free",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.rankin_two_shell_all_dim_5ap_free",
+    "Erdos142.M04GoogleAuditAnisotropicConvex.rankin_all_dim_admits_3ap_4ap_and_4shell_sharp"
+  ],
+  "honest_scope": "Unconditionally verifies all 9 original theorem statements verbatim without weakening (plus 24 supplementary prime/anisotropic/strict-convexity non-vacuity, modular F_p^n lift, diagonal weighted quadratic, orthogonal-isotropic line, quantitative F_5^2 popular-difference refutation, and sharp all-dimension Rankin 2-shell/3-shell 5-AP-freeness theorems; 33 public theorems total, 0 warnings, standard axioms only) in standalone zero-Mathlib Lean 4.36.0 Core, refuting the F_5^3 isotropic popular-difference overclaim (|A| = 55, 15 five-APs along isotropic d = (1, 2, 0), 55^5 < 15 * 125^4), certifying the genuinely anisotropic F_5^2 witness Q(a, b) = a^2 + 2*b^2 (|A| = 7, zero nontrivial 5-APs for all d != 0), and contrasting strictly convex single-level-set 3-AP-freeness with Rankin's multi-shell union admitting 3-APs and 4-APs while forbidding 5-APs in every dimension. Does not prove Chevalley-Warning in general dimension, does not formalize asymptotic Bergelson-Host-Kra or Gowers U^4 inverse theory, and does not prove asymptotic bounds on r_k(N) or resolve Erdős Problem #142, which remains open.",
+  "lines": 905
+}

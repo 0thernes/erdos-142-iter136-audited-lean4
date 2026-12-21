@@ -1,0 +1,27 @@
+{
+  "module": 125,
+  "original_filename": "M03_2D_SymplecticRank_BilinearQuadLiftCore.lean",
+  "namespace": "Erdos142.M03_2DSymplecticQuadLift",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 29,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03_2DSymplecticQuadLift.intFinSum_f5_translate",
+    "Erdos142.M03_2DSymplecticQuadLift.isSubgroup1D_inter",
+    "Erdos142.M03_2DSymplecticQuadLift.m03_subgroup_intersection_codim_subadd",
+    "Erdos142.M03_2DSymplecticQuadLift.m03_kernel_skew_is_subgroup1D",
+    "Erdos142.M03_2DSymplecticQuadLift.m03_symmetric_subspace_codim_budget",
+    "Erdos142.M03_2DSymplecticQuadLift.nonvacuity_m03_symmetric_subspace_codim_budget_all_n",
+    "Erdos142.M03_2DSymplecticQuadLift.nonvacuity_m03_symmetric_subspace_codim_budget_f5_3_sharp"
+  ],
+  "honest_scope": "Unconditionally proves all 27 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 2 supplementary non-vacuity and sharpness theorems covering all n : Nat and a genuine non-symmetric f5Dot-adjoint pair on F_5^3 with c1 = 1, rk = 2, and tight equality 125 = 5^(1 + 2) * 1; 29 public theorems total, 0 warnings, all 29 theorems audited strictly within [Classical.choice, Quot.sound, propext]), establishing F_5^n group and dot-product laws, exact translation invariance, exact 1D subgroup intersection codimension subadditivity |V| * |W| <= 5^n * |V ∩ W|, skew-kernel subgroup certification for ker(M - MT), and the conditional additive codimension budget 5^n <= 5^(c1 + rk) * |V1 ∩ ker(M - MT)|. Despite the original draft filename and heading referencing symplectic rank and quadratic lifts, this standalone file does not formalize a bilinear-to-quadratic lift, symplectic rank extraction from Gowers U^3 norms, or any density bound resolving Erdős Problem #142, which remains open.",
+  "lines": 824
+}

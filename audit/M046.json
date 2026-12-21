@@ -1,0 +1,32 @@
+{
+  "module": 46,
+  "original_filename": "F5_OffDiagonal_BilinearDecoupling.lean",
+  "namespace": "Erdos142.F5OffDiagonalB04",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 35,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F5OffDiagonalB04.int_cs_1d",
+    "Erdos142.F5OffDiagonalB04.intFinSum_f5Add_eq",
+    "Erdos142.F5OffDiagonalB04.f5Add_scale_cancel",
+    "Erdos142.F5OffDiagonalB04.balanced_indicator_sum_zero",
+    "Erdos142.F5OffDiagonalB04.f5_offdiag_4ap_anchor_decoupling",
+    "Erdos142.F5OffDiagonalB04.f5_offdiag_4ap_balanced_decomp",
+    "Erdos142.F5OffDiagonalB04.dual123_sum_eq_T3",
+    "Erdos142.F5OffDiagonalB04.dual123_inner_A4_eq_T4",
+    "Erdos142.F5OffDiagonalB04.f5_offdiag_4ap_l2_variance_amp",
+    "Erdos142.F5OffDiagonalB04.f5_offdiag_4ap_l4_moment_decoupling",
+    "Erdos142.F5OffDiagonalB04.f5_offdiag_4ap_free_l4_lb",
+    "Erdos142.F5OffDiagonalB04.nonvacuity_f5_offdiag_4ap_free_l4_lb"
+  ],
+  "honest_scope": "Unconditionally proves all 31 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus F_5^n scaling helpers f5Scale_lt and f5Scale_5_zero, the mean-zero check balanced_indicator_sum_zero, and the non-vacuity witness nonvacuity_f5_offdiag_4ap_free_l4_lb on F_5^1 with |A4| = 1, T4 = 0, and T3 = 1), establishing base-5 group arithmetic and translation invariance on F_5^n, 1D Cauchy-Schwarz anchor decoupling isolating A2, the exact 4-term balanced telescoping decomposition for T4_offdiag, off-diagonal dual L^2 variance amplification, and sharp-constant L^4-moment dual decoupling together with its T4_offdiag = 0 lower bound (with T3_offdiag and T4_offdiag including degenerate d = 0 progressions). Does not establish upper bounds on the dual L^4 moment, prove U^3 inverse or density-increment theorems for 4-AP-free subsets of F_5^n, or resolve Erdős Problem #142, which remains open.",
+  "lines": 815
+}

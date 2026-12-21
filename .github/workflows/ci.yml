@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: Apache-2.0
+name: CI — Zero-Mathlib Lean 4.36.0 Verification & Audit
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-131-modules:
+    name: Lean 4.36.0 Build, 4,885-Theorem Axiom Audit, Oracles & Tamper Control
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean 4.36.0
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Run full 6-layer verification (tokens, hygiene, lake build, VerifyAxioms, Python oracles, live tamper)
+        run: python3 -I -B scripts/verify_all.py
+
+      - name: Independent leanchecker fresh kernel replay
+        run: lake env leanchecker --fresh Iter136Audited
+
+      - name: Verify SHA256SUMS manifest
+        run: sha256sum -c CHECKSUMS.sha256

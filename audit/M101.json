@@ -1,0 +1,32 @@
+{
+  "module": 101,
+  "original_filename": "M03_FlatDualDisproof_TwoBranch_LpCore.lean",
+  "namespace": "Erdos142.M03FlatDualTwoBranch",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "D_Refutation",
+  "public_theorems": 31,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03FlatDualTwoBranch.natFinSum_base5_split",
+    "Erdos142.M03FlatDualTwoBranch.int_cs_1d",
+    "Erdos142.M03FlatDualTwoBranch.int_holder_pow2_subset",
+    "Erdos142.M03FlatDualTwoBranch.f5Add_split",
+    "Erdos142.M03FlatDualTwoBranch.in012_split",
+    "Erdos142.M03FlatDualTwoBranch.m03_flat_positive_dual_disproof_all_n",
+    "Erdos142.M03FlatDualTwoBranch.m03_two_branch_4ap_balanced_dual_dichotomy",
+    "Erdos142.M03FlatDualTwoBranch.in012_4ap_free_all_n",
+    "Erdos142.M03FlatDualTwoBranch.m03_flat_positive_dual_all_lp_flat",
+    "Erdos142.M03FlatDualTwoBranch.two_mul_pow25_lt_pow27",
+    "Erdos142.M03FlatDualTwoBranch.m03_flat_dual_satisfies_dichotomy_branch1",
+    "Erdos142.M03FlatDualTwoBranch.nonvacuity_two_branch_branch2"
+  ],
+  "honest_scope": "Unconditionally verifies all 25 original theorems verbatim without weakening (plus 6 supplementary direct 4-AP-freeness, all-moment L^p flatness, Nat-to-Int sum casting, exponential threshold 2 * 25^n < 27^n for n >= 10, all-n >= 10 Branch 1 instantiation by {0, 1, 2}^n, and Branch 2 non-vacuity theorems; 31 public theorems, 0 warnings, standard axioms only) in standalone zero-Mathlib Lean 4.36.0 Core, establishing the exact all-m >= 1 integer 2^m-Hölder inequality on subsets, the all-dimension counterexample A_n = {0, 1, 2}^n subset F_5^n refuting naive positive-dual L^p sifting (|A_n| = 3^n, strictly 4-AP-free with T4 = 3^n, identically flat positive 4-AP dual posDual4_f5 = 1 with zero variance and zero centered moments for all p >= 1, and T3 = 5^n), and the elementary two-branch balanced-dual L^{2^m} dichotomy splitting T4 = |A| and 2 * N^2 <= |A|^3 into 3-AP deficiency or a balanced-dual L^{2^m} lower bound. Does not formalize Kelley-Meka/Croot-Sisask almost-periodicity, Gowers U^3 inverse theory, or density-increment iteration on F_5^n, and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 968
+}

@@ -1,0 +1,32 @@
+{
+  "module": 54,
+  "original_filename": "Rankin_HigherK_LowerCore.lean",
+  "namespace": "Erdos142.RankinHigherKLower",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 31,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.RankinHigherKLower.natFinSum_exists_ge_avg",
+    "Erdos142.RankinHigherKLower.baseLiftMem_card",
+    "Erdos142.RankinHigherKLower.base_b_nocarry_mid_eq",
+    "Erdos142.RankinHigherKLower.base_b_nocarry_kAP_free_lift",
+    "Erdos142.RankinHigherKLower.strict_parabola_at_most_2_hits",
+    "Erdos142.RankinHigherKLower.list_pigeonhole_3hit",
+    "Erdos142.RankinHigherKLower.rankin_m_sphere_union_kAP_free",
+    "Erdos142.RankinHigherKLower.behrend_sphere_3ap_free",
+    "Erdos142.RankinHigherKLower.sharpness_rankin_m_sphere_2m_ap",
+    "Erdos142.RankinHigherKLower.behrend_sphere_pigeonhole_lb",
+    "Erdos142.RankinHigherKLower.b05_explicit_cantor_3ap_free",
+    "Erdos142.RankinHigherKLower.b05_explicit_base5_4ap_free"
+  ],
+  "honest_scope": "Unconditionally proves all 29 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus right-scalar sum distributivity intFinSum_mul_right and universal 2*m-AP sharpness sharpness_rankin_m_sphere_2m_ap), establishing the base-b no-carry k-AP-free digit-lift and cardinality formula (for all k >= 3 with 2*M < b), (2*m + 1)-AP-freeness of any union of <= m Euclidean spheres in Z^d (including Behrend's 3-AP-free sphere case m = 1), the exact Behrend sphere pigeonhole bound (M + 1)^d <= (d * M^2 + 1) * sphereCard d M R, and the explicit Cantor/base-5 families of sizes 2^m in [0, 3^m) (3-AP-free) and 3^m in [0, 5^m) (4-AP-free). Formalizes classical discrete lower-bound ingredients only; it does not formalize the base-(2*M + 1) Behrend sphere projection into [0, N), recursive Rankin nested-sphere asymptotics for r_k(N), or resolve Erdős Problem #142, which remains open.",
+  "lines": 782
+}

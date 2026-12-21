@@ -1,0 +1,28 @@
+{
+  "module": 96,
+  "original_filename": "S5_NonConvex_GridChromatic_ProductCore.lean",
+  "namespace": "Erdos142.S5NonConvexGridChromatic",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 17,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.S5NonConvexGridChromatic.inProdBox_card",
+    "Erdos142.S5NonConvexGridChromatic.nonconvex_product_grid_3ap_free",
+    "Erdos142.S5NonConvexGridChromatic.nonconvex_beats_triBehrend_on_4_cube",
+    "Erdos142.S5NonConvexGridChromatic.grid_3ap_chromatic_lower_bound",
+    "Erdos142.S5NonConvexGridChromatic.subset_3ap_chromatic_lower_bound",
+    "Erdos142.S5NonConvexGridChromatic.box_3ap_chromatic_lower_bound",
+    "Erdos142.S5NonConvexGridChromatic.nonvacuity_grid_3ap_chromatic_lower_bound",
+    "Erdos142.S5NonConvexGridChromatic.asymptotic_crossover_explicit_threshold",
+    "Erdos142.S5NonConvexGridChromatic.asymptotic_crossover_triBehrend_beats_product"
+  ],
+  "honest_scope": "Unconditionally verifies all 12 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary cardinality, subset/box chromatic lower bound, concrete non-vacuity, and explicit-threshold theorems; 17 public theorems total, 0 warnings, constructive axioms [Quot.sound, propext] only), proving the base-(2*M+1) Cartesian-product 3-AP-free lift of size |S|^d, the concrete {0,1,3,4}^3 witness of size 64 in {0..9^3-1}, the pigeonhole chromatic lower bounds N <= C * R and (M + 1)^d <= C * R (with non-vacuity witness N = 5, C = 2, R = 4), and the integer crossover inequality (d * K1 + 1) * s^d < (M + 1)^d for all 1 <= s < M + 1 and d >= 2 * s * s * (K1 + 1) + 2. Does not restate or prove the triangular Behrend shell bound (size 24 on {0..4}^3 or pigeonhole shell size >= (M + 1)^d / (d * K1 + 1)) inside this file, does not establish new asymptotic bounds on r_k(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 507
+}

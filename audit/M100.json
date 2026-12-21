@@ -1,0 +1,30 @@
+{
+  "module": 100,
+  "original_filename": "Iter105_Century100_Erdos142_MasterVault.lean",
+  "namespace": "Erdos142.Iter105Century100Vault",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "F_ConditionalOrInfrastructure",
+  "public_theorems": 15,
+  "axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.Iter105Century100Vault.natFinSum_mono",
+    "Erdos142.Iter105Century100Vault.natFinSum_const",
+    "Erdos142.Iter105Century100Vault.century100_master_upper_lower_sandwich",
+    "Erdos142.Iter105Century100Vault.nonvacuity_century100_master_upper_lower_sandwich",
+    "Erdos142.Iter105Century100Vault.century100_tri_behrend_8x_scaling_law",
+    "Erdos142.Iter105Century100Vault.century100_tri_behrend_even_eq",
+    "Erdos142.Iter105Century100Vault.century100_tri_behrend_odd_eq",
+    "Erdos142.Iter105Century100Vault.century100_f5_quad_3rd_diff_nat_lift",
+    "Erdos142.Iter105Century100Vault.century100_f5_quad_3rd_diff_zero",
+    "Erdos142.Iter105Century100Vault.century100_quad_3rd_diff_int",
+    "Erdos142.Iter105Century100Vault.century100_all_4_fronts_kernel_witness"
+  ],
+  "honest_scope": "Unconditionally verifies all 6 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 9 supplementary concrete non-vacuity, parity-sharpness, Nat-lift, and integer quadratic 3rd-difference theorems; 15 public theorems total, 0 warnings, constructive axioms [Quot.sound, propext] only), establishing basic Nat finite-sum helpers, the abstract conditional upper-lower sandwich (q + p)^T * L <= q^T * K_s * N (witnessed as non-vacuous on concrete 3-AP-free subsets of {0, ..., 5}), the triangular scaling law 8 * T(M / 2) <= M^2 + 2 * M (exact on even M and equal to M^2 - 1 on odd M), the mod-5 quadratic 3rd-difference identity (and its general integer polynomial lift), and a 7-conjunct closed arithmetic witness checked by decide. Does not define or prove Behrend sphere constructions, Gowers U^3 decay, F_5^n variety spreadness, Pellegrino-Edel cap-set lifts, or any density bound on r_k(N), and does not resolve Erdős Problem #142, which remains open.",
+  "lines": 404
+}

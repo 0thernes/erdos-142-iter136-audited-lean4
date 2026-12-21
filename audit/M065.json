@@ -1,0 +1,50 @@
+{
+  "module": 65,
+  "original_filename": "F5_M03_MultiRound_QuadRecursion.lean",
+  "namespace": "Erdos142.F5M03MultiRoundRecursion",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "REVISED_DEFECT_REFUTED",
+  "epistemic_class": "F_ConditionalOrInfrastructure",
+  "public_theorems": 34,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [
+    "Impossible universal density-increment oracle premise in raw Part 3 (`f5_m03_build_trajectory` and `f5_m03_multiround_contradiction_mult`): the raw `stepOracle` quantifies universally over ALL `st : QuadIterState` with `st.d1 + st.d2 + R_min <= n`, demanding a successor `st'` with `(q + p) * st.num * st'.den <= q * st'.num * st.den`. Because `QuadIterState` includes full-density states such as `⟨0, 0, 1, 1, _, _⟩` (and more generally every state above the density ceiling `q * st.den < (q + p) * st.num`), no successor with `st'.num <= st'.den` can exist whenever `0 < p` and `R_min <= n`. Formally characterized and refuted in `defect_above_ceiling_no_mult_step`, `defect_full_density_mult_forces_p_zero`, `defect_quadStepOracle_iff_p_eq_zero` (`quadStepOracle <-> p = 0`), `defect_quadStepOracle_refuted`, `defect_quadStepOracle_under_budget_refuted`, `defect_p_eq_zero_conclusion_trivial`, and additive counterparts `defect_above_ceiling_no_add_step`, `defect_quadAddStepOracle_iff_p_eq_zero`, and `defect_quadAddStepOracle_refuted`. Because `hbudget` entails `R_min <= n`, raw `f5_m03_build_trajectory` and `f5_m03_multiround_contradiction_mult` are vacuous for every `0 < p` and degenerate at `p = 0` to the trivial consequence `q^T * init.num <= q^T * init.den` of `init.hle`. Repaired via three complementary non-vacuous formulations: explicit finite-path bounds (`f5_m03_finite_path_mult_corrected`, `f5_m03_finite_path_add_corrected`), bounded-density universal oracles with high-density ceiling-hit dichotomy (`f5_m03_build_trajectory_bounded_corrected`, `f5_m03_multiround_bounded_hits_ceiling_corrected`, and additive companions), and invariant-guarded `P : QuadIterState -> Prop` multi-round engines (`f5_m03_build_trajectory_invariant_corrected`, `f5_m03_multiround_contradiction_mult_invariant_corrected`, `f5_m03_multiround_contradiction_add_invariant_corrected`), all paired with explicit positive-step (`0 < p`) non-vacuity witnesses.",
+    "Scope overstatement in raw Part 3 commentary and 9 raw Lean 4.36.0 tactic/syntax errors: the raw docstring claimed that instantiating polylogarithmic step parameters yields a quasipolynomial upper bound `r_4(F_5^n) <= 5^n * exp(-c * n^{c'})`, whereas the module formalizes only abstract natural-number density/codimension recursion without defining `F_5^n`, 4-APs, quadratic rank regularization, or any single-round density increment; additionally, raw `M065.lean` failed compilation under Lean 4.36.0 due to redundant `; grind` after `simp`, a `Nat.add_comm` pattern mismatch in `f5_m03_cumulative_codim_budget`, and `;` tactic chaining parsed inside `by omega` in `f5_m03_build_trajectory`."
+  ],
+  "headline_theorems": [
+    "Erdos142.F5M03MultiRoundRecursion.additive_density_increment_progress",
+    "Erdos142.F5M03MultiRoundRecursion.additive_density_halts_bound",
+    "Erdos142.F5M03MultiRoundRecursion.mult_density_increment_progress",
+    "Erdos142.F5M03MultiRoundRecursion.mult_density_halts_bound",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_cumulative_codim_budget",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_cumulative_codim_budget_exact",
+    "Erdos142.F5M03MultiRoundRecursion.defect_above_ceiling_no_mult_step",
+    "Erdos142.F5M03MultiRoundRecursion.defect_full_density_mult_forces_p_zero",
+    "Erdos142.F5M03MultiRoundRecursion.defect_quadStepOracle_iff_p_eq_zero",
+    "Erdos142.F5M03MultiRoundRecursion.defect_quadStepOracle_refuted",
+    "Erdos142.F5M03MultiRoundRecursion.defect_quadStepOracle_under_budget_refuted",
+    "Erdos142.F5M03MultiRoundRecursion.defect_p_eq_zero_conclusion_trivial",
+    "Erdos142.F5M03MultiRoundRecursion.defect_quadAddStepOracle_iff_p_eq_zero",
+    "Erdos142.F5M03MultiRoundRecursion.defect_quadAddStepOracle_refuted",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_finite_path_mult_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_finite_path_add_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_build_trajectory_bounded_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_multiround_bounded_hits_ceiling_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_build_trajectory_bounded_add_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_multiround_bounded_add_hits_ceiling_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_build_trajectory_invariant_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_multiround_contradiction_mult_invariant_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.f5_m03_multiround_contradiction_add_invariant_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.nonvacuity_f5_m03_finite_path_corrected",
+    "Erdos142.F5M03MultiRoundRecursion.nonvacuity_quadBoundedMultOracle",
+    "Erdos142.F5M03MultiRoundRecursion.nonvacuity_quadBoundedAddOracle",
+    "Erdos142.F5M03MultiRoundRecursion.nonvacuity_f5_m03_multiround_invariant_corrected"
+  ],
+  "honest_scope": "Verifies verbatim all 7 original theorems (exact rational-free additive and multiplicative density-increment halting bounds, sharp quadratic codimension budget under the 2*d2*R recurrence, and the raw Part 3 implications), formally refutes the impossible universal step-oracle premise of raw Part 3 (`quadStepOracle <-> p = 0` under `R_min <= n`, hence false for all `0 < p` and trivial at `p = 0`), and proves three non-vacuous corrected multi-round formulations (explicit finite-path bounds, bounded-density universal oracles with ceiling-hit dichotomy, and invariant-guarded `P`-oracle engines) with concrete `0 < p` non-vacuity witnesses in standalone zero-Mathlib Lean 4.36.0 Core (34 public theorems, 0 warnings, standard axioms only). Formalizes abstract recursion and halting algebra only—not `F_5^n`, 4-APs, quadratic rank regularization, Gowers `U^3` inverse theory, or any quasipolynomial or asymptotic bound on `r_4(F_5^n)` or `r_k(N)`—and Erdős Problem #142 remains open.",
+  "lines": 1086
+}

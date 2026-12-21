@@ -1,0 +1,33 @@
+{
+  "module": 50,
+  "original_filename": "Z_PFR_EntropicRuzsaCore.lean",
+  "namespace": "Erdos142.ZPFREntropicRuzsa",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 31,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.ZPFREntropicRuzsa.int_weighted_cs_1d",
+    "Erdos142.ZPFREntropicRuzsa.intFinSum_mod_add_eq",
+    "Erdos142.ZPFREntropicRuzsa.intFinSum_mod_neg_eq",
+    "Erdos142.ZPFREntropicRuzsa.E2_diff_eq_inner_autocorr",
+    "Erdos142.ZPFREntropicRuzsa.E2_conv_eq_diff",
+    "Erdos142.ZPFREntropicRuzsa.E2_diff_sq_le_self",
+    "Erdos142.ZPFREntropicRuzsa.E2_conv_le_right",
+    "Erdos142.ZPFREntropicRuzsa.E2_self_mul_le_diff",
+    "Erdos142.ZPFREntropicRuzsa.E2_weak_ruzsa_triangle",
+    "Erdos142.ZPFREntropicRuzsa.diff_conv_comm_kernel",
+    "Erdos142.ZPFREntropicRuzsa.E2_kernel_smoothing_mono",
+    "Erdos142.ZPFREntropicRuzsa.renyi2_naive_submodularity_false_Z12",
+    "Erdos142.ZPFREntropicRuzsa.not_renyi2_naive_submodularity"
+  ],
+  "honest_scope": "Unconditionally proves all 28 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 3 supplementary checks: p12_q12_r12_valid, renyi2_Z12_exact_values, and not_renyi2_naive_submodularity), establishing integer 1D/weighted Cauchy-Schwarz, modular translation/negation sum invariance on Z/NZ, exact convolution/difference mass laws, the autocorrelation inner-product identity E2(p - q) = sum_d (p o p)(d)*(q o q)(d), E2(p + q) = E2(p - q), the Cauchy-Schwarz self-energy bound E2(p - q)^2 <= E2(p - p)*E2(q - q), Young/data-processing contraction E2(p +- q) <= W_p^2 * E2(q), Renyi-2 subadditivity E2(p)*E2(r) <= E2(p - r), the weak Renyi-2 Ruzsa triangle inequality E2(p - q)*E2(q - r) <= W_q^4 * E2(p - r), kernel-smoothing contraction E2((p*K) - (q*K)) <= W_K^4 * E2(p - q), and an explicit Z/12Z counterexample (746,496 < 870,912, ratio 7/6) refuting the naive W_q^2 * E2(q) Renyi-2 Ruzsa triangle inequality. Does not formalize Shannon entropy, Marton/Z-PFR entropic distance minimization, or k-AP density bounds, and does not resolve Erdos Problem #142, which remains open.",
+  "lines": 753
+}

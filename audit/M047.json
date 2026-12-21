@@ -1,0 +1,34 @@
+{
+  "module": 47,
+  "original_filename": "F7_KillerC_QuadVariety_Counting.lean",
+  "namespace": "Erdos142.F7KillerCQuadVariety",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 51,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7KillerCQuadVariety.Cyc7.galoisNorm_nonneg",
+    "Erdos142.F7KillerCQuadVariety.Cyc7.galoisNorm_lincomb",
+    "Erdos142.F7KillerCQuadVariety.Cyc7.tr_mul_conj_sq_le",
+    "Erdos142.F7KillerCQuadVariety.int_sum_sq_le_mul_sum_sq",
+    "Erdos142.F7KillerCQuadVariety.diagQuad7_add_scale",
+    "Erdos142.F7KillerCQuadVariety.f7_quadLevel_ap3_eq_ap4_eq_ap5",
+    "Erdos142.F7KillerCQuadVariety.f7_quadLevel_ap3_extends_all_c",
+    "Erdos142.F7KillerCQuadVariety.S1_prod_norm_fin",
+    "Erdos142.F7KillerCQuadVariety.Sn_quad_prod_norm_le",
+    "Erdos142.F7KillerCQuadVariety.f7_quadLevel_killerC_counting_T3",
+    "Erdos142.F7KillerCQuadVariety.f7_quadLevel_killerC_counting_T4_T5",
+    "Erdos142.F7KillerCQuadVariety.nonvacuity_f7_quadLevel_killerC",
+    "Erdos142.F7KillerCQuadVariety.f7_quadLevel_killerC_sharp_n0",
+    "Erdos142.F7KillerCQuadVariety.f7_quadLevel_killerC_T5_pos_ge6"
+  ],
+  "honest_scope": "Unconditionally proves all 47 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 4 supplementary theorems proving full affine-line extension f7_quadLevel_ap3_extends_all_c, all-dimension non-vacuity nonvacuity_f7_quadLevel_killerC, exact equality attainment at n = 0 in f7_quadLevel_killerC_sharp_n0, and strict positivity of T3, T4, and T5 for every n >= 6 in f7_quadLevel_killerC_T5_pos_ge6), establishing the Z[ζ_7] ring and trace Cauchy-Schwarz inequality, the exact quadratic level-set collapse identity T3_quad7 = T4_quad7 = T5_quad7 = algCount_quad7 on W_r = {x in F_7^n : Q_n(x) = r}, the exact 2-variable Gauss sum norm dichotomy |S_1|^2 in {49, 343} (proved algebraically via completion of the square over F_7) and nD product bound |S_n|^2 <= 7^(3n), and the quantitative counting bounds (343 * T_k - 7^(2n))^2 <= 342^2 * 7^(3n) for k in {3, 4, 5}. Does not re-prove the individual level-set cardinality bound |W_r| = 7^(n-1) + O(7^(n/2)), non-diagonal quadratic forms over F_7^n, Gowers U^3/U^4 inverse theory, or any asymptotic bound on r_k(N), and Erdos Problem #142 remains open.",
+  "lines": 1268
+}

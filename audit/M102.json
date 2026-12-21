@@ -1,0 +1,35 @@
+{
+  "module": 102,
+  "original_filename": "M03_AllP_Fiberwise3AP_UnbalancingCore.lean",
+  "namespace": "Erdos142.M03AllPFiberwise3AP",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 25,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M03AllPFiberwise3AP.intFinSum_base5_split",
+    "Erdos142.M03AllPFiberwise3AP.f5Add_assoc",
+    "Erdos142.M03AllPFiberwise3AP.intFinSum_f5_translate",
+    "Erdos142.M03AllPFiberwise3AP.f5Mul2_add",
+    "Erdos142.M03AllPFiberwise3AP.f5Mul3_add",
+    "Erdos142.M03AllPFiberwise3AP.fiberT3_iter_eq_moment",
+    "Erdos142.M03AllPFiberwise3AP.m03_all_p_fiberwise_3ap_reduction",
+    "Erdos142.M03AllPFiberwise3AP.m03_p2_fiberwise_3ap_identity",
+    "Erdos142.M03AllPFiberwise3AP.m03_p2_h0_diagonal_exact_identity",
+    "Erdos142.M03AllPFiberwise3AP.m03_p2_offdiagonal_sum_exact",
+    "Erdos142.M03AllPFiberwise3AP.m03_p2_offdiagonal_fiber_3ap_extraction",
+    "Erdos142.M03AllPFiberwise3AP.fBal_sum_zero",
+    "Erdos142.M03AllPFiberwise3AP.m03_p1_fiberwise_3ap_identity",
+    "Erdos142.M03AllPFiberwise3AP.m03_p1_balanced_dual_sum_exact",
+    "Erdos142.M03AllPFiberwise3AP.m03_p2_offdiagonal_pos_witness_line"
+  ],
+  "honest_scope": "Unconditionally verifies all 19 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 6 supplementary theorems establishing constant-sum evaluation, mean-zero balance of fBal, exact p = 1 dual evaluation a^3 - N * T3(A), the exact off-diagonal shift-sum identity, and an explicit all-dimension n >= 2 1D-subspace witness L = {0, 1, 2, 3, 4} yielding positive off-diagonal RHS 100 * (5^n - 5)^2 and strictly positive extracted fiberwise 3-AP correlation; 25 public theorems, 0 warnings, standard axioms only), formalizing base-5 translation invariance on F_5^n, the exact all-p (p = k + 1 >= 1) dual-moment reduction to iterated shifted fiberwise 3-AP forms fiberT3_iter, the exact h = 0 diagonal identity a^4 + N * (N - 2 * a) * T3(A), and discrete pigeonhole extraction of an off-diagonal nonzero shift 0 < h0 < 5^n for all n >= 1. Does not prove upper bounds on T3_f5 or dual4_f5, inverse U^3 or 4-AP density-increment theorems, or any bound on r_k(N), and Erdős Problem #142 remains open.",
+  "lines": 904
+}

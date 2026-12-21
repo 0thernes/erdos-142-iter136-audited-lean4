@@ -1,0 +1,35 @@
+{
+  "module": 85,
+  "original_filename": "M29_Erdos160_PowerLaw_Exact.lean",
+  "namespace": "Erdos142.M29Erdos160PowerLaw",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 20,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.M29Erdos160PowerLaw.erdos160_lb_ge_3_of_ge_4",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_exact_h9_eq_3",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_cyclic_product_power_lift",
+    "Erdos142.M29Erdos160PowerLaw.check_cyclic_valid",
+    "Erdos142.M29Erdos160PowerLaw.hasThreeDistinct4_iff",
+    "Erdos142.M29Erdos160PowerLaw.checkCyclicValidBool_sound",
+    "Erdos142.M29Erdos160PowerLaw.cycCol7_cyclic_valid",
+    "Erdos142.M29Erdos160PowerLaw.cycCol13_cyclic_valid",
+    "Erdos142.M29Erdos160PowerLaw.cycCol17_cyclic_valid",
+    "Erdos142.M29Erdos160PowerLaw.nonvacuity_cyclic_product_power_lift",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_sublinear_7_13_17_power_laws",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_power_law_exponent_ordering",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_upper_le_pow17",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_refute_3adic_valuation_trap",
+    "Erdos142.M29Erdos160PowerLaw.erdos160_refute_3adic_valuation_trap_all_ge_11"
+  ],
+  "honest_scope": "Unconditionally verifies all 7 original Erdős #160 theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 13 reflection, monotonicity, non-vacuity, exponent-ordering, and generalization theorems, 20 public theorems total, 0 warnings, standard axioms only), establishing h(N) >= 3 for all N >= 4, exact h(9) = 3, the universal cyclic base-M product-lift h(M^r) <= C^r, the three constructive sublinear power-law families h(7^r) <= 4^r, h(13^r) <= 6^r, and h(17^r) <= 7^r (strictly ordered via exact rational separators log 7/log 17 < 11/16 < log 6/log 13 < 7/10 < log 4/log 7 < 5/7), and a constructive refutation of the naive 3-adic valuation coloring trap for all N >= 11. Formalizes elementary cyclic product-lift upper bounds and a counterexample only; it does not establish sharp asymptotic upper or lower bounds for Erdős Problem #160 and does not resolve Erdős Problem #142 or Erdős Problem #160, both of which remain open.",
+  "lines": 445
+}

@@ -1,0 +1,34 @@
+{
+  "module": 58,
+  "original_filename": "F7_M04_SingleRound_5AP_Loop.lean",
+  "namespace": "Erdos142.F7M04SingleRoundLoop",
+  "original_raw_compile": "FAIL",
+  "audited_status": "PASS",
+  "audit_verdict": "VERIFIED_ORIGINAL_STATEMENTS",
+  "epistemic_class": "E_FormalizedKnown",
+  "public_theorems": 50,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "defects_found": [],
+  "headline_theorems": [
+    "Erdos142.F7M04SingleRoundLoop.int_sum3_pow16_le",
+    "Erdos142.F7M04SingleRoundLoop.int_cs_3d",
+    "Erdos142.F7M04SingleRoundLoop.intFinSum_f7Add_eq",
+    "Erdos142.F7M04SingleRoundLoop.intFinSum_f7Scale_bijective",
+    "Erdos142.F7M04SingleRoundLoop.f7_5ap_balanced_3term_identity",
+    "Erdos142.F7M04SingleRoundLoop.f7_5ap_u4_gvn_bounded",
+    "Erdos142.F7M04SingleRoundLoop.f7_5ap_to_u4_exact_lb",
+    "Erdos142.F7M04SingleRoundLoop.f7_5ap_free_implies_u4_lb",
+    "Erdos142.F7M04SingleRoundLoop.f7_cubic_corr_implies_levelset_increment",
+    "Erdos142.F7M04SingleRoundLoop.nonvacuity_f7_5ap_u4_gvn_bounded",
+    "Erdos142.F7M04SingleRoundLoop.nonvacuity_f7_5ap_free_implies_u4_lb",
+    "Erdos142.F7M04SingleRoundLoop.zero_sum7_sq_le_6_max",
+    "Erdos142.F7M04SingleRoundLoop.f7_cubic_corr_implies_levelset_increment_sharp42",
+    "Erdos142.F7M04SingleRoundLoop.f7_cubic_corr_constant_42_attained"
+  ],
+  "honest_scope": "Unconditionally proves all 45 original theorems verbatim without weakening in standalone zero-Mathlib Lean 4.36.0 Core (plus 5 supplementary theorems establishing all-n equality attainment for f7_5ap_u4_gvn_bounded, nontrivial 5-AP-free non-vacuity on F_7, the sharp zero-sum 7-tuple inequality, and sharpening the level-set discrepancy constant from 49 to the exact sharp constant 42 attained on F_7^2), establishing the 3-term balanced 5-AP telescoping identity, the constant-1 bounded 5-AP U^4 Generalized von Neumann bound (T5_f7)^16 <= 7^(27*n) * U4_f7, the homogeneous 5-AP and 5-AP-free U^4 lower bounds with constant 3^16 = 43046721, and the Z[ζ_7] embedding-norm identity N7(cubicCorr7) = 7 * sum_{r<7} Delta_r^2 <= 49 * Delta_r^2 (sharpened to <= 42 * Delta_r^2). Does not close a full single-round 5-AP density-increment loop: it does not formalize the Gowers U^4(F_7^n) inverse theorem extracting a cubic phase P from large U^4, signed positive density-increment extraction onto an affine subspace of bounded codimension, multi-round iteration, upper bounds on r_5(F_7^n) or integer r_5(N), or any resolution of Erdős Problem #142, which remains open.",
+  "lines": 1994
+}
