@@ -1,0 +1,37 @@
+{
+  "title": "A Forensic Audit and Zero-Mathlib Lean 4.36.0 Verified Suite for the 131-Module Erdos Problem #142 Research Corpus (Iterations 1-136)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-21",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "description": "Line-by-line forensic audit and complete standalone zero-Mathlib Lean 4.36.0 reconstruction of all 131 modules from the Erdos Problem #142 Iterations 1-136 corpus (123,453 lines, 4,885 public theorems, 0 sorry, 0 native_decide, 0 warnings, independent leanchecker --fresh exit 0). Establishes why raw browser extracts compiled at 3/131 (Python string checks without invoking Lean), preserves the raw 3/131 record untouched, proves 111 sound modules verbatim, expands 3 generator templates (including a newly verified 110-point 5-AP-free witness in F_7^3 beating 107 across all 2,793 lines), couples 4 conditional vaults, and formally refutes 13 genuinely false raw statements, invalid finite witnesses, and impossible universal density-increment premises inside Lean 4. AI-assisted independent research; not externally peer reviewed. Erdős Problem #142 remains open.",
+  "keywords": [
+    "Erdős Problem #142",
+    "progression-free sets",
+    "additive combinatorics",
+    "Lean 4",
+    "formal verification",
+    "0thernes 0TH-2026-066"
+  ],
+  "notes": "Master Research Archive ID: 0TH-2026-066 (https://github.com/0thernes/0thernes-research-archive). Independent research preprint; not externally peer reviewed; AI-assisted under human direction.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/erdos-142-iter136-audited-lean4/releases/tag/v1.0.0",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://archive.softwareheritage.org/swh:1:rev:6f477499f08b581472e05918f49a92d528017006",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}
